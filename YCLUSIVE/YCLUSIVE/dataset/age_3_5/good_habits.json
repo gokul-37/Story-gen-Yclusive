@@ -1,0 +1,657 @@
+{
+  "age_group": "3-5",
+  "genre": "Good Habits",
+  "stories": [
+    {
+      "story_id": "HAB-01",
+      "title": "Milo's Morning Map",
+      "age_group": "3-5",
+      "genre": "Good Habits",
+      "description": "Milo wants to get dressed before the little brown bird outside his window finishes its cheerful morning song, but his socks, shirt, and shoes are scattered all over his room. With help from his big sister Nia and a three-picture morning map, Milo learns how a calm routine turns messy mornings into happy ones.",
+      "characters": [
+        {
+          "name": "Milo",
+          "role": "Main protagonist",
+          "description": "An energetic four-year-old boy who loves races, singing birds, and his stuffed teddy bear, learning to organize his morning."
+        },
+        {
+          "name": "Nia",
+          "role": "Supporting character",
+          "description": "Milo's patient older sister who draws a simple picture routine and helps him find calm when mornings feel busy."
+        }
+      ],
+      "moral": "A small routine can make a busy morning calm.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "A Sunny Morning Race",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Golden morning sunlight pours through curtains into Milo's cozy yellow bedroom. Milo hops excitedly onto his soft blue rug in striped pajamas while a plump brown songbird perches on the open wooden windowsill outside, chirping merrily.",
+              "narration": "Warm golden sunshine filled Milo's bedroom as a cheerful brown bird landed on the windowsill and began its sweet morning song. Milo bounced off his pillow with a wide grin, ready to turn getting dressed into a happy race before breakfast.",
+              "dialogue": [
+                {
+                  "character": "Milo",
+                  "text": "Good morning, little bird! Let's play a race—I bet I can get all ready before your song finishes!"
+                },
+                {
+                  "character": "Nia",
+                  "text": "Sounds fun, Milo! Just remember to put on both shoes before you race downstairs!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Milo stands in the middle of his rug scratching his messy curls with a puzzled frown. His blue striped shirt peeks out from beneath a wooden chair, toy blocks litter the floor, and only one single red sock rests near his bedpost.",
+              "narration": "Milo spun around to grab his clothes, and his big smile quickly faded into a worried frown. His favorite blue shirt lay crumpled under a chair, toy blocks covered the rug, and only one lonely red sock sat beside the bed.",
+              "dialogue": [
+                {
+                  "character": "Milo",
+                  "text": "Oh no! My clothes look like a giant laundry storm! Where did my other red sock go?"
+                },
+                {
+                  "character": "Nia",
+                  "text": "Hmm, did it hide when you kicked your blankets off last night?"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Nia steps gently through the bedroom doorway holding a colorful poster card with three big crayon drawings lined up in order: a T-shirt, a soapy sink with bubbles, and a yellow backpack.",
+              "narration": "Hearing Milo's sigh, big sister Nia walked in carrying a bright paper card she had drawn with wax crayons. Across the top were three cheerful pictures in a tidy row—helping Milo see every morning step clearly without feeling mixed up.",
+              "dialogue": [
+                {
+                  "character": "Nia",
+                  "text": "Look, Milo! I made you a special Morning Map. Every picture shows one easy job!"
+                },
+                {
+                  "character": "Milo",
+                  "text": "Ooh, a treasure map! Does it show where my sock and shoes are hiding?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "The Scattered Clothes",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Milo giggles as he lifts a thick animal picture book to rescue a dusty sock, then spots the matching red sock perched playfully like a woolly hat right on top of his brown teddy bear's fuzzy ears.",
+              "narration": "Milo began searching high and low around his sunny room. First he rescued his blue shirt from under the chair, and then he burst into giggles when he spotted his missing red sock sitting proudly on Teddy's round fuzzy head!",
+              "dialogue": [
+                {
+                  "character": "Milo",
+                  "text": "Silly Teddy! Warm socks go on my wiggly toes, not on fuzzy bear ears!"
+                },
+                {
+                  "character": "Nia",
+                  "text": "Haha! At least Teddy kept your sock cozy for you!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Sitting on the edge of his bed wearing both red socks and his blue shirt, Milo holds one sneaker anxiously while glancing toward the hallway where the warm smell of cinnamon toast drifts upstairs.",
+              "narration": "Milo tugged on his shirt and both socks, yet only one blue sneaker sat by the shelf. Downstairs, cinnamon toast smelled warm and ready, and the little bird outside sang faster. Milo's tummy knotted as he worried everyone was waiting on him.",
+              "dialogue": [
+                {
+                  "character": "Milo",
+                  "text": "Nia, I still only have one sneaker! The bird's song is almost over, and I am going to be late!"
+                },
+                {
+                  "character": "Nia",
+                  "text": "Take one slow, deep breath, Milo. Rushing makes our eyes skip right past things. Let's check the map!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Nia kneels beside Milo on the rug and taps each colorful crayon picture slowly with her finger while Milo leans close, nodding calmly as his frown softens.",
+              "narration": "Nia knelt beside Milo and tapped the three pictures gently one by one. First came finishing getting dressed, second came washing his sleepy face, and third came packing his yellow bag. Breaking the big messy morning into small steps made Milo feel calm again.",
+              "dialogue": [
+                {
+                  "character": "Nia",
+                  "text": "Step one is dress, step two is wash, and step three is pack. Just one little picture at a time!"
+                },
+                {
+                  "character": "Milo",
+                  "text": "Okay! One step at a time. First I finish finding my sneaker for step one!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Following the Map",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Milo looks carefully around his red toy bin while Nia checks beside the rumpled bed quilt; Milo beams triumphantly as he pulls his second blue sneaker out from under a soft yellow blanket.",
+              "narration": "Instead of dashing wildly around the room, Milo checked one corner at a time with Nia beside him. Right near the toy box, peeking out from beneath his soft yellow blanket, waited the lost blue sneaker! Milo slipped it on and fastened the straps tightly.",
+              "dialogue": [
+                {
+                  "character": "Milo",
+                  "text": "Aha! Found it hiding under the blanket! Step one on the map is all done!"
+                },
+                {
+                  "character": "Nia",
+                  "text": "Way to go, explorer! Look how tidy your search was."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Before leaving his bedroom, Milo neatly folds a spare green sweater into his open wooden dresser drawer and places his cozy bedtime slippers side by side beside the closet door.",
+              "narration": "Before moving to picture two, Milo remembered why his room had felt so tricky earlier. He folded his extra sweater into the drawer and lined up his slippers neatly by the door so tomorrow's shoes would stay right in plain sight.",
+              "dialogue": [
+                {
+                  "character": "Milo",
+                  "text": "If my toys and slippers sleep in their own spots, nothing gets lost in the morning!"
+                },
+                {
+                  "character": "Nia",
+                  "text": "Smart habit, Milo! Now off to picture two!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "At the bathroom sink, Milo grins into the mirror as he splashes cool water over his cheeks and pats them dry with a striped towel, then zips his packed snack box snugly inside his yellow backpack.",
+              "narration": "Milo marched happily to the sink, washed his face with cool bubbly water, and patted dry with a fluffy towel. Then he followed picture three by zipping his water bottle and apple slices safely inside his bright yellow backpack.",
+              "dialogue": [
+                {
+                  "character": "Nia",
+                  "text": "Face fresh, bag zipped, and both sneakers tied! Look how smoothly you finished!"
+                },
+                {
+                  "character": "Milo",
+                  "text": "I followed every single picture on my morning map without rushing once!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "A Calm Breakfast",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Milo walks calmly into the sunny kitchen wearing both sneakers with his yellow backpack ready by the door, just as the little brown bird finishes its final trill outside the garden window.",
+              "narration": "Milo walked calmly into the bright kitchen right as the little brown bird outside sang its very last sweet trill and fluttered away into the trees. Nobody had needed to shout up the stairs or hurry out the door.",
+              "dialogue": [
+                {
+                  "character": "Milo",
+                  "text": "Listen, Nia! I got ready before the bird finished singing, and I didn't even feel rushed!"
+                },
+                {
+                  "character": "Nia",
+                  "text": "Best race win ever—calm, neat, and right on time!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Milo and Nia sit happily side by side at the sunny wooden breakfast table, clinking glasses of orange juice beside plates of warm cinnamon toast and fresh strawberries.",
+              "narration": "Milo climbed onto his breakfast chair and munched crisp warm toast beside his sister. Having time to laugh, talk, and enjoy his berries made the whole morning feel gentle, cheerful, and peaceful from start to finish.",
+              "dialogue": [
+                {
+                  "character": "Nia",
+                  "text": "See how easy mornings feel when you follow three small steps in order?"
+                },
+                {
+                  "character": "Milo",
+                  "text": "My morning map is magic! Can we keep it forever?"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "That evening in soft moonlight, Milo and Nia tape the colorful Morning Map carefully onto the bedroom wall right next to his bed, with tomorrow's blue shirt laid neatly on a chair beneath.",
+              "narration": "Before bedtime that evening, Milo helped Nia tape the Morning Map right beside his bed where he would see it first thing at sunrise. With his shirt folded and shoes waiting by the door, tomorrow morning would begin calm and bright. Moral: A small routine can make a busy morning calm.",
+              "dialogue": [
+                {
+                  "character": "Milo",
+                  "text": "Goodnight, Morning Map! Tomorrow dress, wash, and pack will be super easy!"
+                },
+                {
+                  "character": "Nia",
+                  "text": "Sleep tight, little mapmaker. See you at sunrise!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "HAB-02",
+      "title": "The Bubble Bridge",
+      "age_group": "3-5",
+      "genre": "Good Habits",
+      "description": "After feeding her garden rabbit a crisp orange carrot, Tess hurries inside to sail her toy boat under a tall bridge of bath bubbles. When Grandpa gently reminds her to check what her hands touched outside, Tess spots a carrot smudge and learns how soapy handwashing keeps playtime healthy.",
+      "characters": [
+        {
+          "name": "Tess",
+          "role": "Main protagonist",
+          "description": "A curious four-year-old girl who loves sailing toy boats through soap bubbles and caring for her garden rabbit."
+        },
+        {
+          "name": "Grandpa",
+          "role": "Supporting character",
+          "description": "Tess's warm grandfather who turns everyday healthy habits into gentle games."
+        }
+      ],
+      "moral": "Clean hands help keep playtime healthy.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "After Garden Play",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "In a sunny backyard clover patch, Tess kneels happily by a wooden hutch holding out a crunchy orange carrot to her floppy-eared white rabbit while a tiny speck of damp garden soil clings to her palm.",
+              "narration": "Morning dew sparkled across the backyard clover as Tess gave her floppy-eared white rabbit a crunchy orange carrot. After patting the damp clover patch goodbye, she skipped toward the back porch because Grandpa had drawn a warm bubble bath inside.",
+              "dialogue": [
+                {
+                  "character": "Tess",
+                  "text": "Crunch, crunch, little Bunny! Now it is time for my bubble-boat adventure!"
+                },
+                {
+                  "character": "Grandpa",
+                  "text": "Walk carefully on the porch mat, Tess! The bubbles are tall and ready!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Inside the cozy tiled bathroom, a bright red plastic sailboat bobs cheerfully in a tub overflowing with fluffy white soap suds while Tess reaches eagerly toward the toy.",
+              "narration": "Inside the warm bathroom, mountains of white soap bubbles floated high above the bathwater! Tess spotted her bright red sailboat rocking gently beside a foamy archway and reached straight out to push it through the bubble bridge.",
+              "dialogue": [
+                {
+                  "character": "Tess",
+                  "text": "Ooh, look, Grandpa! My red boat is ready to sail right under the tall bubble bridge!"
+                },
+                {
+                  "character": "Grandpa",
+                  "text": "Hold your anchors for just one second, Captain Tess!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Grandpa crouches warmly beside the tub and gently touches Tess's wrist before she dips into the water, smiling kindly as he points toward her open fingers.",
+              "narration": "Grandpa smiled gently and held up one hand to pause the launch. Before Tess touched her bath toys or splashed water near her face, he asked her to stop and remember every single thing her hands had held outside.",
+              "dialogue": [
+                {
+                  "character": "Grandpa",
+                  "text": "Let's be detectives first! What did those busy fingers touch out in the rabbit garden?"
+                },
+                {
+                  "character": "Tess",
+                  "text": "Hmm... Bunny's crunchy carrot, his soft fur, and the damp garden grass!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "The Carrot Smudge",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Tess turns both palms up in the bright bathroom light and gasps in surprise at a bright orange streak of carrot juice and tiny dark crumbs of garden earth near her fingernails.",
+              "narration": "Tess held up both hands and looked closely at her fingers. Right across her pointer finger sat a bright orange smear of carrot juice, along with tiny brown specks of garden soil tucked neatly around her thumbs!",
+              "dialogue": [
+                {
+                  "character": "Tess",
+                  "text": "Whoa! Look at that orange carrot smudge and the brown dirt hiding on my thumbs!"
+                },
+                {
+                  "character": "Grandpa",
+                  "text": "Good detective eyes, Tess! Dirt likes to hide where fingers bend."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Tess glances wistfully back toward the bobbing red toy boat while Grandpa sits on the bath stool showing her a sunny yellow soap dispenser beside the sink.",
+              "narration": "Tess really wanted to sail her red boat right away, yet Grandpa explained kindly that garden dirt carries invisible tiny germs. If dirty hands touched bath toys or rubbed sleepy eyes, those sneaky germs could spread around.",
+              "dialogue": [
+                {
+                  "character": "Grandpa",
+                  "text": "Invisible germs love hitching rides from gardens onto toys and faces—unless soap washes them away first!"
+                },
+                {
+                  "character": "Tess",
+                  "text": "I don't want sneaky germs sailing on my boat! Let's wash at the sink right now!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Tess climbs proudly onto her sturdy wooden step stool at the bathroom sink, holding both hands under warm running water as Grandpa pumps shiny golden liquid soap onto her palm.",
+              "narration": "Tess climbed bravely onto her wooden step stool beside the sink. Grandpa turned on a gentle stream of warm water and pumped a shiny drop of lemon-scented soap straight into her cupped hands.",
+              "dialogue": [
+                {
+                  "character": "Grandpa",
+                  "text": "Remember our four handwashing magic words: soap, rub, rinse, and dry!"
+                },
+                {
+                  "character": "Tess",
+                  "text": "Soap, rub, rinse, and dry! Here come the foamy mittens!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "A Mountain of Soap",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Tess giggles joyfully as thick white soap lather covers her palms, wrists, and laced fingers while Grandpa holds up fingers to count slowly alongside her.",
+              "narration": "Tess rubbed her soapy palms together, laced her fingers tight, and twirled her thumbs while white foam grew like soft snow. Together they sang a cheerful counting song so the soap had plenty of time to lift every bit of dirt.",
+              "dialogue": [
+                {
+                  "character": "Tess",
+                  "text": "Scrub between the fingers, scrub the backs, and give my thumbs a big bubbly hug!"
+                },
+                {
+                  "character": "Grandpa",
+                  "text": "Halfway through our twenty-second song—look at those sparkly snow mittens!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Tess reaches out to turn off the faucet early, but Grandpa points gently with a smile to one faint orange dot of carrot still clinging beside her left thumbnail.",
+              "narration": "After one quick splash, Tess almost reached for the towel. Grandpa leaned closer with a playful smile and pointed to one tiny orange speck of carrot still hiding right beside her left thumbnail!",
+              "dialogue": [
+                {
+                  "character": "Grandpa",
+                  "text": "Aha! One sneaky orange spot is trying to hide beside your thumb!"
+                },
+                {
+                  "character": "Tess",
+                  "text": "Not on my watch! Scrub, scrub, wiggle, scrub—goodbye, sneaky carrot spot!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Tess rinses every slippery bubble cleanly away under clear running water, then pats both hands dry on a fluffy sky-blue towel and holds them up gleaming clean.",
+              "narration": "Tess scrubbed the last orange speck clean away, rinsed all the slippery suds down the drain under clear warm water, and patted her hands dry on a fluffy blue towel until her skin felt fresh and squeaky clean.",
+              "dialogue": [
+                {
+                  "character": "Tess",
+                  "text": "All clean, bright, and lemon-fresh! Not one speck of dirt left!"
+                },
+                {
+                  "character": "Grandpa",
+                  "text": "Now Captain Tess has spotless hands for the sea!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Sailing Clean and Healthy",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Back beside the bubbly tub, Tess steers her bright red toy boat joyfully beneath a towering foam archway while Grandpa watches happily from beside the bathmat.",
+              "narration": "With spotless hands, Tess gently pushed her red sailboat straight beneath the towering white bubble bridge! The boat glided past foamy islands and soapy cliffs while Tess laughed safely, knowing every splash stayed fresh and clean.",
+              "dialogue": [
+                {
+                  "character": "Tess",
+                  "text": "Toot-toot! Clean-hands Captain Tess is sailing straight to Bubble Island!"
+                },
+                {
+                  "character": "Grandpa",
+                  "text": "Smooth waters ahead, Captain! What a healthy crew!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Later in the sunlit kitchen, Tess steps up to the sink to wash her hands again all by herself before carefully arranging crisp red apple slices onto two blue plates with Grandpa.",
+              "narration": "After bath time, Tess remembered her habit all on her own! Before helping Grandpa arrange crisp apple slices and cheese cubes for morning snack, she marched straight to the kitchen sink for another soapy wash.",
+              "dialogue": [
+                {
+                  "character": "Tess",
+                  "text": "Look, Grandpa! I washed again before snack time without even being reminded!"
+                },
+                {
+                  "character": "Grandpa",
+                  "text": "Thank you, super helper! Clean hands make crisp apples taste even sweeter."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Tess and Grandpa crunch apples happily at the kitchen table beside the window, waving out at the white garden rabbit nibbling green clover in the sun.",
+              "narration": "Sitting by the sunny window crunching sweet apples, Tess waved out at her floppy-eared rabbit in the clover. Learning to wash with soap after outdoor play kept her body strong and every playtime healthy and bright. Moral: Clean hands help keep playtime healthy.",
+              "dialogue": [
+                {
+                  "character": "Tess",
+                  "text": "Goodbye, Bunny! Clean hands keep our whole day happy and healthy!"
+                },
+                {
+                  "character": "Grandpa",
+                  "text": "You earned two gold stars today, little captain."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "HAB-03",
+      "title": "The Quiet Toothbrush Band",
+      "age_group": "3-5",
+      "genre": "Good Habits",
+      "description": "At bedtime, Arun and his plush penguin Pip love putting on a noisy toothbrush concert, which makes Arun forget to actually brush his teeth. When the toothpaste cap rolls under the cabinet, Pip's gentle rhythm helps Arun slow down, brush every tooth, and finish with a peaceful bedtime habit.",
+      "characters": [
+        {
+          "name": "Arun",
+          "role": "Main protagonist",
+          "description": "A playful four-year-old boy in cozy star-patterned pajamas who loves music, toy drums, and bedtime adventures."
+        },
+        {
+          "name": "Pip",
+          "role": "Supporting character",
+          "description": "Arun's small plush penguin buddy whose soft drumbeats remind Arun to finish each calm bedtime step."
+        },
+        {
+          "name": "Mom",
+          "role": "Supporting character",
+          "description": "Arun's loving mother who peeks in to celebrate his clean teeth and quiet bedtime song."
+        }
+      ],
+      "moral": "Taking care of yourself can be part of a happy routine.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Bedtime Concert",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Wearing cozy navy star pajamas in the warm bathroom, Arun hugs his fuzzy plush penguin Pip under one arm and holds his green toothbrush up to his mouth like a concert microphone.",
+              "narration": "Moonlight peeked past the bathroom window as bedtime arrived. Dressed in cozy star pajamas, Arun tucked his plush penguin Pip tightly under one arm and raised his green toothbrush like a shiny stage microphone for their nightly show.",
+              "dialogue": [
+                {
+                  "character": "Arun",
+                  "text": "Ladies and gentlemen, welcome to Arun and Pip's Big Bedtime Toothbrush Band!"
+                },
+                {
+                  "character": "Mom",
+                  "text": "Have fun, bandleader—just make sure those bristles actually meet your teeth!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Arun sits cross-legged on the bathmat banging a colorful wooden toy drum loudly with two drumsticks while his dry toothbrush and toothpaste sit forgotten up on the sink edge.",
+              "narration": "Arun sang a silly penguin chorus at the top of his lungs and spotted his round toy drum by the hamper. Soon he was thumping loud beats across the bathmat while his poor toothbrush stayed completely dry by the faucet!",
+              "dialogue": [
+                {
+                  "character": "Arun",
+                  "text": "Boom-ba-boom-ba-crash! Playing the drum is way louder and funnier than brushing!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Arun pauses and looks at Pip sitting upright on the counter, gently tapping Pip's soft felt flippers against the wood in a quiet, steady tap-tap rhythm beside the sink.",
+              "narration": "Then Arun looked at little Pip sitting beside the soap dish and tapped Pip's soft felt flippers in a gentle beat. The soft rhythm reminded Arun that the bedtime band had real jobs to finish: squeeze, brush, rinse, and snuggle.",
+              "dialogue": [
+                {
+                  "character": "Arun",
+                  "text": "Tap, tap, tap! You are right, Pip—a toothbrush band has to brush teeth first!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "The Runaway Cap",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Standing on his stool, Arun twists the small white cap off his mint toothpaste and squeezes a neat green dot onto the bristles—just as the round cap slips and bounces toward the floor.",
+              "narration": "Arun climbed onto his stool and twisted off the toothpaste cap. Just as he squeezed a neat pea-sized dot of minty paste onto his bristles, the slippery white cap popped from his fingers and bounced across the tile!",
+              "dialogue": [
+                {
+                  "character": "Arun",
+                  "text": "Whoa! Stop, little runaway cap! Where are you rolling?!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Arun drops to his knees peering gloomily into the dark narrow gap beneath the bathroom sink cabinet while a grumpy pout creases his cheeks.",
+              "narration": "Roll, bounce, clink! The cap vanished deep underneath the bathroom cabinet where Arun's fingers could not reach. Arun felt a grumpy grumble rising—leaving the cap there felt tempting, yet without it, the toothpaste would turn crusty and dry by sunrise.",
+              "dialogue": [
+                {
+                  "character": "Arun",
+                  "text": "Ugh! Now my concert is spoiled, and the toothpaste will dry up before morning!"
+                },
+                {
+                  "character": "Mom",
+                  "text": "Everything okay in there, musician? Remember—slow breath before grumbling!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Arun takes a slow breath, sets Pip safely on a dry folded hand towel away from water splashes, and notices a long wooden bath-toy ladle resting in the tub basket.",
+              "narration": "Arun took a deep breath and hugged Pip for luck. Gently setting Pip onto a dry folded towel so the penguin stayed clean, Arun spotted a long wooden bath ladle in the toy basket that could reach right under the cabinet.",
+              "dialogue": [
+                {
+                  "character": "Arun",
+                  "text": "Sit safe right here, Pip! This long wooden spoon can rescue our runaway cap!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Scrub to the Beat",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Lying flat on his tummy, Arun slides the wooden ladle smoothly under the cabinet and scoops the shiny white toothpaste cap back out onto the bathmat with a triumphant grin.",
+              "narration": "Slide, scoop, and swish! The long wooden spoon nudged the white cap straight back out onto the sunny bathmat. Arun hopped up grinning, set the rescued cap right beside Pip, and lifted his minty toothbrush.",
+              "dialogue": [
+                {
+                  "character": "Arun",
+                  "text": "Rescue complete! Now our quiet toothbrush band can really begin!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Trying to wiggle his hips and sing loudly while brushing, Arun waves his foamy toothbrush slightly too wide and flicks a tiny white dab of toothpaste foam right onto Pip's orange felt beak.",
+              "narration": "Arun tried to dance, wiggle, and sing loud verses all at the exact same moment he brushed. His elbow bumped wide—flick! A tiny snowy puff of minty foam landed right on the tip of Pip's orange beak!",
+              "dialogue": [
+                {
+                  "character": "Arun",
+                  "text": "Oops! Sorry, Pip! You don't need a minty bubble mustache!"
+                },
+                {
+                  "character": "Mom",
+                  "text": "Haha! Gentle circles keep foam on teeth instead of penguins, Arun!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "After wiping Pip's beak carefully with a soft damp corner of washcloth, Arun stands steadily in front of the mirror and brushes his front, side, and back molars in calm little circles.",
+              "narration": "Arun wiped Pip gently with a damp cloth, then stood calmly before the mirror. Humming a soft, steady penguin lullaby inside his head, he brushed his front teeth, back molars, and sneaky inside corners in neat, careful circles.",
+              "dialogue": [
+                {
+                  "character": "Arun",
+                  "text": "Soft little circles, top and bottom, back and front—cleaning every tooth to Pip's calm beat!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "A Soft Goodnight Song",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Arun spits neatly, rinses his brush cleanly, twists the rescued white cap tightly back onto the toothpaste tube, and tucks his toy drum peacefully inside its basket.",
+              "narration": "When his timer sand ran down, Arun rinsed his mouth with cool water, washed his brush clean, and twisted the rescued cap snugly onto the tube. Last of all, he tucked his toy drum quietly away for sleep.",
+              "dialogue": [
+                {
+                  "character": "Arun",
+                  "text": "Teeth sparkly, cap tight, drum tucked in. All four bedtime steps finished!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "In Arun's cozy moonlit bedroom, Mom smiles warmly from the bedside chair as Arun slides under his patchwork quilt hugging Pip and humming a gentle, sleepy final tune.",
+              "narration": "Mom walked into the cozy bedroom and gave Arun a warm smile as he snuggled beneath his patchwork quilt. Instead of loud banging, Arun sang a soft, peaceful final verse to his penguin bandmate.",
+              "dialogue": [
+                {
+                  "character": "Mom",
+                  "text": "What a sweet, gentle ending to the toothbrush band! Let me see that sparkly smile."
+                },
+                {
+                  "character": "Arun",
+                  "text": "Fresh and minty! Pip's quiet beat helped me take care of every tooth!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Arun rests peacefully on his fluffy pillow with closed eyes and a content smile while Pip sits tucked under his arm in soft silver moonlight.",
+              "narration": "Arun closed his eyes feeling fresh, cozy, and proud. Caring for himself each night did not have to feel like a boring chore—with a gentle song, it became his favorite happy bedtime routine. Moral: Taking care of yourself can be part of a happy routine.",
+              "dialogue": [
+                {
+                  "character": "Mom",
+                  "text": "Goodnight, my clean-toothed bandleader. Sweet dreams to you and Pip."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

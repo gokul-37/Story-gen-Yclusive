@@ -1,0 +1,628 @@
+{
+  "age_group": "3-5",
+  "genre": "Faith",
+  "stories": [
+    {
+      "story_id": "FAI-01",
+      "title": "The Lantern at the Window",
+      "age_group": "3-5",
+      "genre": "Faith",
+      "description": "Amira looks forward to hanging her golden star lantern outdoors for the neighborhood festival walk, until a sudden evening windstorm threatens to cancel everything. Guided by Grandma's steady hope, Amira lights the window indoors and discovers neighbors gathering warmly out of the rain.",
+      "characters": [
+        {
+          "name": "Amira",
+          "role": "Main protagonist",
+          "description": "A hopeful six-year-old girl who loves bright neighborhood celebrations and golden lanterns."
+        },
+        {
+          "name": "Grandma",
+          "role": "Supporting character",
+          "description": "Amira's wise, peaceful grandmother whose gentle faith helps her stay hopeful when plans change."
+        }
+      ],
+      "moral": "Faith can give hope and courage when plans change.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Festival Evening",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "On a cozy neighborhood porch decorated with paper garlands, Amira carefully polishes a golden star-shaped glass lantern while Grandma steadies a brass hanging hook beside the door.",
+              "narration": "All week long, Amira's street had buzzed with excitement for the evening Neighborhood Lantern Walk. On the front porch, Amira carefully polished every glass panel of their golden star lantern beside Grandma, imagining the whole sidewalk glowing warmly after sunset.",
+              "dialogue": [
+                {
+                  "character": "Amira",
+                  "text": "Look how bright our golden star shines, Grandma! Tonight every porch on our block will glow together!"
+                },
+                {
+                  "character": "Grandma",
+                  "text": "It looks radiant, sweetie. Let's hang it neatly where everyone strolling past can enjoy the light."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Dark slate storm clouds surge swiftly across the twilight sky as gusty wind whips autumn leaves across the porch and bends nearby garden trees sideways.",
+              "narration": "Just before dusk, dark storm clouds swept swiftly across the purple sky! Sharp gusts rattled the porch wind chimes and sent heavy raindrops splashing onto the steps. Amira pressed against the glass door, heartbroken that the whole outdoor festival looked ruined.",
+              "dialogue": [
+                {
+                  "character": "Amira",
+                  "text": "Oh no, Grandma! Look at that wind and pouring rain! Nobody can walk outside tonight—our festival is ruined!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Inside the warm living room, Grandma wraps a comforting arm gently around Amira's shoulders and gestures peacefully toward the wide front parlor window facing the street.",
+              "narration": "Grandma hugged Amira warmly and reminded her gently that faith doesn't stop storms—instead, it gives us quiet hope and courage when plans suddenly change. Even if they couldn't walk outside, their lantern light didn't have to go dark.",
+              "dialogue": [
+                {
+                  "character": "Grandma",
+                  "text": "Storms change our plans, Amira, yet faith helps us look for a new way to share light. What if we turn our living room into a cozy lantern gathering?"
+                },
+                {
+                  "character": "Amira",
+                  "text": "Inside? Can neighbors still see our light through the rain?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "A Flicker in the Storm",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Heavy rain drums violently against the windowpane while the empty outdoor porch hook swings wildly in the gale and indoor ceiling lamps briefly flicker twice.",
+              "narration": "Thunder rumbled softly outside as rain drummed down the street, making the outdoor porch hook swing wildly in the wind. Inside, the parlor lamps flickered twice—and Amira held her star lantern tightly, wishing the weather would listen.",
+              "dialogue": [
+                {
+                  "character": "Amira",
+                  "text": "Even our porch hook is blowing sideways! How can one little lantern shine through this noisy storm?"
+                },
+                {
+                  "character": "Grandma",
+                  "text": "Let's test it somewhere sheltered and steady instead of fighting the wind."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Grandma sets the golden star lantern safely upon a wide polished oak windowsill inside, switching on its warm steady amber glow right behind the rain-streaked glass.",
+              "narration": "Grandma placed the golden lantern securely on the wide oak windowsill right behind the front glass, safe from wind and splashing puddles. Warm amber starlight spilled softly across the dark, rainy porch outside.",
+              "dialogue": [
+                {
+                  "character": "Grandma",
+                  "text": "There! One steady flame in a window tells the whole street that hope and warmth are still awake tonight."
+                },
+                {
+                  "character": "Amira",
+                  "text": "Please help our neighbors stay safe—and let them see our warm light."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Pressing close to the cool window glass, Amira gasps with sudden joy as a bright warm orange lantern clicks on inside the front window of the cottage across the street.",
+              "narration": "Amira whispered a quiet prayer of hope while gazing out at the rainy street. Suddenly, she gasped in delight—across the puddled road, a bright orange lantern had just appeared in Mrs. Patel's front window in answer!",
+              "dialogue": [
+                {
+                  "character": "Amira",
+                  "text": "Grandma, LOOK! Mrs. Patel put her lantern in her window too—she saw ours shining!"
+                },
+                {
+                  "character": "Grandma",
+                  "text": "See how courage spreads gently from one window to the next?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Songs Indoors",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Minutes later, three smiling neighbors step onto the covered porch shaking out bright umbrellas while holding small glowing paper lanterns and trays of warm cinnamon biscuits.",
+              "narration": "Ten minutes later, a cheerful knock sounded at the front door! Three next-door neighbors stood beneath umbrellas holding glowing hand lanterns and plates of warm cinnamon biscuits—drawn straight over by the inviting golden star in Amira's window.",
+              "dialogue": [
+                {
+                  "character": "Grandma",
+                  "text": "Come right inside out of the rain, friends! Amira hoped our window light would bring our festival indoors!"
+                },
+                {
+                  "character": "Amira",
+                  "text": "Yay! You brought your colorful lanterns and warm biscuits too!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Amira cheerfully arranges plush floor cushions and hands out paper cups of warm spiced apple cider while neighbors place glowing blue, green, and amber lanterns near the parlor window.",
+              "narration": "Amira hurried happily to pass out cozy rug cushions and steaming cups of sweet apple cider. Soon a rainbow ring of glowing blue, green, and amber lanterns lined the wide parlor windowsill, turning the room golden!",
+              "dialogue": [
+                {
+                  "character": "Amira",
+                  "text": "Look at our indoor constellation! Every color lantern is glowing safely together!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Sitting comfortably in a warm circle on the living-room rug beside the glowing window, neighbors clap gently in time while Grandma leads a joyful neighborhood festival song.",
+              "narration": "Outside, wind and rain tapped steadily against the glass, yet inside the room felt warm, peaceful, and bright. Grandma began a joyful neighborhood harvest song while everyone clapped and sang happily together.",
+              "dialogue": [
+                {
+                  "character": "Grandma",
+                  "text": "Even when rain cancels our plans, thankful hearts make their own sunshine indoors!"
+                },
+                {
+                  "character": "Amira",
+                  "text": "This indoor festival feels even cozier than walking down the block!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Steady Light",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Looking out through the clear windowpane as rain softens to a gentle mist, Amira sees warm lantern glows shining behind windowpanes all up and down the peaceful street.",
+              "narration": "Peeking down the block later, Amira smiled wide! House after house up and down the quiet wet street had placed glowing lanterns behind its front windows—celebrating the festival together in a brand-new, gentle way.",
+              "dialogue": [
+                {
+                  "character": "Amira",
+                  "text": "Every house down our whole street looks like a string of warm golden stars!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "After neighbors head home with warm goodbyes, Amira leans peacefully against Grandma's side near the window, watching the golden star lantern shine steadily above empty cider mugs.",
+              "narration": "When the last guests stepped homeward under clearing clouds, Amira rested her head gently against Grandma's shoulder. Holding onto hope when plans broke apart had turned tears of disappointment into one of her favorite nights ever.",
+              "dialogue": [
+                {
+                  "character": "Grandma",
+                  "text": "How does your heart feel now, little lantern keeper?"
+                },
+                {
+                  "character": "Amira",
+                  "text": "Peaceful and brave! Even when storms change everything, our light still finds a way."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "The golden star lantern glows softly in the dark parlor window as silver moonlight breaks gently through parting clouds over the glistening rooftops outside.",
+              "narration": "Silver moonlight slipped gently through the parting clouds over glistening rooftops while their golden lantern kept quiet watch in the window. Faith had steadied Amira's heart and kept their joyful light shining bright. Moral: Faith can give hope and courage when plans change.",
+              "dialogue": [
+                {
+                  "character": "Amira",
+                  "text": "Goodnight, golden star lantern. Thank you for bringing everyone together tonight."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "FAI-02",
+      "title": "A Seed and a Promise",
+      "age_group": "3-5",
+      "genre": "Faith",
+      "description": "In the community garden in early spring, Jonah plants a striped sunflower seed and expects a tall golden flower almost right away—only to see bare brown earth day after day. With Pastor Lee's wise encouragement, Jonah learns that quiet trust, daily care, and patient time bring hidden growth to light.",
+      "characters": [
+        {
+          "name": "Jonah",
+          "role": "Main protagonist",
+          "description": "An eager six-year-old gardener who wants his tiny seed to grow tall quickly and learns patience along the way."
+        },
+        {
+          "name": "Pastor Lee",
+          "role": "Supporting character",
+          "description": "A kind neighborhood pastor who tends the community garden and teaches how faith and patience grow quietly."
+        }
+      ],
+      "moral": "Some good things need trust, care, and time.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Planting Day",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "On a sunny early-spring morning in a wooden community garden bed, Jonah presses one striped sunflower seed gently into dark damp soil while Pastor Lee holds a green watering can nearby.",
+              "narration": "Warm spring sunshine thawed the community garden as Jonah knelt beside Pastor Lee in his muddy gardening gloves. Carefully, Jonah tucked one plump striped sunflower seed into soft brown soil and patted a cozy earth blanket over it.",
+              "dialogue": [
+                {
+                  "character": "Jonah",
+                  "text": "Grow super tall and golden, little seed! I hope you bloom bigger than a dinner plate!"
+                },
+                {
+                  "character": "Pastor Lee",
+                  "text": "Give it a gentle sprinkle of water, Jonah. Now comes the quiet part—trusting what happens underground."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Three mornings later, Jonah crouches impatiently with a tiny magnifying lens staring at the completely bare brown earth above his seed while neighboring radish rows already show green sprouts.",
+              "narration": "Three whole days passed, and Jonah hurried back straight after breakfast. Yet while nearby radish rows sprouted tiny green leaves, Jonah's patch of brown dirt looked completely empty—not even one tiny green curl peeked out!",
+              "dialogue": [
+                {
+                  "character": "Jonah",
+                  "text": "Hey! Everything else is sprouting already—nothing is happening here! Did my seed fall asleep?"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Pastor Lee sits beside Jonah on the wooden planter edge and uses a twig to sketch tiny roots stretching deep downward before a small green shoot reaches up toward the sun.",
+              "narration": "Seeing Jonah's worried frown, Pastor Lee sat kindly beside him and sketched a picture in the garden path. He explained that big sunflowers always grow strong invisible roots deep in the dark earth first before rising toward sunlight.",
+              "dialogue": [
+                {
+                  "character": "Pastor Lee",
+                  "text": "Faith works just like gardening, Jonah! Even when the top looks empty, patient work is happening underground."
+                },
+                {
+                  "character": "Jonah",
+                  "text": "So my seed isn't sleeping—it is busy building strong roots first?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Tempted to Peek",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Two more days pass; Jonah kneels alone over the bare brown garden spot holding a small silver garden trowel, staring uncertainly at the smooth untouched soil.",
+              "narration": "On day five, the brown garden patch still showed zero green leaves! Jonah picked up his shiny little trowel, tempted to scoop aside just one pinch of dirt underneath to peek whether his seed had cracked open yet.",
+              "dialogue": [
+                {
+                  "character": "Jonah",
+                  "text": "Just one tiny quick peek underground wouldn't hurt... would it? Just to be sure it is really growing?"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Jonah stops with the silver trowel hovering an inch above the damp dirt, remembering Pastor Lee's twig drawing of delicate white baby roots growing downward.",
+              "narration": "Right before his trowel touched the soil, Jonah froze! If fragile white roots were already reaching deep down in the dark, digging them up just to check would snap them apart! Trusting meant letting hidden growth stay undisturbed.",
+              "dialogue": [
+                {
+                  "character": "Jonah",
+                  "text": "No! Digging it up to peek could hurt its baby roots! Even without seeing it, I have to trust and keep caring."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Setting the trowel neatly back in his basket, Jonah lifts his yellow watering can to sprinkle cool droplets gently over the soil and plucks two stray dandelions nearby.",
+              "narration": "Jonah laid the trowel gently aside and lifted his yellow watering can instead. He gave the bare brown earth a soft rain shower of cool water and cleared two thirsty weeds away so his hidden seed had room.",
+              "dialogue": [
+                {
+                  "character": "Jonah",
+                  "text": "Here is your morning drink, little seed! Keep stretching strong roots down below!"
+                },
+                {
+                  "character": "Pastor Lee",
+                  "text": "Good self-control, Jonah! Gentle daily care is what helps seeds thrive."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "A Tiny Green Promise",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "On day eight in bright morning dew, Jonah jogs up beside Pastor Lee and gasps joyfully as a vibrant curved green sprout pushes cleanly upward through the dark garden soil.",
+              "narration": "After eight patient mornings of faithful watering, Jonah jogged down the garden path—and stopped dead with a huge gasp! Pushing bravely through the dark brown soil stood a bright, curved emerald sprout lifting its seed coat toward the morning sun!",
+              "dialogue": [
+                {
+                  "character": "Jonah",
+                  "text": "Pastor Lee!! Look! A real green sprout! It WAS growing underground the whole entire time!"
+                },
+                {
+                  "character": "Pastor Lee",
+                  "text": "Praise God for steady patience, Jonah! Your trust kept those unseen roots safe!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Jonah carefully pushes a smooth painted wooden marker stake into the soil beside the tender green stem to guard it from stray watering hoses and feet.",
+              "narration": "Jonah knelt gently to tap a smooth wooden marker stick beside his fragile baby sprout so nobody would step near it by accident. Watching tiny new leaves unfold each morning made daily care feel twice as joyful!",
+              "dialogue": [
+                {
+                  "character": "Jonah",
+                  "text": "There! A sturdy wooden guard post so wind and hoses won't bump your stem!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Weeks pass in bright summer warmth; Jonah stands smiling beside Pastor Lee measuring a thick, fuzzy green sunflower stalk stretching higher than Jonah's shoulder with a plump bud at top.",
+              "narration": "Week after sunny week, Jonah watered, pulled weeds, and watched in amazement. Because those hidden early roots had anchored deep without disturbance, the sturdy stem shot up taller than Jonah's shoulders—crowned with a thick green flower bud!",
+              "dialogue": [
+                {
+                  "character": "Pastor Lee",
+                  "text": "Just look how tall those deep unseen roots carried this stem, Jonah!"
+                },
+                {
+                  "character": "Jonah",
+                  "text": "I am so glad I didn't dig it up on day five just to peek!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Standing Tall",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "A magnificent golden sunflower towers proudly above the garden fence in warm July sunlight, its wide sunny petals turning brightly toward the sky while fuzzy bees hum peacefully around it.",
+              "narration": "By midsummer, the green bud unfurled into a dazzling golden sunflower towering far above the wooden fence! Friendly honeybees buzzed softly around its wide bright face as warm sunlight danced across every golden petal.",
+              "dialogue": [
+                {
+                  "character": "Jonah",
+                  "text": "Look up there, Pastor Lee! It is taller than BOTH of us—and bright as the sun!"
+                },
+                {
+                  "character": "Pastor Lee",
+                  "text": "All from one tiny seed given trust, water, and patient time!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "At the neighboring garden box, Jonah kneels kindly beside a younger girl staring glumly at bare soil, handing her two striped sunflower seeds with an encouraging smile.",
+              "narration": "When a younger neighbor looked worried because her newly planted bean box still showed only bare dirt, Jonah knelt right beside her and shared the secret Pastor Lee had taught him back in spring.",
+              "dialogue": [
+                {
+                  "character": "Jonah",
+                  "text": "Don't worry if it looks empty today! Seeds grow secret roots underground first—keep watering gently and trust!"
+                },
+                {
+                  "character": "Pastor Lee",
+                  "text": "Passing on patient hope is the finest harvest in this garden, Jonah."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Jonah and Pastor Lee stand smiling peacefully beneath the towering golden sunflower blooming brightly against blue sky and fluffy white clouds.",
+              "narration": "Standing beneath his tall golden sunflower, Jonah smiled up at the bright petals swaying in the breeze. The most wonderful things in life never bloomed in one rushed afternoon—they grew through quiet trust, faithful care, and time. Moral: Some good things need trust, care, and time.",
+              "dialogue": [
+                {
+                  "character": "Jonah",
+                  "text": "Thank you for teaching me how to wait and care, Pastor Lee!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "FAI-03",
+      "title": "The Bridge of Quiet Prayers",
+      "age_group": "3-5",
+      "genre": "Faith",
+      "description": "Crossing a wooden village footbridge on the way to a neighborhood welcome gathering, Noor freezes with nervous butterflies about reading a greeting aloud. With Auntie Salma's calm presence and a quiet prayer on the bridge, Noor finds faith to steady her heart and take a brave first step.",
+      "characters": [
+        {
+          "name": "Noor",
+          "role": "Main protagonist",
+          "description": "A thoughtful six-year-old girl who wants to welcome new village families bravely despite stage-fright butterflies."
+        },
+        {
+          "name": "Auntie Salma",
+          "role": "Supporting character",
+          "description": "Noor's gentle, supportive aunt who listens closely and reminds her how quiet faith steadies nervous steps."
+        }
+      ],
+      "moral": "Faith can steady us as we take a brave next step.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Across the Footbridge",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "On a sunny morning, Noor walks hand in hand with Auntie Salma across a charming arched wooden footbridge over a clear babbling creek leading toward the village community hall.",
+              "narration": "Morning sunlight sparkled across the gentle creek as Noor walked hand in hand with Auntie Salma across the arched wooden footbridge. Today was the neighborhood welcome gathering, and Noor had been chosen to read a short welcome greeting for new families.",
+              "dialogue": [
+                {
+                  "character": "Auntie Salma",
+                  "text": "What a bright morning for a gathering! How do you feel about reading our welcome card, Noor?"
+                },
+                {
+                  "character": "Noor",
+                  "text": "I practiced every word at home, Auntie... yet right now my tummy feels full of zooming butterflies!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Halfway across the wooden bridge, Noor stops still clutching her folded greeting card tightly while gazing anxiously ahead at crowds of neighbors settling onto benches inside the open hall.",
+              "narration": "Halfway across the footbridge, Noor's sneakers stopped moving! Ahead through the open hall archway, dozens of cheerful neighbors were already taking seats. What if her voice shook, or everyone stared while she forgot every line?",
+              "dialogue": [
+                {
+                  "character": "Noor",
+                  "text": "So many people are already sitting inside! What if I freeze completely when everybody turns to look at me?"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Auntie Salma kneels gently beside Noor at the warm wooden bridge railing, holding both of Noor's trembling hands calmly while the clear creek ripples peacefully below.",
+              "narration": "Auntie Salma did not hurry Noor or tell her not to feel scared. Instead, she knelt calmly beside the wooden rail, held Noor's hands warmly, and invited her to pause right on the bridge for a quiet prayer.",
+              "dialogue": [
+                {
+                  "character": "Auntie Salma",
+                  "text": "Let's pause right here above the water. When our hearts feel shaky, we can ask God for steady calm—then take just one brave step."
+                },
+                {
+                  "character": "Noor",
+                  "text": "Just ask for steady calm... and take one step at a time?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Butterflies in the Hall",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Standing peacefully on the sunlit wooden bridge, Noor closes her eyes softly while holding Auntie Salma's hand as gentle wind rustles green willow leaves nearby.",
+              "narration": "Noor closed her eyes and listened to the calm creek rippling below the bridge. In her heart, she whispered a simple prayer—asking not to be fearless or loud, just steady enough to share a kind welcome.",
+              "dialogue": [
+                {
+                  "character": "Noor",
+                  "text": "Please steady my racing heart, and help my voice bring kindness to our new neighbors."
+                },
+                {
+                  "character": "Auntie Salma",
+                  "text": "Ready to cross the rest of this bridge together, little sparrow?"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Inside the sunlit community hall, rows of friendly neighbors smile warmly toward the low wooden speaking platform as the host calls Noor's name and Auntie Salma squeezes her hand.",
+              "narration": "Inside the bright hall, friendly faces smiled from wooden benches. When the community host cheerfully called Noor's name and every single person turned warmly toward her, Noor's throat suddenly felt tight all over again!",
+              "dialogue": [
+                {
+                  "character": "Noor",
+                  "text": "Oh... everyone really IS looking right at me..."
+                },
+                {
+                  "character": "Auntie Salma",
+                  "text": "Look right at me in the front row, Noor. Remember our bridge—just begin with one honest sentence."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Standing nervously on the low wooden platform clutching her card, Noor starts to speak and her voice catches slightly; she spots Auntie Salma nodding softly in the front row and takes a calm breath.",
+              "narration": "Stepping onto the platform, Noor opened her card—and on her very first word, her voice caught slightly! Pausing without running away, she looked straight at Auntie Salma's loving nod in the front row and remembered she was not alone.",
+              "dialogue": [
+                {
+                  "character": "Noor",
+                  "text": "Okay... quiet prayer, deep breath, one honest sentence first."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "One Brave Sentence",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Noor lifts her chin bravely and speaks clearly into the quiet sunny hall while smiling neighbors nod warmly and lean forward to listen.",
+              "narration": "Noor lifted her chin and spoke her very first honest sentence clearly across the quiet room. Immediately, seeing warm encouraging smiles on every face melted the frozen butterflies inside her chest!",
+              "dialogue": [
+                {
+                  "character": "Noor",
+                  "text": "Good morning, everyone! My knees feel a tiny bit wiggly up here, yet I am so happy to welcome our new neighbors!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Reading smoothly from her card with a bright smile, Noor gestures toward a newly arrived family seated near the middle row who beam and wave warmly back.",
+              "narration": "Her voice grew clearer and warmer with each line! A newly moved-in family sitting near the middle bench beamed brightly as Noor wished them peaceful mornings, friendly sidewalks, and joyful evenings in the village.",
+              "dialogue": [
+                {
+                  "character": "Noor",
+                  "text": "May your new home be filled with warm bread, helpful neighbors right next door, and lots of laughter!"
+                },
+                {
+                  "character": "Auntie Salma",
+                  "text": "Bravo, Noor! Clear as a bell!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Warm applause fills the sunny hall as Noor gives a happy bow and hops down straight into Auntie Salma's proud hug beside the front row.",
+              "narration": "Warm, joyful clapping echoed across the wooden rafters as Noor finished! She hopped lightly off the platform feeling ten feet tall and wrapped Auntie Salma in the biggest hug.",
+              "dialogue": [
+                {
+                  "character": "Auntie Salma",
+                  "text": "You took that brave first step straight from your heart, Noor! Look how happy everyone is!"
+                },
+                {
+                  "character": "Noor",
+                  "text": "Once I started with one sentence, the scary part disappeared!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Walking Steady Home",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "After the welcome program beside the lemonade table, a girl from the newly arrived family walks brightly over to Noor with a grateful grin.",
+              "narration": "During refreshments afterward, a young girl from the new family walked straight over to thank Noor! Hearing Noor admit she felt a little nervous onstage had helped the new girl feel brave enough to say hello too.",
+              "dialogue": [
+                {
+                  "character": "Noor",
+                  "text": "I am so glad you liked the welcome! Would you like to see the creek bridge with us?"
+                },
+                {
+                  "character": "Auntie Salma",
+                  "text": "Your brave voice just helped someone else feel right at home!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Walking back across the sunlit wooden footbridge in golden late-afternoon light, Noor skips lightly beside Auntie Salma over the sparkling creek water.",
+              "narration": "Walking home across the wooden footbridge later, Noor skipped smoothly beside her aunt above the sparkling creek. The water sang the exact same peaceful tune as morning, yet Noor walked taller and braver inside.",
+              "dialogue": [
+                {
+                  "character": "Noor",
+                  "text": "Whenever I feel shaky about trying something big, I will remember pausing right here on our bridge!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Noor pauses briefly by the wooden bridge rail holding Auntie Salma's hand as warm sunset gleams over the quiet village creek behind them.",
+              "narration": "Holding Auntie Salma's hand in the warm sunset glow, Noor smiled. Quiet faith hadn't magically chased every butterfly away—yet it had steadied her heart when courage mattered most, helping her take that brave next step. Moral: Faith can steady us as we take a brave next step.",
+              "dialogue": [
+                {
+                  "character": "Auntie Salma",
+                  "text": "Peaceful faith always steadies your feet, Noor—one brave step at a time."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

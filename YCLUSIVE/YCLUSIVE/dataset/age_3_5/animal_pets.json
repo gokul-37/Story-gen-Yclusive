@@ -1,0 +1,642 @@
+{
+  "age_group": "3-5",
+  "genre": "Animal & Pets",
+  "stories": [
+    {
+      "story_id": "PET-01",
+      "title": "Puddle's Umbrella",
+      "age_group": "3-5",
+      "genre": "Animal & Pets",
+      "description": "After a spring rain shower, Lena takes her nervous puppy Puddle out to explore the wet backyard garden. When dripping leaves and a wind-flipped umbrella startle Puddle, Lena slows down, gives him time to sniff safely, and learns how gentle patience helps a pet feel brave.",
+      "characters": [
+        {
+          "name": "Lena",
+          "role": "Main protagonist",
+          "description": "A gentle four-year-old girl in bright yellow rain boots who loves helping her shy puppy feel safe outdoors."
+        },
+        {
+          "name": "Puddle",
+          "role": "Supporting character",
+          "description": "Lena's spotted little brown-and-white puppy who gets startled by sudden splashes and flapping wind."
+        }
+      ],
+      "moral": "Patience helps a pet feel safe.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Drops in the Garden",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "On the wooden back porch wearing shiny yellow rain boots and a polka-dot raincoat, Lena gently clips a soft blue leash onto her spotted puppy Puddle while wet garden flowers sparkle outside.",
+              "narration": "The spring rain shower had just ended, leaving the backyard garden smelling cool and green. Lena buckled her yellow rain boots and gently clipped a soft blue leash onto Puddle so her little puppy could sniff the wet flowers.",
+              "dialogue": [
+                {
+                  "character": "Lena",
+                  "text": "Come on, Puddle! The rain stopped, and the garden looks shiny and brand new!"
+                },
+                {
+                  "character": "Puddle",
+                  "text": "Yip! Sniff-sniff!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Along the stone path, Puddle stretches his nose cautiously toward a broad tulip leaf—just as a heavy leftover raindrop splashes onto his pink nose, making him hop back with wide startled eyes.",
+              "narration": "Puddle trotted softly down the path and stretched his nose toward a tall green tulip leaf. Plip-splash! A big cold raindrop slid right off the leaf onto his nose, startling Puddle backward with a nervous squeak.",
+              "dialogue": [
+                {
+                  "character": "Puddle",
+                  "text": "Yip! Ruff!"
+                },
+                {
+                  "character": "Lena",
+                  "text": "Oh, poor puppy! That cold drop surprised your nose, didn't it?"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Lena kneels gently on the damp flagstones and holds out a small closed yellow umbrella sideways so Puddle can sniff the curved wooden handle at his own pace.",
+              "narration": "Lena ran back to the porch and brought her small yellow umbrella to keep dripping leaves off Puddle. Instead of popping it open suddenly over his head, she knelt down calmly and let Puddle sniff it first.",
+              "dialogue": [
+                {
+                  "character": "Lena",
+                  "text": "See, Puddle? This is just my sunny umbrella. You can sniff it as long as you want before I open it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "A Sudden Gust",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "As Lena slowly clicks the umbrella open, a sudden playful breeze catches underneath and flips the yellow dome inside out like a giant bowl; Puddle barks sharply and tucks behind Lena's rain boots.",
+              "narration": "Lena opened the umbrella slowly, yet a cheeky gust of wind swept across the fence and flipped the yellow cloth straight inside out! Puddle gave two startled barks and pressed tightly behind Lena's yellow boots.",
+              "dialogue": [
+                {
+                  "character": "Puddle",
+                  "text": "Woof! Woof!"
+                },
+                {
+                  "character": "Lena",
+                  "text": "Whoa! Silly wind turned our umbrella into a big yellow tulip!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Sitting calmly down on a flat garden stone beside trembling Puddle, Lena folds her hands gently and strokes his silky ears instead of tugging his leash forward.",
+              "narration": "Puddle's tail tucked low between his paws, and he shivered near the rosebush. Lena knew pulling his leash or hurrying forward would only frighten him more, so she sat right down beside him and spoke softly.",
+              "dialogue": [
+                {
+                  "character": "Lena",
+                  "text": "It is all right, little Puddle. You don't have to be brave fast. We can wait right here together."
+                },
+                {
+                  "character": "Puddle",
+                  "text": "Whimper..."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Lena snaps the flipped umbrella smoothly back into shape, closes it softly, and lays it still across her lap while Puddle slowly stretches his nose out to sniff.",
+              "narration": "Lena fixed the umbrella gently, folded it shut, and held it completely still on the stones. After a quiet minute, Puddle's ears perked back up, and he crept closer to sniff the soft yellow cloth.",
+              "dialogue": [
+                {
+                  "character": "Lena",
+                  "text": "Good sniffing, Puddle! Look—no scary noise, just our gentle umbrella."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "One Brave Step",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Lena opens the umbrella low near her shoulder to shield both of them from overhanging leaves, walking slowly toward a dry sunny stone beside orange marigolds while Puddle trots cautiously beside her.",
+              "narration": "Now Lena opened the umbrella low near her shoulder so the wind could not flip it, creating a cozy little yellow tent above them both. Step by unhurried step, Puddle trotted close beside her boots toward the marigolds.",
+              "dialogue": [
+                {
+                  "character": "Lena",
+                  "text": "Step by step, Puddle! Look how bright and dry it is under our yellow roof!"
+                },
+                {
+                  "character": "Puddle",
+                  "text": "Sniff-sniff..."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "A breeze rustles a damp lilac bush nearby, shaking down three sparkling drops; Puddle freezes with ears lifted, and Lena immediately halts beside him without pulling his collar.",
+              "narration": "Swish! Another breeze shook three sparkly drops off a lilac branch nearby. Puddle froze in his tracks with wide eyes, so Lena stopped right beside him too—giving him quiet time to look and listen.",
+              "dialogue": [
+                {
+                  "character": "Lena",
+                  "text": "We can pause as long as you need, buddy. Take a good look—just raindrops saying hello."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "With a joyful wag of his spotted tail, Puddle steps boldly forward to touch a bright orange marigold petal with his nose under the shelter of Lena's low yellow umbrella.",
+              "narration": "Seeing that nothing chased him and Lena stayed calm beside him, Puddle relaxed! His little spotted tail began wagging side to side as he stretched up to sniff a sunny orange marigold under their cozy umbrella.",
+              "dialogue": [
+                {
+                  "character": "Puddle",
+                  "text": "Arf! Arf!"
+                },
+                {
+                  "character": "Lena",
+                  "text": "Hooray! You smelled the marigolds all by yourself, brave explorer!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Cozy and Safe",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Lena and Puddle stroll happily along the winding garden path beneath green trees as sunlight breaks through clouds and Puddle hops cheerfully over a tiny shallow rain puddle.",
+              "narration": "Soon Puddle was trotting happily down the garden path under the sunlit trees. When they reached a tiny sparkling rain puddle on the stone, Puddle splashed one playful paw right in and wagged even harder!",
+              "dialogue": [
+                {
+                  "character": "Lena",
+                  "text": "Look at you splashing in a real puddle, Puddle—just like your name!"
+                },
+                {
+                  "character": "Puddle",
+                  "text": "Woof! Yip!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Back on the warm dry porch, Lena gently rubs Puddle's muddy little paws with a fluffy green towel next to a clean ceramic water bowl.",
+              "narration": "Back inside on the cozy porch mat, Lena gently dried each little damp paw with a soft green towel and poured fresh cool water into Puddle's favorite ceramic bowl after their big garden walk.",
+              "dialogue": [
+                {
+                  "character": "Lena",
+                  "text": "Four dry paws and cool water for my brave garden puppy!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Puddle curls happily onto his soft fleece rug leaning snugly against Lena's knee while the folded yellow umbrella rests beside the door in warm afternoon sun.",
+              "narration": "Puddle curled up peacefully against Lena's knee, blinking sleepy brown eyes in the warm sunshine. Giving her little pet gentle patience had turned a scary, drippy afternoon into a safe and happy adventure. Moral: Patience helps a pet feel safe.",
+              "dialogue": [
+                {
+                  "character": "Lena",
+                  "text": "Taking things slow helped you feel safe today, sweet Puddle."
+                },
+                {
+                  "character": "Puddle",
+                  "text": "Mmm... yip."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "PET-02",
+      "title": "A Home for Button",
+      "age_group": "3-5",
+      "genre": "Animal & Pets",
+      "description": "When Ollie finds a tiny spiral-shelled snail on a hot sunny doorstep, he puts it inside a dry indoor box, only to watch it curl tightly away. With Aunt May's gentle guidance, Ollie learns what small creatures truly need and creates a cool, leafy outdoor haven beside the garden.",
+      "characters": [
+        {
+          "name": "Ollie",
+          "role": "Main protagonist",
+          "description": "A gentle five-year-old boy who loves discovering tiny backyard creatures and wants to take proper care of them."
+        },
+        {
+          "name": "Button",
+          "role": "Supporting character",
+          "description": "A tiny brown-shelled garden snail searching for cool shade and damp leaves out of the hot afternoon sun."
+        },
+        {
+          "name": "Aunt May",
+          "role": "Supporting character",
+          "description": "Ollie's kind, knowledgeable aunt who helps him learn how outdoor animals stay comfortable and safe."
+        }
+      ],
+      "moral": "Gentle care means learning what a small animal needs.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "The Doorstep Discovery",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Ollie kneels low on the stone back doorstep in his striped overalls, leaning forward with wide curious eyes as a tiny spiral-shelled snail stretches two delicate feelers across the sunlit stone.",
+              "narration": "Ollie was heading out to play when he spotted a tiny snail creeping slowly across the warm back doorstep. Its round brown spiral shell gleamed like a polished coat button, so Ollie smiled softly and whispered a friendly name.",
+              "dialogue": [
+                {
+                  "character": "Ollie",
+                  "text": "Well hello there, little explorer! I am going to name you Button because your shell looks just like a tiny round button!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Bright golden afternoon sunlight beats straight onto the bare concrete step where tiny Button rests exposed, with no cool garden leaves or shady bushes anywhere on the porch stone.",
+              "narration": "As the bright afternoon sun climbed higher, the gray stone doorstep began growing warm under Ollie's knees. Poor little Button was stranded far out in the open sunshine without a single cool leaf or shady rock to hide beneath.",
+              "dialogue": [
+                {
+                  "character": "Ollie",
+                  "text": "Oh no, Button! These stones are getting way too hot for your soft little foot! You need a cool house right away!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Ollie steps carefully into the warm kitchen holding a clean wide leaf with Button resting gently on it, walking up to Aunt May who is rinsing fresh strawberries at the sink.",
+              "narration": "Carrying Button gently on a wide garden leaf, Ollie hurried into the kitchen to ask Aunt May for advice. Aunt May wiped her hands warmly and explained that tiny snails love cool, damp shade right outdoors near their garden home.",
+              "dialogue": [
+                {
+                  "character": "Ollie",
+                  "text": "Aunt May, look who I found! How can I build a cozy indoor house to keep Button safe from the sun?"
+                },
+                {
+                  "character": "Aunt May",
+                  "text": "How kind of you to notice the hot sun, Ollie! Snails need cool shade and damp leaves outdoors, close to where they live."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Too Dry Indoors",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "On the kitchen table, Ollie gently sets Button inside an empty dry cardboard craft box; immediately Button pulls both little feelers back and tucks tightly deep inside its spiral shell.",
+              "narration": "At first, Ollie wondered if a small cardboard box on the kitchen counter might work as a cozy house anyway. Yet as soon as he set Button on the dry cardboard floor, the snail pulled its feelers right back inside its shell!",
+              "dialogue": [
+                {
+                  "character": "Ollie",
+                  "text": "Wait... Button tucked all the way inside its shell and won't peek out! Did I scare it?"
+                },
+                {
+                  "character": "Aunt May",
+                  "text": "Let's feel the cardboard together, Ollie. What does it feel like to a tiny snail?"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Ollie touches the dry rough cardboard with his fingertips and frowns with concern while Aunt May points toward the cool shady ferns visible right outside the open kitchen window.",
+              "narration": "Ollie touched the rough cardboard and understood at once—the dry box sucked moisture away, and the indoor air felt stuffy! Even though Ollie wanted a tiny bedroom pet, caring gently meant putting Button's real needs first.",
+              "dialogue": [
+                {
+                  "character": "Ollie",
+                  "text": "The box is way too dry! I wanted to keep Button near my desk, yet Button needs damp garden air, doesn't it?"
+                },
+                {
+                  "character": "Aunt May",
+                  "text": "Yes, Ollie. Let's make a cool, shady resting spot outside right beside the flowerbed!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Outside in cool shade beneath lush green ferns next to the stone doorstep, Ollie gathers soft broad leaves and sprinkles gentle cool water drops over them using his fingers.",
+              "narration": "Together they found a quiet, shady spot beneath thick ferns right beside the doorstep. Ollie gathered smooth, soft clover and hosta leaves and sprinkled them lightly with cool water drops until they glistened gently.",
+              "dialogue": [
+                {
+                  "character": "Ollie",
+                  "text": "Soft green leaves and cool water drops! Now this feels like a real shady snail forest!"
+                },
+                {
+                  "character": "Aunt May",
+                  "text": "Wonderful! Let's check carefully to make sure the shelter stays safe and open."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "A Shady Leafy Shelter",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Aunt May gently picks out a tiny sharp rose thorn and stray cracker crumb from the damp leaves while Ollie sets a tilted clay flowerpot arch softly onto the cool garden earth.",
+              "narration": "Aunt May inspected the leafy resting spot carefully, removing one prickly twig and checking for sharp pebbles so nothing could hurt Button's soft body. Then Ollie tipped a cool clay flowerpot edge sideways to make a shady little tunnel.",
+              "dialogue": [
+                {
+                  "character": "Aunt May",
+                  "text": "No sharp twigs, lots of fresh breeze, and cool damp earth underneath—that is thoughtful care, Ollie."
+                },
+                {
+                  "character": "Ollie",
+                  "text": "Look, Button—your cool garden archway is all ready!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Noticing a stray warm sunbeam sneaking onto one side of the clay arch, Ollie carefully drapes two broad green rhubarb leaves over the top without ever poking Button's shell.",
+              "narration": "Just then, a bright sunbeam peeked through the fern branches onto one rim of the clay arch. Being careful never to squeeze or poke Button's shell, Ollie draped two wide garden leaves overhead like a cool leafy roof.",
+              "dialogue": [
+                {
+                  "character": "Ollie",
+                  "text": "Oops, this corner is still sunny! Let's add a big leafy roof right over the top!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Ollie takes two respectful steps backward on the garden path and watches quietly as two tiny glistening snail feelers slowly peek out from inside Button's shell into the damp shade.",
+              "narration": "Ollie stepped back calmly and sat still on the path so he wouldn't crowd the little creature. Within a moment, two tiny feelers stretched gently back out of Button's shell, waving happily in the cool, misty shade!",
+              "dialogue": [
+                {
+                  "character": "Aunt May",
+                  "text": "Look! When you gave Button space and cool damp leaves, it felt safe right away!"
+                },
+                {
+                  "character": "Ollie",
+                  "text": "Hi again, Button! You can come out and explore whenever you feel ready."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Back in the Garden",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Button glides smoothly off the cool leaf onto a glistening damp clover stem beneath the shade of the flowerpot arch while Ollie and Aunt May watch smiling from the stone path.",
+              "narration": "Button glided smoothly off the resting leaf onto a cool wet clover stem beneath the shaded fern leaves. Ollie left the front wide open so Button was free to crawl wherever the garden called next.",
+              "dialogue": [
+                {
+                  "character": "Ollie",
+                  "text": "Look at Button gliding across the cool wet leaf! It isn't hiding inside its shell anymore!"
+                },
+                {
+                  "character": "Aunt May",
+                  "text": "Happy and comfortable right where it belongs."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Later at golden dusk, Ollie kneels happily beside Aunt May holding a warm pocket flashlight, smiling at a tiny shimmering silver trail curving across damp leaves toward a mossy garden boulder.",
+              "narration": "Later that evening after dinner, Ollie crept quietly out with Aunt May to check the shady fern bed. Button had already traveled onward, leaving a neat silvery trail winding safely across damp clover toward a cool mossy stone.",
+              "dialogue": [
+                {
+                  "character": "Ollie",
+                  "text": "Look at that shiny trail! Button found a cool mossy rock for bedtime!"
+                },
+                {
+                  "character": "Aunt May",
+                  "text": "Good thing you listened to what Button needed instead of keeping it inside a dry box."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Ollie walks back indoors holding Aunt May's hand, smiling brightly back toward the lush shaded fern corner glowing peacefully in twilight.",
+              "narration": "Walking back inside holding Aunt May's hand, Ollie felt proud and gentle inside. Loving a small wild animal did not mean capturing it—it meant learning what kept it safe, cool, and free. Moral: Gentle care means learning what a small animal needs.",
+              "dialogue": [
+                {
+                  "character": "Ollie",
+                  "text": "Next time I see a tiny snail in the sun, I will know just how to help it safely!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "PET-03",
+      "title": "The Cat Who Chose the Box",
+      "age_group": "3-5",
+      "genre": "Animal & Pets",
+      "description": "On a noisy moving day, tall cardboard boxes and loud tape sounds scare Zara's cat Mittens into hiding behind the living-room sofa. When a jingly bell toy frightens Mittens even more, Zara builds a peaceful corner with a familiar box and learns that respecting a pet's comfort shows true kindness.",
+      "characters": [
+        {
+          "name": "Zara",
+          "role": "Main protagonist",
+          "description": "A sweet four-year-old girl who learns to read her cat's body language and give her calm space."
+        },
+        {
+          "name": "Mittens",
+          "role": "Supporting character",
+          "description": "Zara's gray-and-white tabby cat who feels overwhelmed by sudden moving-day noises and unfamiliar boxes."
+        },
+        {
+          "name": "Dad",
+          "role": "Supporting character",
+          "description": "Zara's gentle father who helps move boxes quietly so Mittens's safe corner stays undisturbed."
+        }
+      ],
+      "moral": "Respecting an animal's comfort is a kind way to care.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Moving Day Noise",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Cardboard cartons tower around the sunlit living room while Dad rips packing tape loudly; gray-and-white cat Mittens flattens her ears nervously and squeezes tightly behind the blue sofa.",
+              "narration": "Moving day filled Zara's living room with tall brown boxes, rolled rugs, and loud screeching packing tape! Poor Mittens, who loved quiet sunny windowsills, flattened her fuzzy ears and disappeared quickly behind the blue sofa.",
+              "dialogue": [
+                {
+                  "character": "Zara",
+                  "text": "Don't be scared, Mittens! Everything looks upside down today, yet we are going to bring all our cozy things!"
+                },
+                {
+                  "character": "Mittens",
+                  "text": "Mrrrow..."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Zara waves a bright pink feather wand with a shiny brass bell near the sofa edge; JINGLE-JANGLE! Mittens blinks wide green eyes and backs even farther into the shadowy gap.",
+              "narration": "Wanting to cheer her cat right up, Zara shook a brand-new feather wand with a shiny brass bell. Jingle-jangle! The sudden loud clatter startled Mittens even more, and she backed all the way against the wall!",
+              "dialogue": [
+                {
+                  "character": "Zara",
+                  "text": "Come play with my shiny new bell toy—oh no! She scooted farther behind the couch!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Zara stops shaking the wand and notices an open medium box lined with Mittens's favorite yellow striped blanket, looking up thoughtfully at Dad holding a tape roll.",
+              "narration": "Zara paused and thought carefully about what Mittens actually loved—warm quiet corners, not loud bells! She ran over to Dad and asked if they could leave one open, cozy box completely untouched in the calmest corner.",
+              "dialogue": [
+                {
+                  "character": "Zara",
+                  "text": "Dad, please don't tape this open box! Mittens loves quiet hideouts, and the bells were too loud!"
+                },
+                {
+                  "character": "Dad",
+                  "text": "What a thoughtful pet owner you are, Zara. Let's keep this whole corner peaceful just for Mittens."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Still Hiding",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "In the quiet alcove away from towering stacks, Zara tucks Mittens's soft striped blanket neatly inside the open box and sets a full water dish right beside the doorway.",
+              "narration": "Zara carried Mittens's favorite striped blanket and tucked it snugly inside the open box. She placed a clean water bowl right nearby and moved tall noisy stacks far across the room so nothing towered overhead.",
+              "dialogue": [
+                {
+                  "character": "Zara",
+                  "text": "There! A familiar soft blanket, fresh cool water, and a quiet little box cave."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Peeking gently past the sofa armrest, Zara sees Mittens watching quietly with big worried eyes and tucked paws; Zara holds her own hands clasped together so she doesn't grab the cat.",
+              "narration": "Mittens still crouched tucked behind the sofa without stepping out. Zara really wanted to reach behind the cushions and scoop her up for a big cuddle—yet seeing Mittens's low ears told her grabbing would only feel scary.",
+              "dialogue": [
+                {
+                  "character": "Zara",
+                  "text": "I really want to hug you tight, Mittens, yet I know you need calm space right now."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Zara puts the noisy bell wand neatly inside a closed toy bin, sits peacefully cross-legged on the rug a few feet away, and reads softly from a small picture book.",
+              "narration": "Zara tucked the jingly bell toy inside a bin, sat peacefully cross-legged on the rug a safe distance away, and began whispering softly from her picture book so Mittens heard only calm, gentle sounds.",
+              "dialogue": [
+                {
+                  "character": "Zara",
+                  "text": "No more noisy bells, sweet kitty. Take all the time you need—I am right here reading quietly."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Soft Steps Forward",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Dad walks softly on tiptoes carrying a book box along the far wall so the open runway between the sofa, the cozy box, and Mittens's litter tray stays clear.",
+              "narration": "Dad helped too by carrying heavy cartons slowly along the far doorway. Everyone made sure nobody blocked Mittens's clear path between her sofa hideout, her water bowl, and her quiet open box.",
+              "dialogue": [
+                {
+                  "character": "Dad",
+                  "text": "Tiptoe movers passing gently along the far wall—keeping Princess Mittens's lane wide open!"
+                },
+                {
+                  "character": "Zara",
+                  "text": "Thanks, Dad! Look how calm the room feels now."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "A small kitchen carton slips slightly against the doorframe with a muffled THUMP; Mittens flinches, and Zara gently puts a finger to her lips so everyone freezes calmly until quiet returns.",
+              "narration": "Suddenly, one kitchen carton bumped the doorframe with a muffled thump! Mittens flinched at the echo, so Zara raised a quiet finger and asked everyone to freeze softly for a minute until the room settled peacefully again.",
+              "dialogue": [
+                {
+                  "character": "Zara",
+                  "text": "Shh, Dad—let's pause for one quiet minute so that bump fades away."
+                },
+                {
+                  "character": "Dad",
+                  "text": "Good catch, Zara. Pausing smoothly until Mittens feels calm."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "In the quiet sunny room, two furry gray ears and a pink nose peek cautiously past the blue sofa corner toward the cozy blanket box while Zara stays perfectly still with a warm smile.",
+              "narration": "When gentle stillness filled the living room again, two soft gray ears poked past the sofa arm! Zara stayed completely still and smiled softly, letting Mittens take charge of her own brave next step.",
+              "dialogue": [
+                {
+                  "character": "Mittens",
+                  "text": "Mrrp?"
+                },
+                {
+                  "character": "Zara",
+                  "text": "There is my brave girl. Your cozy blanket box is waiting whenever you are ready."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Mittens's Choice",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Mittens tiptoes gracefully across the rug, sniffs the familiar striped blanket edge, and hops smoothly inside the open cardboard box to curl into a snug purring ball.",
+              "narration": "Mittens padded silently across the rug, sniffed the familiar scent of her own yellow blanket, and stepped lightly right into the open box! She circled twice and curled into a soft, cozy tabby ball.",
+              "dialogue": [
+                {
+                  "character": "Zara",
+                  "text": "You chose the box, Mittens! Look how safe and snug you look!"
+                },
+                {
+                  "character": "Mittens",
+                  "text": "Purrrr..."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Later in their bright new home, Zara sets the exact same open box and striped blanket beside a sunny bedroom window as Mittens steps calmly out to sniff the fresh wooden floor.",
+              "narration": "At the new house, Zara placed the exact same open box and blanket in a sunny quiet bedroom corner first thing. Soon Mittens stepped out on her own—tail held high and curious—to sniff her brand-new home!",
+              "dialogue": [
+                {
+                  "character": "Dad",
+                  "text": "Look at her exploring already! Your calm box corner worked like magic!"
+                },
+                {
+                  "character": "Zara",
+                  "text": "She just needed to know she was safe before looking around!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Mittens rubs her soft furry cheek lovingly against Zara's hand beside her cozy box while afternoon sunlight warms the new room.",
+              "narration": "Mittens stepped close and rubbed her warm cheek softly against Zara's palm, purring like a tiny engine. Listening to what made her pet comfortable had shown Zara the kindest way to love an animal. Moral: Respecting an animal's comfort is a kind way to care.",
+              "dialogue": [
+                {
+                  "character": "Zara",
+                  "text": "I will always respect what helps you feel safe, Mittens—you can keep that box as long as you like!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

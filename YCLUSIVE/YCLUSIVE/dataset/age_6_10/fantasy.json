@@ -1,0 +1,666 @@
+{
+  "age_group": "6-10",
+  "genre": "Fantasy",
+  "stories": [
+    {
+      "story_id": "FAN-01",
+      "title": "The Library Door in the Oak",
+      "age_group": "6-10",
+      "genre": "Fantasy",
+      "description": "Behind the village library, Iris discovers a tiny brass-hinged wooden door nestled inside an ancient oak tree and meets Moss, a miniature book sprite. Because villagers have grown quiet and stopped sharing stories aloud, the oak's magical story leaves are fading pale—until Iris inspires neighborhood kids to fill the tree with voices again.",
+      "characters": [
+        {
+          "name": "Iris",
+          "role": "Main protagonist",
+          "description": "An imaginative eight-year-old reader who loves gathering friends and believes stories belong out loud."
+        },
+        {
+          "name": "Moss",
+          "role": "Supporting character",
+          "description": "A tiny green-cloaked book sprite whose miniature oak-tree library flourishes whenever tales are shared aloud."
+        }
+      ],
+      "moral": "Stories grow brighter when people share them.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "The Secret Oak Door",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Behind a mossy stone village library, Iris kneels beside giant gnarled oak roots where a tiny arched wooden door swings open to reveal miniature glowing shelves and Moss, a leaf-cloaked book sprite.",
+              "narration": "Behind the stone village library towered an ancient oak tree older than any house in town. Searching for fallen acorns after school, Iris gasped in amazement when a tiny brass-hinged door swung open between the roots—and a miniature green-cloaked sprite poked his head out!",
+              "dialogue": [
+                {
+                  "character": "Iris",
+                  "text": "Whoa! A hidden miniature library inside the oak tree! Who lives in there?"
+                },
+                {
+                  "character": "Moss",
+                  "text": "Good afternoon, young reader! I am Moss, keeper of the Whispering Oak Archive!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Moss points sadly up at the high oak branches, where hundreds of translucent parchment-thin leaves glow dull pale cream instead of rich summer emerald and warm gold.",
+              "narration": "Stepping inside the doorway to admire tiny acorn-cup lamps, Iris noticed something troubling overhead. The great oak's broad leaves looked pale and ghostly like washed-out paper! Moss sighed heavily and patted a small wooden book cart.",
+              "dialogue": [
+                {
+                  "character": "Moss",
+                  "text": "Our story leaves drink in spoken tales, giggles, and wonder! Lately everyone rushes home silently, so the oak's colors are fading!"
+                },
+                {
+                  "character": "Iris",
+                  "text": "Oh no! What if I bring my friends back here tomorrow to read and tell stories out loud?!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Iris hugs her library notebook eagerly beside the roots while Moss perches happily atop an oak-gall stool nodding toward the sunny village green.",
+              "narration": "Iris hurried toward the village green where neighborhood kids drifted past quietly alone. She promised Moss she would invite every classmate she knew to bring one true memory or wildly imagined tale back to the oak tree right after school.",
+              "dialogue": [
+                {
+                  "character": "Iris",
+                  "text": "Every kid I know has at least one funny or wild story locked inside their head!"
+                },
+                {
+                  "character": "Moss",
+                  "text": "Even a three-sentence tale carries sparks of bright green magic, Iris!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Shy Silence",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "The next afternoon, four neighborhood children sit cross-legged on the grass beneath the oak hugging notebooks, glancing awkwardly at their sneakers while Moss peeks anxiously from the tiny root doorway.",
+              "narration": "After school, four kids gathered beneath the giant oak just as Iris promised! Yet when Iris pointed cheerfully toward the mossy speaking stump, sudden shyness froze everyone—nobody wanted to speak first in case their story sounded silly.",
+              "dialogue": [
+                {
+                  "character": "Iris",
+                  "text": "Who wants to share first? Tell us about a pet, a strange dream, or a backyard adventure!"
+                },
+                {
+                  "character": "Moss",
+                  "text": "Oh dear... nobody wants to speak aloud, and look—two top branches just turned paler!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "A pale faded oak leaf drifts silently down onto Iris's open knee while the four seated children fidget nervously with shoelaces and folded paper edges.",
+              "narration": "A pale paper-white oak leaf drifted silently onto Iris's knee. One boy whispered that real authors used big fancy words, while another girl tucked her notebook behind her back—afraid everyone would laugh if her story wasn't perfect.",
+              "dialogue": [
+                {
+                  "character": "Iris",
+                  "text": "Everyone thinks stories have to sound stiff like museum books! How do I show them stories are meant for sharing?"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Tiny Moss whispers an encouraging nudge from beside a bright yellow dandelion as Iris hops bravely onto the low mossy stump with a goofy, dramatic grin.",
+              "narration": "Moss cupped his tiny hands and whispered that laughter breaks shyness far faster than perfection! Instantly, Iris remembered the hilarious morning her tabby cat marched blindly around the kitchen wearing a paper grocery bag like knight's armor.",
+              "dialogue": [
+                {
+                  "character": "Moss",
+                  "text": "Go first with something wonderfully silly, Iris! Show them imperfect stories shine brightest!"
+                },
+                {
+                  "character": "Iris",
+                  "text": "Okay, everyone! Have I ever told you the epic legend of Sir Pancakes the Bag-Headed Cat?!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Colors in the Canopy",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Iris acts out her cat bumping solemnly into a broomstick while her four seated friends burst out laughing, and directly overhead, five pale oak leaves flash glowing emerald green!",
+              "narration": "Iris marched stiff-legged like a clumsy paper-bag knight bumping right into an imaginary broomstick! Her four friends burst into giggles—and straight overhead, five pale oak leaves shimmered suddenly into rich glowing emerald green!",
+              "dialogue": [
+                {
+                  "character": "Iris",
+                  "text": "Then Sir Pancakes bonked straight into the dustpan and pretended he totally meant to conquer it!"
+                },
+                {
+                  "character": "Moss",
+                  "text": "LOOK UP! Five emerald leaves just woke up! Keep sharing!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Eyes wide with wonder at the glowing emerald leaves, a shy boy steps up to share a story about finding a tiny frog inside his rain boot as golden sparks ripple across the oak canopy.",
+              "narration": "Seeing real magic bloom from a funny pet story melted every ounce of shyness! One by one, every child stepped up—sharing about a jumping frog inside a rain boot, a lost kite rescue, and a cardboard-box rocket ship!",
+              "dialogue": [
+                {
+                  "character": "Moss",
+                  "text": "Emerald, amber, and warm copper! Every honest memory and wild wish lights up another whole branch!"
+                },
+                {
+                  "character": "Iris",
+                  "text": "Look how bright the leaves glow when every voice joins in!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "All five children sit in an excited circle passing a smooth acorn microphone back and forth, building one wildly funny group adventure while the entire ancient oak canopy glows brilliantly.",
+              "narration": "Soon the kids stopped taking formal turns altogether and wove one giant group story together! One kid put the frog inside the cardboard rocket, another steered it to a moon-cheese bakery, and golden sparkles danced across the entire canopy!",
+              "dialogue": [
+                {
+                  "character": "Iris",
+                  "text": "Wait—then Sir Pancakes sailed up on the lost kite to rescue the frog at the moon bakery!"
+                },
+                {
+                  "character": "Moss",
+                  "text": "Magnificent! Listen to the oak tree humming with light!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "The Brightest Canopy",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "The ancient oak tree radiates lush emerald, amber, and gold light across the village green as tiny shimmering woven leaf bookmarks float gently down into each child's lap.",
+              "narration": "By late afternoon, the ancient oak shimmered rich emerald and sunset gold from roots to crown! As a magical thank-you, tiny woven leaf bookmarks drifted softly down from the branches into every child's smiling lap.",
+              "dialogue": [
+                {
+                  "character": "Moss",
+                  "text": "The Whispering Oak hasn't shone this brightly in twenty summers! Thank you, young storytellers!"
+                },
+                {
+                  "character": "Iris",
+                  "text": "Look—everyone got an enchanted oak-leaf bookmark!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Before leaving, Iris helps her friends tuck colorful story cards into a tiny wooden mailbox beside the oak root door while Moss waves gratefully from his miniature threshold.",
+              "narration": "Before heading home for dinner, the kids sketched and wrote down quick versions of their tales to slip inside Moss's miniature wooden mailbox—promising to return every Friday after library hours with new voices.",
+              "dialogue": [
+                {
+                  "character": "Iris",
+                  "text": "Official Oak Story Club meets every Friday—no fancy words required, just real voices!"
+                },
+                {
+                  "character": "Moss",
+                  "text": "My shelves will always stay warm and open for your tales!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Iris skips happily back down the library path surrounded by laughing friends while glancing fondly over her shoulder at the radiant golden-green oak glowing in evening light.",
+              "narration": "Walking down the path surrounded by laughing friends, Iris looked back at the radiant oak tree glowing like a lantern. Stories kept locked silently inside never grew—when shared aloud, they lit up the whole world. Moral: Stories grow brighter when people share them.",
+              "dialogue": [
+                {
+                  "character": "Iris",
+                  "text": "Wait until we tell Sir Pancakes he is famous inside a magic tree!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "FAN-02",
+      "title": "The Clockwork Dragon's Nap",
+      "age_group": "6-10",
+      "genre": "Fantasy",
+      "description": "In their high mountain clockmaker's workshop, siblings Oren and Tavi discover a tiny brass clockwork dragon curled asleep on the velvet workbench with pine sap jamming its delicate tail gears. When noisy heavy wrenches only frighten it tighter, patient rhythm and gentle listening help the little dragon tick freely again.",
+      "characters": [
+        {
+          "name": "Oren",
+          "role": "Main protagonist",
+          "description": "An inventive eight-year-old clockmaker apprentice who loves repairing intricate gears and springs."
+        },
+        {
+          "name": "Tavi",
+          "role": "Supporting character",
+          "description": "Oren's calm sister whose gentle musical rhythm helps nervous magical creatures feel safe."
+        },
+        {
+          "name": "Pip-Cog",
+          "role": "Supporting character",
+          "description": "A kitten-sized brass clockwork dragon with shimmering copper wings and a tiny sap-jammed tail gear."
+        }
+      ],
+      "moral": "Patience and listening can solve problems that force cannot.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "The Brass Visitor",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Inside a cozy mountain workshop above Cloudstep lined with ticking pendulum clocks, Oren and Tavi lean in wonder over a velvet bench cloth where a palm-sized brass clockwork dragon sleeps curled tightly.",
+              "narration": "High above Cloudstep Valley, siblings Oren and Tavi stepped into their grandfather's clock workshop and stopped in amazement! Curled peacefully atop a blue velvet bench cloth slept a tiny brass clockwork dragon, its delicate copper wings clicking softly like pocket watches.",
+              "dialogue": [
+                {
+                  "character": "Oren",
+                  "text": "Whoa, Tavi! Look at those tiny copper scales and ruby gear-eyes! How did a real clockwork dragon land here?"
+                },
+                {
+                  "character": "Tavi",
+                  "text": "Shh—listen closely, Oren. Its chest ticks smoothly, yet something near its tail keeps stuttering!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Holding a brass jeweler's magnifying glass carefully over the dragon's tail hinge, Oren spots a hardened golden droplet of pine sap wedged tightly between two delicate brass gear teeth.",
+              "narration": "Holding a magnifying glass gently above the dragon's curled tail, Oren spotted the trouble immediately! Sticky amber pine sap had dried hard between two tiny tail cogs—if the little creature woke up suddenly and stretched, the jammed spring could snap!",
+              "dialogue": [
+                {
+                  "character": "Oren",
+                  "text": "Dried pine sap jammed its tail hinge! If it wakes up startled and whips its tail, that mainspring could snap!"
+                },
+                {
+                  "character": "Tavi",
+                  "text": "Easy—look, one amber eye just blinked open! Don't grab it!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "The little clockwork dragon cracks one glowing amber glass eye open with a nervous metallic chirp and pulls its copper wings tighter while Tavi rests a calm hand gently on the wood bench.",
+              "narration": "The miniature brass dragon opened one amber eye and let out a worried, metallic squeak! Rather than lunging for its tail, Tavi tapped a slow, soothing rhythm lightly on the wood bench and spoke gently to earn its trust.",
+              "dialogue": [
+                {
+                  "character": "Pip-Cog",
+                  "text": "Chirp-clink... whirr..."
+                },
+                {
+                  "character": "Tavi",
+                  "text": "Easy, little dragon. Listen to this gentle beat—we only want to help free your tail safely."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Clanks and Fear",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Trying to loosen the stuck tail gears quickly before the dragon wakes fully, Oren picks up a heavy iron crescent wrench—and CLANK! The big metal tool slips onto the brass edge, startling the dragon into a tight armored ball.",
+              "narration": "Worried the dragon might try flying off with a jammed spring, Oren grabbed a heavy iron wrench to pry the stuck cog open fast. CLANK! The wrench knocked loud against the brass bench, and the terrified dragon snapped instantly into a tight metal ball!",
+              "dialogue": [
+                {
+                  "character": "Pip-Cog",
+                  "text": "SCREEE-CLACK!"
+                },
+                {
+                  "character": "Oren",
+                  "text": "Whoa! Sorry, little guy! I scared it—now its tail is tucked completely inside its armor!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Tiny puffs of anxious white steam hiss softly from the curled dragon's bronze nostrils while Oren sets the heavy iron wrench far across the workshop on a high shelf.",
+              "narration": "Tiny puffs of nervous steam hissed out of the curled dragon's bronze nostrils. Oren put the clunky iron wrench straight back onto the far shelf, realizing force and rushing only made a delicate problem ten times harder.",
+              "dialogue": [
+                {
+                  "character": "Tavi",
+                  "text": "Heavy metal and rushing frightened it, Oren! Listen to how fast its chest ticks now."
+                },
+                {
+                  "character": "Oren",
+                  "text": "You are right. We can't force a lock open on a living creature—we need patience and gentle tools."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Tavi leans peacefully near the bench humming a soft steady tick-tock lullaby matching the dragon's slow heartbeat while Oren silently lays out feather-soft brushes, wooden picks, and warm clock oil.",
+              "narration": "Listening carefully to the steady tick inside the dragon's brass chest, Tavi began humming the exact same gentle rhythm—slowing it smoothly note by note. Silently, Oren laid out soft watchmaker brushes, smooth wooden toothpicks, and a tiny vial of warm oil.",
+              "dialogue": [
+                {
+                  "character": "Tavi",
+                  "text": "Tick-tock, hum-humm... matching your peaceful beat, little traveler."
+                },
+                {
+                  "character": "Oren",
+                  "text": "Zero loud clanks this time—just warm oil and gentle wood whenever you feel ready."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "One Tooth at a Time",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Soothed by Tavi's calm steady humming, the brass clockwork dragon slowly unfolds its gleaming copper wings and lays its slender jointed tail calmly flat on the blue velvet cloth.",
+              "narration": "Minute after patient minute, Tavi hummed calmly without reaching out to grab. Gradually, the nervous steam puffs stopped! The little brass dragon stretched out its copper wings with a happy click and laid its jammed tail calmly across the velvet cloth.",
+              "dialogue": [
+                {
+                  "character": "Pip-Cog",
+                  "text": "Tick... whirr... purr..."
+                },
+                {
+                  "character": "Tavi",
+                  "text": "Look, Oren—it trusts us! Go gently now, one tiny gear tooth at a time."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Wearing a brass jeweler's loupe, Oren dips a whisper-soft sable brush into warm clock oil and patiently softens the sticky amber pine sap between the delicate golden cogs.",
+              "narration": "Oren leaned close with steady clockmaker hands. Rather than scraping or pulling hard against the fragile brass axle, he brushed one warm drop of clean oil onto the dried pine sap and waited patiently for the sticky amber to soften.",
+              "dialogue": [
+                {
+                  "character": "Oren",
+                  "text": "Letting warm oil melt the pine sap softly—zero tugging on its tiny axle!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Using a smooth wooden toothpick, Oren lifts the softened amber sap speck cleanly away; instantly the tiny golden tail gears spin effortlessly with joyful music-box chimes.",
+              "narration": "With one gentle flick of a wooden pick, Oren lifted the softened sap clean free! Immediately, the tiny golden cogs clicked into smooth motion, ringing out a clear, joyful string of chimes like a miniature music box!",
+              "dialogue": [
+                {
+                  "character": "Oren",
+                  "text": "Free at last! Listen to that smooth golden tick!"
+                },
+                {
+                  "character": "Pip-Cog",
+                  "text": "Chime-whirr! Ding-ding!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Flight Over Cloudstep",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "The restored clockwork dragon hops playfully onto Oren's forearm, flaps its gleaming copper wings briskly, and loops smoothly around the sunlit workshop rafters cheering with bright chimes.",
+              "narration": "The little dragon hopped proudly onto Oren's sleeve, spread its gleaming copper wings wide, and launched into a joyful figure-eight loop beneath the workshop rafters—chiming smoothly without a single rattle or scrape!",
+              "dialogue": [
+                {
+                  "character": "Tavi",
+                  "text": "Look at it soar! Smooth as silk!"
+                },
+                {
+                  "character": "Oren",
+                  "text": "Your steady rhythm unlocked its wings way better than my heavy wrench ever could, Tavi!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Landing softly beside the open mountain window, the brass dragon opens a tiny hidden pouch on its belt and nudges a gleaming star-shaped spare brass gear onto the velvet cloth as a thank-you.",
+              "narration": "Before flying back out toward the mountain clouds, the grateful dragon paused on the sunlit windowsill and gently nudged a gleaming star-shaped brass gear from its tiny chest pouch onto the velvet cloth as a keepsake.",
+              "dialogue": [
+                {
+                  "character": "Pip-Cog",
+                  "text": "Chirp-chime!"
+                },
+                {
+                  "character": "Oren",
+                  "text": "Look—a tiny golden star-gear gift! Safe flying over Cloudstep, little dragon!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Oren and Tavi lean happily out the sunlit workshop window watching the tiny brass dragon glint across snowy distant peaks while workshop clocks tick peacefully behind them.",
+              "narration": "Watching the brass dragon sparkle like a flying jewel across the bright clouds, Oren hung the heavy wrench neatly away. Patience and careful listening had gently solved what force could never mend. Moral: Patience and listening can solve problems that force cannot.",
+              "dialogue": [
+                {
+                  "character": "Tavi",
+                  "text": "Gentle hands and good listening always beat loud force!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "FAN-03",
+      "title": "The River That Forgot Its Name",
+      "age_group": "6-10",
+      "genre": "Fantasy",
+      "description": "In an enchanted valley of talking streams, young mapmaker Lumi meets Reed, a shimmering water spirit whose river has forgotten its true name—causing little tributaries to wander lost across meadows. By gathering cherished valley memories from frogs, weavers, and millers, Lumi restores a name that unites every stream.",
+      "characters": [
+        {
+          "name": "Lumi",
+          "role": "Main protagonist",
+          "description": "An inquisitive eight-year-old mapmaker who carries parchment scrolls and listens closely to valley stories."
+        },
+        {
+          "name": "Reed",
+          "role": "Supporting character",
+          "description": "A gentle watery river spirit crowned with green rushes whose scattered streams need their shared name to flow home."
+        },
+        {
+          "name": "Grandmother Willow-Frog",
+          "role": "Supporting character",
+          "description": "A wise elder bullfrog wearing tiny brass spectacles who remembers how each valley bend received its name."
+        }
+      ],
+      "moral": "A community's memories can help restore what one voice cannot.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "The Wandering Streams",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Beside a misty meadow creek in a valley of talking waters, mapmaker Lumi unrolls a parchment scroll while Reed, a shimmering translucent water spirit wearing woven rushes, rises sorrowfully from swirling ripples.",
+              "narration": "In the enchanted valley of talking waters, young mapmaker Lumi halted beside an oak tree in astonishment—the creek in front of her was flowing lazily backward in a circle! Rising from the mist appeared Reed, a shimmering water spirit looking deeply troubled.",
+              "dialogue": [
+                {
+                  "character": "Lumi",
+                  "text": "Wait—creeks aren't supposed to curl in dizzy circles! Are you lost, river spirit?"
+                },
+                {
+                  "character": "Reed",
+                  "text": "I am Reed, guardian of this channel... yet after the long winter fog, I completely forgot the river's true name!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Ahead across a sunlit flower meadow, three silvery side streams split confusedly into separate shallow puddles while an old stone watermill wheel stands completely dry and silent.",
+              "narration": "Without its shared name to call them together, the river's little feeder streams had lost their sense of direction! One silver brook wandered sideways into a clover patch while the village stone waterwheel sat silent and dry.",
+              "dialogue": [
+                {
+                  "character": "Reed",
+                  "text": "Every stream listens for our river's true name to know where we belong together. Without it, my waters wander apart!"
+                },
+                {
+                  "character": "Lumi",
+                  "text": "Don't worry! Maybe my grandfather's old parchment map or the valley elders still remember it!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Lumi holds up her faded parchment map where rain stains smudge the top river title, pointing hopefully toward the lily cove, the reed weaver's cottage, and the stone watermill.",
+              "narration": "Lumi unrolled her old map, yet rain stains had smeared away the river's title right at the banner! Determined to help, she promised Reed she would walk the entire valley and ask every neighbor who lived beside its banks.",
+              "dialogue": [
+                {
+                  "character": "Lumi",
+                  "text": "My map title faded in old rain—so let's ask Grandmother Willow-Frog, the basket-weaver, and the stone miller!"
+                },
+                {
+                  "character": "Reed",
+                  "text": "Please hurry before the meadow brooks lose their path completely!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Three Different Names",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "In a shaded lily-pad cove, Grandmother Willow-Frog sits gravely upon a mossy rock wearing tiny round spectacles while Lumi dips her ink quill attentively beside open parchment.",
+              "narration": "First, Lumi visited Grandmother Willow-Frog resting upon a broad mossy stone in the lily cove. Adjusting tiny brass spectacles, the wise elder frog croaked warmly and declared the river had always been named 'Silver-Song' by the lily pools.",
+              "dialogue": [
+                {
+                  "character": "Grandmother Willow-Frog",
+                  "text": "Croak! Since I was a tadpole, every singing frog knew these cool pools as Silver-Song!"
+                },
+                {
+                  "character": "Lumi",
+                  "text": "'Silver-Song'—I will write that down carefully, Grandmother!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Further along the valley, the reed basket-weaver insists on 'Amber-Bend' while the stone miller insists on 'Swift-Stone', leaving Lumi bewildered as confused streams ripple restlessly nearby.",
+              "narration": "Yet down at the golden willow rushes, the basket-weaver swore the river was called 'Amber-Bend'—and at the stone mill, the miller insisted its name was 'Swift-Stone'! Hearing three competing names only made Reed shimmer anxiously as brooks splashed farther apart.",
+              "dialogue": [
+                {
+                  "character": "Reed",
+                  "text": "Oh no! Three completely different names! Which one am I supposed to be? The streams are scattering worse!"
+                },
+                {
+                  "character": "Lumi",
+                  "text": "Wait... why would three honest neighbors who lived here for eighty years each remember a different name?"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Spreading her parchment map flat over a sun-warmed meadow boulder, Lumi connects three glowing ink circles—the frog's lily cove, the weaver's willow bends, and the miller's rushing stone weir.",
+              "narration": "Lumi spread her valley map over a sunny boulder and stared hard at all three clues side by side. Suddenly, her eyes lit up! Nobody had lied or forgotten—each neighbor simply remembered the stretch beside their own doorway!",
+              "dialogue": [
+                {
+                  "character": "Lumi",
+                  "text": "Look at the map, Reed! None of them were wrong—each person held just ONE piece of your whole story!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Weaving the Memories",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "At the central meadow fork where lost brooks swirl uncertainly, Lumi gathers Grandmother Willow-Frog, the willow basket-weaver, and the stone miller together beside Reed.",
+              "narration": "Lumi invited Grandmother Willow-Frog, the basket-weaver, and the miller to meet together right at the central river fork! Seeing all three corners of the valley gather side by side stilled the restless water instantly.",
+              "dialogue": [
+                {
+                  "character": "Lumi",
+                  "text": "You sang in the pools, wove by the bends, and milled over swift stones! Together you know the whole river—not just one bank!"
+                },
+                {
+                  "character": "Grandmother Willow-Frog",
+                  "text": "Hmm! What happens when Silver-Song, Amber-Bend, and Swift-Stone join voices?"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "While the three valley elders smile and weave their favorite memories aloud, Lumi inks one grand sweeping title across the top ribbon of her parchment map.",
+              "narration": "The valley neighbors smiled and spoke their memories together—how clear silver songs curved past golden amber bends and raced over swift stones to turn the mill wheel! Listening closely, Lumi inked their united name boldly across her map: 'Singing Amber-Stone River.'",
+              "dialogue": [
+                {
+                  "character": "Lumi",
+                  "text": "The Singing Amber-Stone River! Every pool, willow bend, and rushing weir lives inside one true name!"
+                },
+                {
+                  "character": "Reed",
+                  "text": "Wait... say that together again! Something bright just stirred deep inside my waters!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "As Lumi and all three elders call 'Singing Amber-Stone!' gently across the meadow, luminous turquoise water ribbons rise joyfully and guide every lost side brook rushing back into one bright channel.",
+              "narration": "Together, Lumi and the valley community called the shared name softly across the grass! Instantly, bright silver ripples shimmered across the meadow—and every wandering little stream turned gracefully around and flowed singing straight back into one strong river!",
+              "dialogue": [
+                {
+                  "character": "Reed",
+                  "text": "I remember! Singing Amber-Stone! Every brook knows its home channel now!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "One Flowing Valley",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Clear sparkling river water turns the old wooden stone-mill wheel briskly again as silver minnows leap merrily past Grandmother Willow-Frog's lily cove and swaying golden reeds.",
+              "narration": "Splash, turn, sing! Clear water rushed joyfully back over the wooden mill wheel, filling the lily pools for Grandmother Willow-Frog and kissing the golden rushes along the basket-weaver's bank once more.",
+              "dialogue": [
+                {
+                  "character": "Grandmother Willow-Frog",
+                  "text": "Hear that mill wheel hum? Not one single voice could have healed the river like all our memories together!"
+                },
+                {
+                  "character": "Lumi",
+                  "text": "Every bend belongs together!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Rising gracefully from the sparkling bank, Reed hands smiling Lumi a smooth river-polished blue pebble etched with swirling ripples while Lumi finishes inking her crisp updated valley chart.",
+              "narration": "Reed stepped lightly up to the mossy shore and placed a gleaming blue river-polished stone into Lumi's palm. Lumi inked 'Singing Amber-Stone River' cleanly across her finished valley chart so its true name could never fade again.",
+              "dialogue": [
+                {
+                  "character": "Reed",
+                  "text": "Thank you, young mapmaker, for listening to every bend and voice across our valley."
+                },
+                {
+                  "character": "Lumi",
+                  "text": "Anytime, Reed! Good maps hold everyone's shared memories safely."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Lumi walks cheerfully across the sunlit wooden footbridge at sunset while the full Singing Amber-Stone River sparkles brightly through the peaceful green valley below.",
+              "narration": "Crossing the wooden bridge at golden sunset, Lumi gazed down at the singing river flowing strong and whole. One voice alone held only a fragment—yet a community's shared memories could restore what seemed lost forever. Moral: A community's memories can help restore what one voice cannot.",
+              "dialogue": [
+                {
+                  "character": "Lumi",
+                  "text": "Look how bright the valley flows when every stream comes home together!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

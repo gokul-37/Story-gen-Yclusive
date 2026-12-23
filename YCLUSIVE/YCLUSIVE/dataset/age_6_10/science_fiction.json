@@ -1,0 +1,665 @@
+{
+  "age_group": "6-10",
+  "genre": "Science Fiction",
+  "stories": [
+    {
+      "story_id": "SCI-01",
+      "title": "Signal from the Green Moon",
+      "age_group": "6-10",
+      "genre": "Science Fiction",
+      "description": "Inside a frost-domed research station orbiting Jupiter, junior botanist Anika and tech specialist Bo intercept a steady repeating pulse coming from an emerald-lit crater outside. Tempted by a distorted rover recording to declare alien contact, they double-check their hardware and uncover a crucial real-world discovery.",
+      "characters": [
+        {
+          "name": "Anika",
+          "role": "Main protagonist",
+          "description": "An imaginative ten-year-old junior botanist who tends lunar frost-pea seedlings and learns disciplined scientific verification."
+        },
+        {
+          "name": "Bo",
+          "role": "Supporting character",
+          "description": "Anika's methodical engineering partner who builds miniature scout rovers and insists on verifying instrument errors."
+        }
+      ],
+      "moral": "Evidence and careful revision are stronger than a thrilling guess.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Pulse Beneath the Dome",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Inside a warm hydroponic greenhouse beneath a frosty glass dome, Anika logs crisp pea-sprout heights onto a glowing tablet while Bo adjusts acoustic sensors beside rows of emerald seedlings under Jupiter's swirling clouds.",
+              "narration": "Soft violet grow-lamps hummed inside the translucent ice dome of Outpost Callisto as Anika measured her thriving frost-pea shoots. Beyond the curved window, massive striped Jupiter hung brightly over desolate mineral plains—making every steady heartbeat inside the greenhouse feel precious.",
+              "dialogue": [
+                {
+                  "character": "Anika",
+                  "text": "Three full millimeters of overnight leaf growth, Bo! Even our soil moisture curve looks rock steady."
+                },
+                {
+                  "character": "Bo",
+                  "text": "Awesome! Wait—did your diagnostic bar just blip? My greenhouse sensor array is picking up a rhythmic pulse outside the dome!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Bo's holographic screen flashes a sharp repeating spike every four seconds while Anika presses close to the frosty glass, staring out toward a faintly glowing emerald crater rim across the icy plain.",
+              "narration": "A crisp, repeating thump interrupted their plant telemetry—tap, pause, tap-tap—emanating from an eerie green-lit mineral crater half a kilometer beyond the airlock! Pressing against the dome glass, Anika felt her imagination race straight toward secret alien transmitters buried in ice.",
+              "dialogue": [
+                {
+                  "character": "Anika",
+                  "text": "Look at that green shimmer on Crater Seven! Bo, what if something buried under the ice is broadcasting a coded signal?!"
+                },
+                {
+                  "character": "Bo",
+                  "text": "Whoa, hold your space boots, Captain! Before telling Earth we found aliens, let's check our station map and send Scout-4 out to listen!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "At the airlock bay window, Bo pilots a sturdy six-wheeled yellow mini-rover down the icy exterior ramp while Anika overlays historical crater survey maps onto her glowing desk pad.",
+              "narration": "Anika agreed reluctantly, tapping her pen impatiently as Bo steered their compact yellow rover, Scout-4, out across the moon's frozen crust. Pulling up older geological survey scans, Anika compared Crater Seven's depth and copper-mineral ridges with the mysterious green glow.",
+              "dialogue": [
+                {
+                  "character": "Bo",
+                  "text": "Scout-4 is rolling onto the crater rim now. Opening acoustic dish and infrared cam."
+                },
+                {
+                  "character": "Anika",
+                  "text": "Old survey logs say that green tint is copper-rich salt ice... unless something metallic is humming right underneath it!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Static and Echoes",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Across Bo's workstation monitor, jagged neon-green audio spikes leap rhythmically beside shaky rover camera footage inside steep, shadowy icy canyon walls.",
+              "narration": "Minutes later, Scout-4's first audio recording streamed back onto their console! Through harsh crackling static came an eerie metallic chime followed by three rhythmic clicks bouncing off steep crater walls—sounding unmistakably like an unfamiliar mechanical voice.",
+              "dialogue": [
+                {
+                  "character": "Anika",
+                  "text": "Did you hear those three crisp clicks and that whistle?! That isn't random wind—I am logging a First Contact Alert right now!"
+                },
+                {
+                  "character": "Bo",
+                  "text": "Wait five seconds, Anika! Why is the horizon tilting slightly on the rear camera feed?"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Anika's finger hovers eagerly over the glowing yellow 'Priority Alert' key while Bo zooms closely into Scout-4's shaky rear camera view, pointing sharply at a loose vibrating mast clamp.",
+              "narration": "Thrilled at the idea of making planetary history, Anika hovered her thumb right over the priority dispatch button! Before she pressed send, Bo zoomed sharply into the rover's rear camera—spotting a loose aluminum antenna bracket rattling noisily in the crater canyon.",
+              "dialogue": [
+                {
+                  "character": "Bo",
+                  "text": "Look at Scout-4's mast shadow! The dish clamp rattled loose over that gravel ridge—those metallic clicks could just be loose metal echoing off ice!"
+                },
+                {
+                  "character": "Anika",
+                  "text": "Wait... you mean my exciting alien chime might just be a wobbly screw?"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Anika pulls her hand thoughtfully back from the alert key with slightly warm cheeks while Bo taps a calm remote hardware-check sequence for Scout-4.",
+              "narration": "Anika lowered her hand, feeling both deflated and relieved. Broadcasting a breathless alien rumor without verifying their own rover would trigger chaos across the outpost—and keep them from ever discovering what really caused the greenhouse interference.",
+              "dialogue": [
+                {
+                  "character": "Anika",
+                  "text": "Okay, I jumped way ahead of the proof. Retract the dish, lock the mast pin, and roll out of the echoing canyon."
+                },
+                {
+                  "character": "Bo",
+                  "text": "Now THAT is real science, partner. Clean instruments first, conclusions second!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Testing the Real Source",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Out on the icy crater plain via remote control, Scout-4 folds its articulated gripper arm to snap its antenna latch straight and rolls twenty meters onto flat open frost away from cliffs.",
+              "narration": "Bo operated Scout-4's miniature gripper arm remotely, snapping the crooked antenna clamp firmly back into its slot! Next, he drove the rover twenty meters clear of the echoing canyon walls onto smooth flat ice so stray bounces vanished completely.",
+              "dialogue": [
+                {
+                  "character": "Bo",
+                  "text": "Antenna bracket locked tight, canyon echoes cleared! Recording clean acoustic and thermal readings... now!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "On the workstation console, the eerie metallic chime vanishes completely, replaced by crisp rhythmic ice-cracking pops beside bright orange thermal infrared ribbons rising along a deep crater seam.",
+              "narration": "This time, the spooky whistle disappeared altogether! Instead, the clean microphone picked up deep, rhythmic popping snaps—while Scout-4's infrared camera glowed fiery orange along a hidden fissure where warm underground mineral water vented against thick shifting surface ice!",
+              "dialogue": [
+                {
+                  "character": "Anika",
+                  "text": "No metallic chime at all! Look at the thermal scan—warm subterranean water is pushing up and popping green mineral ice plates every four seconds!"
+                },
+                {
+                  "character": "Bo",
+                  "text": "Steam pressure builds, ice pops, and electromagnetic static ripples straight into our greenhouse monitors!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Leaning forward over her geological station map, Anika traces a glowing blue line showing the newly mapped warm thermal fissure creeping dangerously close to their greenhouse outer water reservoir anchors.",
+              "narration": "Comparing the thermal fissure against their station blueprint suddenly made Anika gasp louder than any alien rumor! That warm underground vent curved directly toward the outpost's outer heat-exchange foundation—meaning shifting ice could loosen their greenhouse water pipes if left unchecked!",
+              "dialogue": [
+                {
+                  "character": "Anika",
+                  "text": "Bo, look at the reservoir anchor map! That warm fissure is thawing right toward our greenhouse water loop!"
+                },
+                {
+                  "character": "Bo",
+                  "text": "Whoa—if we hadn't revised our test and spotted the real vent, our seedlings would have lost heat by morning!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "True Discovery",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "In the main outpost control room, Anika and Bo present crisp verified thermal maps and clean acoustic logs to the smiling station engineer over a wide holo-screen.",
+              "narration": "Instead of an embarrassing false alarm, Anika and Bo delivered verified thermal charts and clean recordings straight to the station chief engineer. Within an hour, repair drones anchored extra struts beneath the greenhouse water loop before any pipe shifted.",
+              "dialogue": [
+                {
+                  "character": "Bo",
+                  "text": "Finding a real active thermal vent turned out way more valuable than chasing imaginary alien radios!"
+                },
+                {
+                  "character": "Anika",
+                  "text": "And double-checking that loose antenna literally saved our frost-pea crop!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Back beneath the cozy purple lamps of the ice dome, Anika mists lush green frost-pea leaves while Bo pastes a bright checklist reminder reading 'Verify Hardware First' onto the rover bay.",
+              "narration": "Returning to their quiet greenhouse, Anika misted the flourishing green sprouts while Bo taped a bold checklist sticker right beside the rover controls—reminding both partners always to test their own gear before celebrating wild theories.",
+              "dialogue": [
+                {
+                  "character": "Anika",
+                  "text": "Next time a mysterious signal pops up, I will check every bolt before drafting the headline!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Through the clear vaulted dome ceiling, massive striped Jupiter glows majestically above the faintly shimmering emerald crater vent as tiny steam plumes sparkle in distant starlight.",
+              "narration": "Looking up at glowing Jupiter suspended peacefully above the emerald crater, Anika smiled. Careful evidence and honest revision never took away the magic of science—they turned thrilling guesses into discoveries that actually protected their world. Moral: Evidence and careful revision are stronger than a thrilling guess.",
+              "dialogue": [
+                {
+                  "character": "Bo",
+                  "text": "Case closed by honest evidence—and look, three more pea pods opened!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "SCI-02",
+      "title": "The Library of Lost Satellites",
+      "age_group": "6-10",
+      "genre": "Science Fiction",
+      "description": "Circling Earth aboard their compact repair skiff, junior archivists Mika and Sol catalog silent retired satellites. When a dormant probe unexpectedly wakes up and drifts toward an active hurricane-tracking network, Mika's outdated local chart nearly triggers disaster—teaching both archivists to verify fresh facts and cooperate swiftly.",
+      "characters": [
+        {
+          "name": "Mika",
+          "role": "Main protagonist",
+          "description": "An observant ten-year-old orbital archivist who manages satellite history files and learns to verify stale schematics."
+        },
+        {
+          "name": "Sol",
+          "role": "Supporting character",
+          "description": "Mika's calm flight-comms partner who handles optical laser relays and direct links with Mission Control."
+        },
+        {
+          "name": "Director Chen",
+          "role": "Supporting character",
+          "description": "Earth's calm orbital traffic director at Mission Control who coordinates verified satellite collision avoidance."
+        }
+      ],
+      "moral": "Check your information and cooperate when the stakes are high.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "The Orbital Archive",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Inside the curved glass cockpit of small orbital skiff Magpie gliding above blue sunlit Earth clouds, Mika tags holographic satellite entries while Sol monitors solar-wing gauges.",
+              "narration": "High above Earth's curved sapphire clouds, junior orbital archivists Mika and Sol guided their tidy repair skiff, Magpie. Their mission was cataloging silent retired satellites drifting peacefully in high graveyard orbit so active spacecraft stayed clear of debris.",
+              "dialogue": [
+                {
+                  "character": "Mika",
+                  "text": "Thirty-four quiet weather buoys archived cleanly, Sol! Just one sector scan left before docking dinner."
+                },
+                {
+                  "character": "Sol",
+                  "text": "Hold everything—check sector twelve! Old Relay-9 just flickered online after fifteen years of dead silence!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "An amber trajectory arc flashes brightly across the cockpit display, tracking a tumbling silver probe drifting straight toward a glowing triad of active hurricane-forecast satellites.",
+              "narration": "Warning chimes pinged sharply across the cockpit screen! A burst of solar wind had jolted Relay-9's backup capacitor awake, firing a jammed nitrogen thruster that pushed the heavy silver satellite directly toward three active hurricane-tracking satellites!",
+              "dialogue": [
+                {
+                  "character": "Sol",
+                  "text": "At this drift speed, Relay-9 crosses the weather-network ring in forty minutes flat!"
+                },
+                {
+                  "character": "Mika",
+                  "text": "I have Relay-9's thruster manual right here in our onboard library! Let's send a quick remote course nudge!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Mika pulls up a yellow-bordered digital schematic folder on her local console while Sol aligns Magpie's narrow optical command laser toward the distant glinting probe.",
+              "narration": "Eager to save the weather network smoothly before Mission Control's shift handoff finished, Mika scrolled quickly through her local archive file and picked the upward thruster code, while Sol aimed the gentle laser relay.",
+              "dialogue": [
+                {
+                  "character": "Mika",
+                  "text": "Found it! Firing pod alpha-two for three seconds pushes Relay-9 cleanly upward out of traffic!"
+                },
+                {
+                  "character": "Sol",
+                  "text": "Transmitting remote alpha-two pulse now—watching radar arc closely!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Drifting the Wrong Way",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "On the cockpit radar display, the silver Relay-9 icon flares briefly and bends sharply inward—heading directly on an intercept course toward the Magpie skiff itself!",
+              "narration": "Instead of climbing safely upward, Relay-9 flared sideways and curved straight toward Magpie's own flight path! Mika gasped as yellow proximity rings blinked onto their glass canopy while the heavy probe tumbled closer.",
+              "dialogue": [
+                {
+                  "character": "Sol",
+                  "text": "Whoa! Relay-9 just turned straight toward US! Why did alpha-two push downward instead of up?!"
+                },
+                {
+                  "character": "Mika",
+                  "text": "Wait—that makes no sense! My local file clearly marked alpha-two on the upper hull!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Sol fires Magpie's maneuvering thrusters smoothly to widen safe distance while Mika enlarges a tiny faded red footer note blinking at the corner of her digital blueprint.",
+              "narration": "Sol fired gentle side thrusters calmly to keep safe distance while Mika scrutinized her local archive file closer. Her stomach dropped at a tiny footnote hidden at the bottom: 'Pre-launch draft—thruster pods inverted in final assembly!'",
+              "dialogue": [
+                {
+                  "character": "Mika",
+                  "text": "Oh no! My local manual was an outdated pre-launch draft—engineers flipped the thruster pods before launch! Guessing off stale info nearly caused a collision!"
+                },
+                {
+                  "character": "Sol",
+                  "text": "Good thing you caught why fast, Mika! Zero more solo fixes—let's open direct comms with Director Chen right now!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "A crisp live video link opens on the console showing Earth-side Director Chen leaning intently over a vast orbital control wall glowing with live trajectory vectors.",
+              "narration": "Sol opened an emergency priority channel straight to Mission Control. Rather than hiding her mistake, Mika spoke up immediately—admitting she had used an unverified local draft while feeding Relay-9's live close-range spin rate straight to Earth.",
+              "dialogue": [
+                {
+                  "character": "Mika",
+                  "text": "Director Chen, we need the verified final schematic for Relay-9! My local file was pre-launch, and the probe is tumbling!"
+                },
+                {
+                  "character": "Director Chen",
+                  "text": "Thank you for reporting honestly right away, Mika! Sending the verified spec now—and your live spin radar is exactly what our main computer lacks!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Verified Coordinates",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Mika places the bright green-stamped verified schematic side by side with live zoomed telescope video showing Relay-9's spinning solar wings glinting outside the viewport.",
+              "narration": "The green-stamped final schematic snapped onto Mika's screen! Matching live telescope optics against the solar wing notch proved Relay-9 was spinning upside down—meaning Sol had to fire the exact burn within a half-second rotation window.",
+              "dialogue": [
+                {
+                  "character": "Mika",
+                  "text": "Verified! Thruster beta-four aligns upward toward empty graveyard orbit in exactly fourteen seconds! Locking countdown!"
+                },
+                {
+                  "character": "Director Chen",
+                  "text": "Numbers match Mission Control telemetry, Mika! Sol, hold your laser relay steady on her mark!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Sol centers the optical relay crosshairs steadily onto Relay-9's gleaming silver receiver dome while Mika counts down the live digital spin timer smoothly alongside Earth voice link.",
+              "narration": "With both ships and Earth working as one unit, nobody rushed blindly. Mika tracked the spinning wing notch cleanly, Sol held the narrow laser beam dead-steady despite orbital drift, and Mission Control monitored clearances ahead.",
+              "dialogue": [
+                {
+                  "character": "Mika",
+                  "text": "Alignment in three... two... one—transmit beta-four pulse!"
+                },
+                {
+                  "character": "Sol",
+                  "text": "Command confirmed! Watch the silver hull!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Out in dark star-speckled orbit above swirling white ocean hurricanes, a crisp white puff of nitrogen gas nudges Relay-9 smoothly upward far clear of the active weather satellite ring.",
+              "narration": "A neat white puff of thruster gas flared gently from Relay-9's upper dome! Across every radar console in orbit and on Earth, the threatening amber arc bent cleanly upward—clearing the entire hurricane-tracking network by miles!",
+              "dialogue": [
+                {
+                  "character": "Director Chen",
+                  "text": "Trajectory verified green! Relay-9 is rising cleanly out of all active lanes, and the forecast network is completely secure!"
+                },
+                {
+                  "character": "Mika",
+                  "text": "Phew! Every single weather satellite is untouched!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Clean Logs, Safe Skies",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Sol sends Mission Control's final battery-shutdown lock command while Mika deletes the stale pre-launch blueprint and attaches a bright green verification seal to the updated archive record.",
+              "narration": "Once Relay-9 drifted peacefully into its safe high parking zone, Sol relayed Mission Control's permanent battery-lock command so the old probe couldn't wake again. Mika deleted the misleading draft file and saved the verified final schematic.",
+              "dialogue": [
+                {
+                  "character": "Mika",
+                  "text": "Purging every unverified pre-launch draft right now so no future crew makes my mistake!"
+                },
+                {
+                  "character": "Sol",
+                  "text": "And adding a fresh double-check banner before every remote command!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "On the main comms video display, Director Chen smiles warmly as Earth's global weather-tracking icons glow steady emerald green across sunlit continents.",
+              "narration": "Director Chen commended both junior archivists before closing the link. Magpie's close-range radar and Mission Control's verified files had solved seamlessly together what neither skiff nor ground station could handle half as safely alone.",
+              "dialogue": [
+                {
+                  "character": "Director Chen",
+                  "text": "Outstanding cooperation, Magpie! Honest updates and verified numbers kept millions of storm forecasts online today."
+                },
+                {
+                  "character": "Sol",
+                  "text": "Glad we spoke up fast instead of guessing twice!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Mika and Sol clink warm apple-juice pouches cheerfully inside the cockpit as golden orbital sunrise illuminates Earth's curved blue horizon outside the window.",
+              "narration": "Golden orbital sunrise lit Earth's blue atmosphere like a glowing ring as Magpie turned toward home station. When stakes soared high, Mika knew now, checking your information and cooperating openly always saved the mission. Moral: Check your information and cooperate when the stakes are high.",
+              "dialogue": [
+                {
+                  "character": "Mika",
+                  "text": "Verified logs and open teamwork—best flight rules anywhere above Earth!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "SCI-03",
+      "title": "A Garden on Europa",
+      "age_group": "6-10",
+      "genre": "Science Fiction",
+      "description": "Inside a deep under-ice research habitat on Jupiter's moon Europa, junior caretakers Leena and Rafi tend the outpost's first experimental seedling garden. When a freezing water-loop leak threatens the plants—and their rigid patch cracks brittle in extreme cold—they engineer a flexible insulated shield to save the garden.",
+      "characters": [
+        {
+          "name": "Leena",
+          "role": "Main protagonist",
+          "description": "A resilient ten-year-old habitat gardener who sketches practical engineering fixes and treats failed prototypes as clues."
+        },
+        {
+          "name": "Rafi",
+          "role": "Supporting character",
+          "description": "Leena's resourceful lab partner who tests materials in freeze chambers and tracks thermal pressure gauges."
+        }
+      ],
+      "moral": "Resilient experiments learn from failure and protect what matters.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Green Beneath the Ice",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Inside a warmly glowing cylindrical greenhouse three hundred meters beneath translucent blue ocean ice on Europa, Leena and Rafi lean happily over trays of vibrant green basil and crisp red radish sprouts.",
+              "narration": "Three hundred meters below Europa's frozen shell, warm purple grow-lamps bathed Outpost Nautilus's test greenhouse. Junior caretakers Leena and Rafi tended the outpost's precious first crop of earth-grown basil and red radishes—bringing living green color to an icy world.",
+              "dialogue": [
+                {
+                  "character": "Leena",
+                  "text": "Look at these third-week leaves, Rafi! Having real soil and fresh green basil down under all this ocean ice feels incredible!"
+                },
+                {
+                  "character": "Rafi",
+                  "text": "Wait—why is the circulation pump humming extra hard? Let me check the water-loop gauge!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Rafi taps a flashing blue temperature alert panel while crystalline white frost creeps visibly down a steel coolant pipe entering from the frigid outer airlock bulkhead.",
+              "narration": "A sharp chime rang from the environmental panel! Heat was draining rapidly out of the main greenhouse water loop where an exposed metal elbow met the freezing outer hull—threatening to frostbite every tender sprout within the hour!",
+              "dialogue": [
+                {
+                  "character": "Rafi",
+                  "text": "Thermal drop on Loop B! Freezing hull cold is chilling our heating pipe faster than the heater can catch up!"
+                },
+                {
+                  "character": "Leena",
+                  "text": "The adult engineers are sealed inside the deep ice-drilling tunnel until shift change! We have to protect these plants ourselves!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "At the workshop bench, Leena and Rafi spread out rigid white aerogel shell plates, thermal foam, and foil sheets while sketching an insulated bypass sleeve around the cold pipe bend.",
+              "narration": "Tracing the frost line to an uninsulated pipe elbow near the cold bulkhead, Leena and Rafi rushed to the supply bench. Grabbing stiff molded aerogel shield plates, they designed a tight protective casing to lock heat back inside.",
+              "dialogue": [
+                {
+                  "character": "Leena",
+                  "text": "If we clamp these rigid aerogel plates tightly around the elbow joint, it should seal all that precious heat right in!"
+                },
+                {
+                  "character": "Rafi",
+                  "text": "Hurry—water loop temperature just dropped another three degrees!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Brittle Failure",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Leena clamps a stiff plastic-aerogel shell snugly around the frosted pipe elbow; instantly a sharp SNAP echoes as the freezing plate splits straight down the center in two jagged pieces.",
+              "narration": "Leena pressed the rigid aerogel sleeve firmly around the frosty curved pipe. SNAP! Extreme hull cold turned the hard shell brittle like dry glass—splitting it cleanly in half and scattering white pieces across the metal grate!",
+              "dialogue": [
+                {
+                  "character": "Leena",
+                  "text": "No!! It shattered straight in my hands! That rigid shell couldn't survive the freezing curve!"
+                },
+                {
+                  "character": "Rafi",
+                  "text": "Look at the corner trays—chilly draft is already making the outer basil leaves curl and droop!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Leena stares disappointed at the broken rigid shards near her boots while visible mist forms in chilly air and delicate basil sprouts wilt at the edge of the tray.",
+              "narration": "Seeing the edge seedlings begin drooping hit Leena hard. Their first prototype had failed completely—and with zero spare rigid shells left, grabbing another stiff material blindly would only waste the final warm minutes they had left.",
+              "dialogue": [
+                {
+                  "character": "Leena",
+                  "text": "Why did it snap? Wait... touch the pipe! Warm water inside makes the metal vibrate and expand slightly while cold hull shrinks the outside!"
+                },
+                {
+                  "character": "Rafi",
+                  "text": "A rigid shell fights the pipe's tiny movement—so extreme cold snaps it!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Leena lifts a soft silver emergency space blanket and thick rolls of woven thermal felt beside stretchy blue silicone tape, nodding eagerly with Rafi.",
+              "narration": "Failure had just handed them the exact answer! A vibrating cold pipe couldn't wear rigid armor—it needed a soft, layered flexible wrap that flexed with temperature changes! Better yet, they needed to shelter the plants first while building it.",
+              "dialogue": [
+                {
+                  "character": "Leena",
+                  "text": "First protect the seedlings under center lamps! Second, build a soft flexible felt-and-foil wrap that bends instead of cracking!"
+                },
+                {
+                  "character": "Rafi",
+                  "text": "Let's test a small strip inside the cryogenic freezer box first so we know it holds!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "The Flexible Shield",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Rafi swiftly slides the vulnerable outer seedling trays inward beneath the warm central lamp table and covers the green sprouts gently with clear domed plastic plant cloches.",
+              "narration": "First, they protected what mattered most! Rafi moved every exposed seedling tray away from the chilly outer wall under the warm central grow-lamps, lowering clear protective domes gently over the sprouts to trap cozy humidity.",
+              "dialogue": [
+                {
+                  "character": "Rafi",
+                  "text": "Seedlings tucked safely under clear heat domes! That buys us plenty of warmth to test our new wrap properly!"
+                },
+                {
+                  "character": "Leena",
+                  "text": "Awesome! Testing our soft felt-and-Mylar sandwich inside the cryo-box right now!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Wearing insulated lab gloves at the small cryogenic test chamber, Leena flexes a layered strip of woven thermal felt and silver Mylar tightly back and forth without a single crack.",
+              "narration": "Refusing to repeat an untested rush, Leena chilled a strip of woven thermal felt wrapped in silver Mylar inside the freeze chamber—then bent it hard! Even at icy temperatures, the soft layered sandwich flexed smoothly without cracking!",
+              "dialogue": [
+                {
+                  "character": "Leena",
+                  "text": "Zero fractures! Air pockets inside the felt trap warm air while silver Mylar bounces heat straight back into the pipe!"
+                },
+                {
+                  "character": "Rafi",
+                  "text": "And stretchy silicone tape seals the seams tight without squeezing the metal!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Working swiftly in smooth teamwork beside the frosty bulkhead, Leena spirals thick thermal felt and gleaming silver Mylar snugly around the curved elbow while Rafi binds it securely with stretchy blue silicone tape.",
+              "narration": "Working side by side like seasoned engineers, Leena spiraled three snug layers of thermal felt and silver foil smoothly around the cold elbow joint, while Rafi sealed every edge cleanly with flexible blue silicone wrap.",
+              "dialogue": [
+                {
+                  "character": "Rafi",
+                  "text": "Look at the loop temperature gauge—climbing steady! Twelve... sixteen... twenty degrees!"
+                },
+                {
+                  "character": "Leena",
+                  "text": "Warm water is flowing cleanly again! Come on, little basil sprouts!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Thriving Beneath the Ice",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Beneath glowing purple greenhouse lamps, vibrant green basil and red radish leaves perk happily up inside their clear domes while the water-loop monitor shines steady emerald green.",
+              "narration": "Within twenty minutes, cozy warmth returned smoothly across the entire greenhouse loop! Lifting the clear domes gently, Leena cheered—nearly every single sprout stood crisp and bright, losing only two outer leaves to the brief chill.",
+              "dialogue": [
+                {
+                  "character": "Leena",
+                  "text": "Ninety-eight percent of our garden survived—and look at that steady green gauge!"
+                },
+                {
+                  "character": "Rafi",
+                  "text": "Wait until the chief engineer sees how smartly your flexible bypass held!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Sitting at the lab desk, Leena carefully mounts a broken rigid shard beside a clean sample of their flexible felt-and-foil wrap inside the permanent outpost engineering binder.",
+              "narration": "Instead of sweeping the broken rigid shards into the recycler, Leena labeled a small shard right beside a sample of their flexible felt wrap inside the habitat logbook—so future crews on Europa would learn directly from what failed.",
+              "dialogue": [
+                {
+                  "character": "Leena",
+                  "text": "Logging why the first prototype broke is just as important as celebrating what worked!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Leena and Rafi grin proudly beside flourishing emerald garden trays glowing cheerfully beneath Europa's luminous translucent blue ice ceiling.",
+              "narration": "Gazing up at the ancient blue ocean ice sparkling silently overhead and the vibrant green sprouts below, Leena smiled. Resilient science never feared setbacks—it learned directly from failure and fought wisely to protect what mattered. Moral: Resilient experiments learn from failure and protect what matters.",
+              "dialogue": [
+                {
+                  "character": "Rafi",
+                  "text": "Fresh Europa-grown radish salad for crew dinner next week, Chief Botanist!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

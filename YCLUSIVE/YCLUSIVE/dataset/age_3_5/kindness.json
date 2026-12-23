@@ -1,0 +1,673 @@
+{
+  "age_group": "3-5",
+  "genre": "Kindness",
+  "stories": [
+    {
+      "story_id": "KIN-01",
+      "title": "The Red Crayon Share",
+      "age_group": "3-5",
+      "genre": "Kindness",
+      "description": "At the preschool art table, Ben's red crayon snaps right while he is coloring his kite. Mae offers to share hers, and when the crayon rolls far under the table, the two friends work together, take fair turns, and turn their drawings into one giant colorful kite.",
+      "characters": [
+        {
+          "name": "Mae",
+          "role": "Main protagonist",
+          "description": "A cheerful four-year-old preschooler who loves drawing bright kites and learns how sharing makes art twice as fun."
+        },
+        {
+          "name": "Ben",
+          "role": "Supporting character",
+          "description": "Mae's friendly classmate at the art table who enjoys bold shapes and working side by side."
+        }
+      ],
+      "moral": "Sharing and taking turns make room for everyone's ideas.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "The Snapped Crayon",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Mae and Ben sit happily side by side at a low wooden preschool art table scattered with bright drawing sheets, safety scissors, and cups of wax crayons.",
+              "narration": "Morning art time filled the preschool room with happy chatter. Sitting side by side at the low wooden table, Mae drew a bright red kite soaring through puffy clouds while Ben sketched a big diamond kite on his own white sheet.",
+              "dialogue": [
+                {
+                  "character": "Mae",
+                  "text": "Look, Ben! My red kite is flying way up past the puffy white clouds!"
+                },
+                {
+                  "character": "Ben",
+                  "text": "Awesome! Mine is going to have bright red stripes all the way across!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Ben holds up two tiny broken halves of his red wax crayon with a sad frown while his half-colored paper kite lies unfinished on the table beside Mae.",
+              "narration": "Snap! Ben pressed a little too excitedly on his paper, and his only red crayon broke cleanly in two tiny pieces too short to hold! He looked down at his half-colored kite and let out a heavy sigh.",
+              "dialogue": [
+                {
+                  "character": "Ben",
+                  "text": "Aww, no! My red crayon snapped in half, and there aren't any more red ones in the cup!"
+                },
+                {
+                  "character": "Mae",
+                  "text": "Uh-oh! Only half of your kite is colored!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Mae smiles warmly and slides her own whole, bright red crayon halfway across the table between her paper and Ben's with an inviting wave.",
+              "narration": "Mae looked down at the single whole red crayon resting in her hand. Even though she still wanted to color her kite's ribbons, she placed the crayon neatly between them and offered Ben the very first turn.",
+              "dialogue": [
+                {
+                  "character": "Mae",
+                  "text": "Don't worry, Ben! We have one good red crayon left—let's share and take turns!"
+                },
+                {
+                  "character": "Ben",
+                  "text": "Really? Thank you, Mae! You are super kind!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Under the Table",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Mae and Ben both reach enthusiastically for the red crayon at the exact same second; their fingertips bump gently, sending the round crayon rolling fast off the smooth table edge.",
+              "narration": "Both eager friends reached out for the red crayon at the exact same instant! Their fingers bumped lightly in the middle—and roll, roll, plop! The smooth red crayon spun straight off the wooden table edge onto the floor!",
+              "dialogue": [
+                {
+                  "character": "Ben",
+                  "text": "Whoa—whoops! There it goes!"
+                },
+                {
+                  "character": "Mae",
+                  "text": "Catch it! Oh no, it rolled all the way under the middle of the table!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Mae sits back with folded arms and a little frown while Ben peeks beneath the table legs where the lost red crayon sits out of reach near a far chair.",
+              "narration": "A grumpy feeling bubbled up in Mae's tummy because her kite still needed ribbons, and now nobody had the crayon! Meanwhile, the round red crayon rested out of reach beside a far chair leg under the table.",
+              "dialogue": [
+                {
+                  "character": "Mae",
+                  "text": "Aww, now neither of us can finish coloring red!"
+                },
+                {
+                  "character": "Ben",
+                  "text": "Wait—my arms are too short to reach it by myself! Can we get it together?"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Mae and Ben crouch side by side beneath the art table laughing as Mae stretches a flat wooden classroom ruler to nudge the red crayon neatly into Ben's waiting hand.",
+              "narration": "Mae let go of her grumble and grabbed a flat wooden ruler from the art shelf. Crouching together beneath the table like tiny detectives, Mae gently slid the crayon across the floor straight into Ben's waiting fingers!",
+              "dialogue": [
+                {
+                  "character": "Mae",
+                  "text": "Hold your hand ready, Ben! Here comes the ruler rescue!"
+                },
+                {
+                  "character": "Ben",
+                  "text": "Got it! Teamwork saved the red crayon!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Taking Calm Turns",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Back in his chair, Ben carefully colors one bright red triangle on his kite, then sets the crayon gently right beside Mae's hand with a happy nod.",
+              "narration": "Climbing back into his chair, Ben colored one bright red corner of his kite carefully without pressing too hard. Then he passed the crayon calmly over to Mae so she could color her kite's ribbons.",
+              "dialogue": [
+                {
+                  "character": "Ben",
+                  "text": "My turn is done! Now it is your turn to color, Mae!"
+                },
+                {
+                  "character": "Mae",
+                  "text": "Thank you, Ben! Taking calm turns keeps the crayon safe!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Mae sets a flat yellow wooden crayon tray neatly between their papers so the shared red crayon stays safely parked without rolling away between turns.",
+              "narration": "Once when they got excited, the crayon nearly rolled toward the floor edge again! So Mae placed a shallow wooden craft tray right between them—giving the shared red crayon a safe parking garage between turns.",
+              "dialogue": [
+                {
+                  "character": "Mae",
+                  "text": "Look! This yellow tray is our crayon parking spot after every turn!"
+                },
+                {
+                  "character": "Ben",
+                  "text": "Smart! Now it won't ever roll away under the chairs again!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Mae tapes a huge wide poster sheet between their two chairs while Ben eagerly draws colorful red-and-blue squares along two swirling ribbon tails across the giant kite.",
+              "narration": "Then Mae thought of something even better than two small pictures. She laid a giant sheet of poster paper across the middle so both friends could team up and design one enormous kite with two long patterned tails!",
+              "dialogue": [
+                {
+                  "character": "Mae",
+                  "text": "Hey Ben, want to make ONE giant super-kite together with two swirling tails?"
+                },
+                {
+                  "character": "Ben",
+                  "text": "Yes!! I will draw red and blue checkerboard squares on this tail!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "One Giant Kite",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Mae colors sunny yellow stars and fluffy blue wind swirls across the sky while Ben finishes the red-and-blue checkerboard pattern on their giant shared kite.",
+              "narration": "While Mae colored sunny golden stars and swirling breeze lines in the sky, Ben patiently traded turns with the red crayon to finish his bright checkerboard tail. Sharing one crayon had made room for both friends' best ideas!",
+              "dialogue": [
+                {
+                  "character": "Ben",
+                  "text": "Whoa! Putting our ideas together looks way cooler than my little drawing before!"
+                },
+                {
+                  "character": "Mae",
+                  "text": "And we both got plenty of turns with the red crayon!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Mae and Ben hold up their bright giant kite poster together as their smiling preschool teacher pins it high onto the classroom display board.",
+              "narration": "When cleanup bell chimed, their teacher smiled warmly and pinned the giant shared kite right at the top of the classroom wall! Mae and Ben clapped proudly as the colorful tails fluttered softly in the doorway breeze.",
+              "dialogue": [
+                {
+                  "character": "Mae",
+                  "text": "Look how high our shared kite is flying on the wall, Ben!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "At cleanup time, Mae and Ben gently drop the well-loved red crayon back into the classroom art cup together and bump elbows happily.",
+              "narration": "Together they tucked the little red crayon safely back inside its cup for tomorrow's artists. Sharing and taking turns had kept the fun rolling—and turned one broken crayon into a masterpiece for two. Moral: Sharing and taking turns make room for everyone's ideas.",
+              "dialogue": [
+                {
+                  "character": "Ben",
+                  "text": "Same art table tomorrow, kite partner?"
+                },
+                {
+                  "character": "Mae",
+                  "text": "You bet! Sharing makes every picture twice as bright!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "KIN-02",
+      "title": "A Seat for Sol",
+      "age_group": "3-5",
+      "genre": "Kindness",
+      "description": "Waiting at a damp neighborhood bus stop wearing her handmade gold paper crown, Ivy notices a tired child named Sol carrying a heavy basket with nowhere dry to sit. When Ivy shares her bench and a gust blows her crown away, a sweet act of kindness sparks a bright new friendship.",
+      "characters": [
+        {
+          "name": "Ivy",
+          "role": "Main protagonist",
+          "description": "A observant four-year-old girl wearing a shiny gold paper crown she crafted at preschool."
+        },
+        {
+          "name": "Sol",
+          "role": "Supporting character",
+          "description": "A friendly child carrying a heavy woven basket of bright oranges who needs a dry seat to rest."
+        },
+        {
+          "name": "Grandma",
+          "role": "Supporting character",
+          "description": "Ivy's gentle grandmother who waits beside her on the bus-stop bench."
+        }
+      ],
+      "moral": "Noticing someone else's need can begin a friendship.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "At the Bus Stop",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Under a bright striped bus-stop shelter after light rain, Ivy sits cheerfully beside Grandma on the dry wooden bench, proudly wearing a zigzag gold paper crown taped with star stickers.",
+              "narration": "Ivy swung her sneakers happily beside Grandma on the dry wooden bench at the neighborhood bus stop. On her curls sat a shiny gold paper crown decorated with star stickers she had made at preschool that morning.",
+              "dialogue": [
+                {
+                  "character": "Ivy",
+                  "text": "Look, Grandma! Today I am the queen of the neighborhood bus stop!"
+                },
+                {
+                  "character": "Grandma",
+                  "text": "What a sparkly crown, Your Majesty! Just keep your coat on the dry half of the bench."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "A child named Sol walks slowly up to the shelter hugging a heavy woven basket brimming with bright oranges; Sol's shoulders droop as every dry seat on the bench looks occupied.",
+              "narration": "Soon a child named Sol walked up beneath the shelter carrying a heavy woven basket overflowing with plump oranges. Sol shifted the heavy basket from arm to arm, yet the rest of the bench was either full or splashed wet from rain.",
+              "dialogue": [
+                {
+                  "character": "Sol",
+                  "text": "Oof... this basket of oranges is getting really heavy, and there is nowhere dry to sit down."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Ivy notices Sol's tired arms, immediately slides snugly close to Grandma's side, and pats the dry wooden space beside her with a warm, welcoming smile.",
+              "narration": "Ivy noticed how heavy Sol's arms looked right away. Scooting snugly up against Grandma's warm wool coat, Ivy cleared a nice dry spot and patted the wooden bench with a friendly smile.",
+              "dialogue": [
+                {
+                  "character": "Ivy",
+                  "text": "Hey! You can sit right here! We can scoot closer so there is dry room for your basket too!"
+                },
+                {
+                  "character": "Sol",
+                  "text": "Oh! Thank you so much—my arms really needed a rest!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Gone with the Breeze",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "As Sol sits gratefully down and sets the orange basket safely by their boots, a brisk gust of wind sweeps under the shelter roof and lifts Ivy's gold paper crown straight off her head.",
+              "narration": "Sol sat down with a big relieved sigh and set the heavy basket safely by their shoes. Just then, a playful gust of wind whipped past the shelter and lifted Ivy's shiny paper crown right off her curls!",
+              "dialogue": [
+                {
+                  "character": "Ivy",
+                  "text": "Eek! My gold paper crown! The wind grabbed it!"
+                },
+                {
+                  "character": "Sol",
+                  "text": "Look out—it is spinning straight toward the street!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "The gold paper crown tumbles briskly across the sidewalk directly toward a deep shiny rain puddle along the curb while Ivy watches anxiously beside Grandma.",
+              "narration": "Flip, tumble, spin! The delicate paper crown rolled right across the concrete sidewalk toward a muddy rain puddle by the curb! Ivy stayed safely beside Grandma on the bench, worried her favorite craft would turn soggy.",
+              "dialogue": [
+                {
+                  "character": "Ivy",
+                  "text": "Oh no! If it falls in that puddle, all my star stickers and paper will get soaked!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Sol hops up briskly on the dry pavement and swoops both hands cleanly under the tumbling gold crown, catching it barely an inch above the dark puddle.",
+              "narration": "Quick as a flash, Sol hopped up from the bench, took three swift steps on the dry pavement, and scooped up the gold crown with both hands just one tiny inch above the muddy puddle!",
+              "dialogue": [
+                {
+                  "character": "Sol",
+                  "text": "Got it! Safe, dry, and every star sticker intact!"
+                },
+                {
+                  "character": "Grandma",
+                  "text": "Bravo! What a splendid royal rescue!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Sharing the Bench",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Sol walks back smiling and places the rescued gold crown carefully into Ivy's hands; Ivy puts it gently back on her curls and holds the paper rim steady.",
+              "narration": "Sol walked back and handed the dry gold crown gently to Ivy. Ivy placed it safely back on her curls with a huge relieved smile—glad they had shared the bench just moments before!",
+              "dialogue": [
+                {
+                  "character": "Ivy",
+                  "text": "Thank you for saving my crown before it got wet, Sol!"
+                },
+                {
+                  "character": "Sol",
+                  "text": "And thank you for saving me a dry seat! My name is Sol!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Sitting comfortably side by side on the dry bench, Sol peels open the basket corner to show bright juicy oranges while Ivy points proudly to her shiny star stickers.",
+              "narration": "Now both children sat happily side by side waiting for the bus. Sol told Ivy how the big oranges were for making sweet juice with family at home, and Ivy showed Sol every sticker on her crown.",
+              "dialogue": [
+                {
+                  "character": "Sol",
+                  "text": "We picked these oranges from our cousin's yard! Want to smell how sweet they are?"
+                },
+                {
+                  "character": "Ivy",
+                  "text": "Mmm, like sunny juice! My name is Ivy, and I love orange juice!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Ivy gently lifts her shiny gold paper crown and places it lightly atop Sol's head for a giggling turn while Grandma watches fondly from the end of the bench.",
+              "narration": "Wanting her new friend to share the fun too, Ivy carefully lifted her paper crown and gave Sol a royal turn wearing it! Both kids burst into giggles as Sol waved like a happy king.",
+              "dialogue": [
+                {
+                  "character": "Ivy",
+                  "text": "Here, Sol! Now you can be the ruler of the bus stop too!"
+                },
+                {
+                  "character": "Sol",
+                  "text": "Haha! I proclaim today 'Share-a-Bench Day'!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "A Friendly Ride",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "A cheerful red neighborhood bus glides smoothly up to the curb with an open folding door; Grandma helps Ivy climb the steps while Sol carefully lifts the woven orange basket.",
+              "narration": "Soon the bright red bus pulled up to the curb with a friendly whoosh of its doors. Grandma held the handrail steadily as Ivy climbed aboard, and Sol stepped right behind carrying the fragrant basket of oranges.",
+              "dialogue": [
+                {
+                  "character": "Grandma",
+                  "text": "Here is our ride! Step up carefully, you two."
+                },
+                {
+                  "character": "Ivy",
+                  "text": "Come sit by the window with us, Sol!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Inside the sunny bus, Ivy and Sol share a cozy double window seat together while Grandma smiles right behind them as they point eagerly out at passing street trees and dogs.",
+              "narration": "Ivy and Sol shared a warm sunny window seat together all down Maple Street. They giggled playing an I-Spy game out the glass—counting yellow trucks, puffy dogs, and shiny puddles along the sidewalk.",
+              "dialogue": [
+                {
+                  "character": "Sol",
+                  "text": "Look, Ivy! A fluffy puppy wearing little red rain boots!"
+                },
+                {
+                  "character": "Ivy",
+                  "text": "Waiting for the bus and riding it together is twice as fun with a friend!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Stepping off onto the sunny corner at Sol's stop, Sol waves warmly holding the basket while Ivy waves back brightly from the bus window in her paper crown.",
+              "narration": "When Sol stepped off at the corner stop, both children waved happily like longtime friends. Simply noticing someone else's heavy basket and making room on a bench had started a wonderful new friendship. Moral: Noticing someone else's need can begin a friendship.",
+              "dialogue": [
+                {
+                  "character": "Sol",
+                  "text": "Bye, Ivy! Thank you again for sharing your bench!"
+                },
+                {
+                  "character": "Ivy",
+                  "text": "Bye, Sol! I will save you a dry spot next time!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "KIN-03",
+      "title": "The Tower Together",
+      "age_group": "3-5",
+      "genre": "Kindness",
+      "description": "In the preschool block corner, Rafi worries that letting June join his tall wooden tower will make it tumble down. When Rafi invites June to build a wide steady foundation instead, they discover that including a friend makes their block castle stronger and taller than ever.",
+      "characters": [
+        {
+          "name": "Rafi",
+          "role": "Main protagonist",
+          "description": "A proud four-year-old builder in denim overalls who loves stacking tall wooden towers."
+        },
+        {
+          "name": "June",
+          "role": "Supporting character",
+          "description": "Rafi's thoughtful classmate who understands how wide flat blocks help towers stay steady."
+        }
+      ],
+      "moral": "Including others can make a good idea even better.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "The Tallest Tower",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "In a bright preschool block corner on a rainbow rug, Rafi balances carefully on his knees stacking smooth maple blocks into a skinny single-column tower nearly as tall as his chin.",
+              "narration": "In the sunny classroom block corner, Rafi stacked smooth wooden blocks carefully one atop another. His skinny tower stood almost up to his chin, and Rafi held his breath hoping to make it reach the ceiling.",
+              "dialogue": [
+                {
+                  "character": "Rafi",
+                  "text": "Steady, steady... one more block on top! Look how super tall my tower is!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "June walks over happily carrying two broad flat rectangular blocks, while Rafi wraps both arms protectively around his narrow tower with a hesitant, worried look.",
+              "narration": "Just then, June skipped over carrying two wide flat wooden blocks and asked to build beside him. Rafi curved both arms around his skinny stack—worried that another pair of busy hands might bump it right over.",
+              "dialogue": [
+                {
+                  "character": "June",
+                  "text": "Whoa, Rafi! Your tower is amazing! May I help you build it even higher?"
+                },
+                {
+                  "character": "Rafi",
+                  "text": "Hmm... it is super skinny right now. What if your hands bump it down?"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Rafi glances down at the wide sturdy blocks in June's hands, then compares them to the tiny narrow block wobbling at the bottom of his own stack as a bright smile lights his face.",
+              "narration": "Then Rafi looked closely at the big, wide flat blocks June was holding—and noticed how tiny his own bottom block looked underneath! Instead of saying no, Rafi thought of an important job for his friend.",
+              "dialogue": [
+                {
+                  "character": "Rafi",
+                  "text": "Wait—those wide blocks don't wobble at all! Want to help build a giant steady floor first?"
+                },
+                {
+                  "character": "June",
+                  "text": "Yes! A wide floor makes every tall tower way stronger!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "A Wobbly Lean",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "June neatly lays four wide flat blocks side by side into a strong square base on the rug, while Rafi eagerly stacks three tall narrow blocks solely onto the left edge.",
+              "narration": "June lined up four wide blocks into a sturdy flat square right in the center of the rug. Excited to go sky-high right away, Rafi quickly stacked three tall pillars straight up the left edge alone!",
+              "dialogue": [
+                {
+                  "character": "June",
+                  "text": "Look how flat and solid our square base sits on the rug!"
+                },
+                {
+                  "character": "Rafi",
+                  "text": "Awesome! Now watch how fast I stack this left wall way up high!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "With all the tall weight piled on the left edge, the narrow column tilts dangerously sideways like a leaning tree as Rafi reaches upward with one more block.",
+              "narration": "Uh-oh! Because all the heavy tall blocks sat on just one side while the right side stayed empty, the column began to lean and wobble sideways like a tall tree bending in the wind!",
+              "dialogue": [
+                {
+                  "character": "June",
+                  "text": "Watch out, Rafi! All the weight is on one side—it is tipping!"
+                },
+                {
+                  "character": "Rafi",
+                  "text": "Whoa—wobble alert! Hold on!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Clatter-bump! The tall upper blocks tumble harmlessly onto the soft rug while June's wide four-block square base stays completely flat, steady, and intact beneath them.",
+              "narration": "Clatter-tumble! The skinny top blocks spilled softly across the rug. Yet when the dust settled, both kids looked down in surprise: June's wide square foundation hadn't budged a single inch!",
+              "dialogue": [
+                {
+                  "character": "Rafi",
+                  "text": "Aw, my top fell... wait! Your wide bottom blocks didn't move at all!"
+                },
+                {
+                  "character": "June",
+                  "text": "If we stack BOTH sides evenly together, the whole tower stays balanced!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Building Side by Side",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Working in cheerful rhythm, June places two smooth blocks on the right edge of the wide base while Rafi places two matching blocks on the left edge at the exact same height.",
+              "narration": "They decided to build in fair, balanced turns! June stacked two sturdy pillars on the right side of the wide base while Rafi placed two matching pillars on the left side so both walls grew evenly.",
+              "dialogue": [
+                {
+                  "character": "June",
+                  "text": "Two blocks up on the right side—your turn, Rafi!"
+                },
+                {
+                  "character": "Rafi",
+                  "text": "Two blocks up on the left! Look, not even a tiny wiggle!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Rafi and June carefully hold opposite ends of a long flat wooden plank block and lower it together across both tall pillars to lock the castle walls securely.",
+              "narration": "Next, they held opposite ends of a long flat bridge block and lowered it gently across both tall sides together. Locking the two walls together made the middle rock-solid for stacking even higher!",
+              "dialogue": [
+                {
+                  "character": "Rafi",
+                  "text": "Ready, partner? One, two, three—set the bridge gently down!"
+                },
+                {
+                  "character": "June",
+                  "text": "Locked together! Now it feels strong like a real castle!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "June adds cute curved arch blocks as castle windows while Rafi gently balances two pointed wooden triangles on top, towering higher than both children's heads.",
+              "narration": "June added pretty curved arch blocks for castle doorways and windows, while Rafi gently placed two pointy triangle spires on the very top. Now their castle soared even higher than Rafi's head!",
+              "dialogue": [
+                {
+                  "character": "June",
+                  "text": "Look how tall it reached—way higher than you could build all alone!"
+                },
+                {
+                  "character": "Rafi",
+                  "text": "And it has real castle windows and a bridge too!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Our Strong Castle",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Rafi and June sit grinning side by side before a magnificent balanced wooden block castle complete with sturdy arches, wide bridges, and twin pointed peaks.",
+              "narration": "The finished block castle stood tall, wide, and steady without a single wobble. Letting June join hadn't spoiled Rafi's tall-tower idea—it had turned a shaky single stack into an amazing castle!",
+              "dialogue": [
+                {
+                  "character": "Rafi",
+                  "text": "Whoa! Our tower turned into the coolest castle in the whole classroom!"
+                },
+                {
+                  "character": "June",
+                  "text": "Strong bottom plus balanced turns equals super castle!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Two curious classmates walk over toward the rainbow rug smiling wide at the castle while Rafi and June look proudly at each other.",
+              "narration": "When two other classmates walked over with wide eyes to admire the castle, Rafi remembered how lonely and wobbly his skinny tower had been before. Including a friend had made everything better.",
+              "dialogue": [
+                {
+                  "character": "June",
+                  "text": "Good thing we built it side by side, Rafi!"
+                },
+                {
+                  "character": "Rafi",
+                  "text": "Yeah! Your wide blocks saved our whole castle!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Rafi and June cheerfully hand extra flat wooden blocks to their arriving classmates so all four children can build a sunny garden wall around the castle.",
+              "narration": "Smiling brightly, Rafi handed extra flat blocks to their classmates so everyone could add a winding garden wall and drawbridge outside. Including others always turned one good idea into something even greater! Moral: Including others can make a good idea even better.",
+              "dialogue": [
+                {
+                  "character": "Rafi",
+                  "text": "Come join us! Let's build a big garden wall and drawbridge all around our castle!"
+                },
+                {
+                  "character": "June",
+                  "text": "More builders mean even bigger ideas!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,665 @@
+{
+  "age_group": "11-15",
+  "genre": "Friendship",
+  "stories": [
+    {
+      "story_id": "F13-01",
+      "title": "The Playlist Between Us",
+      "age_group": "11-15",
+      "genre": "Friendship",
+      "description": "During a three-hour school bus trip to the science museum, twelve-year-olds Rhea and Callum clash while building a shared music playlist. When a careless joke about Rhea's favorite acoustic band silences the seat between them, genuine curiosity about the memories behind each song repairs the rift.",
+      "characters": [
+        {
+          "name": "Rhea",
+          "role": "Main protagonist",
+          "description": "A thoughtful twelve-year-old who treasures warm acoustic folk songs connected to family road trips with her older sister."
+        },
+        {
+          "name": "Callum",
+          "role": "Supporting character",
+          "description": "Rhea's energetic best friend who loves fast electronic synth-pop and learns when teasing crosses into dismissing what matters."
+        }
+      ],
+      "moral": "Curiosity about a friend's reasons can repair a careless moment.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Two Sides of the Bus Seat",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Inside a bustling charter school bus cruising past sunlit pine hills, Rhea and Callum share a back double seat with a wired dual earbud splitter stretched between their phones and backpacks.",
+              "narration": "Three long highway hours stretched ahead on the seventh-grade science museum trip. Claiming their favorite back window seat, Rhea and Callum plugged a dual earbud splitter into Rhea's phone—eager to build a collaborative road-trip playlist before reaching the mountain pass.",
+              "dialogue": [
+                {
+                  "character": "Callum",
+                  "text": "Alright, DJ Rhea—three hours of highway ahead! Let's start with something loud with serious synth beat drops!"
+                },
+                {
+                  "character": "Rhea",
+                  "text": "Okay, just save space for my acoustic folk tracks too—I don't want two hours straight of pulsing bass!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Callum taps skip past Rhea's quiet acoustic opener after only five seconds, dropping a loud electronic track in its place while Rhea frowns sharply and pulls one earbud out.",
+              "narration": "Within fifteen minutes, their shared music queue dissolved into an annoyed tug-of-war. Callum skipped Rhea's gentle guitar opener after five impatient seconds, while Rhea winced openly at Callum's high-volume electronic remix—leaving both friends feeling dismissed by the other.",
+              "dialogue": [
+                {
+                  "character": "Rhea",
+                  "text": "Hey! You didn't even let the first verse finish before hitting skip!"
+                },
+                {
+                  "character": "Callum",
+                  "text": "Come on, it sounded like sleepy waiting-room music! You grimaced through half my favorite synth track too!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Rhea exhales steadily, turns slightly toward Callum across the cushioned bus seat, and proposes a clear turn-taking rule requiring each friend to share the real reason behind every song pick.",
+              "narration": "Unwilling to spend the entire field trip sulking over headphones, Rhea unplugged the splitter briefly. Instead of fighting over volume or style, she suggested trading one uninterrupted track at a time—on one condition: whoever picked had to explain why that song mattered.",
+              "dialogue": [
+                {
+                  "character": "Rhea",
+                  "text": "Deal: zero skipping for one full song each, and you have to say the actual memory or reason behind your pick. You go first."
+                },
+                {
+                  "character": "Callum",
+                  "text": "Fair enough! Queue up 'Neon Skyline'—I blasted this the morning our robotics club finally got our test rover moving!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "A Joke That Stung",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Listening steadily to Callum's upbeat electronic synth track through one earbud, Rhea nods her head gently in time while Callum gestures eagerly explaining the robotics memory.",
+              "narration": "Hearing the excitement behind Callum's choice transformed how the music sounded to Rhea. Suddenly the rapid synth chords didn't feel like empty noise—they sounded like nine-in-the-morning triumph when months of robotics wiring finally rolled across the gym floor.",
+              "dialogue": [
+                {
+                  "character": "Rhea",
+                  "text": "Okay, knowing you played this during your rover victory actually makes that chorus feel awesome!"
+                },
+                {
+                  "character": "Callum",
+                  "text": "Right?! Instant adrenaline! Now what is your turn, DJ?"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Rhea queues a gentle folk-guitar song titled 'Harbor Pines' with a quiet smile—just as Callum snickers loudly and mimes weeping dramatically over an imaginary tiny violin.",
+              "narration": "Feeling genuinely understood, Rhea queued 'Harbor Pines,' a soft acoustic ballad that meant everything to her. Yet before she could speak a single word about why it mattered, Callum snorted loudly and pretended to cry over an imaginary tiny violin for a laugh.",
+              "dialogue": [
+                {
+                  "character": "Callum",
+                  "text": "Wait—'Harbor Pines'?! Oh man, did the campfire band lose their drums again? Sounds like sad Sunday homework music!"
+                },
+                {
+                  "character": "Rhea",
+                  "text": "...Forget it, Callum. Keep the splitter."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Rhea slips her earbud gently out, turns completely toward the sunlit highway glass hugging her canvas notebook while Callum's teasing grin vanishes into awkward silence.",
+              "narration": "Rhea tucked her phone quietly inside her backpack and stared steadily out at blurring highway pines. Callum's playful smile evaporated as heavy silence settled across the seat—he had only meant it as teasing banter, yet clearly his joke had stung.",
+              "dialogue": [
+                {
+                  "character": "Callum",
+                  "text": "Hey, Rhea... wait up. I was just joking around—why did you unplug completely?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Listening Past the Joke",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Five silent highway miles pass while Callum nervously coils the white earbud cord in his fingers, glancing guiltily at Rhea's reflection in the window before speaking quietly.",
+              "narration": "Five quiet miles hummed past beneath the bus tires. Callum realized defending his joke would only dig the trench deeper. Setting aside his pride, he leaned gently across the gap—not to excuse himself, yet to own the moment and ask curiously what he had interrupted.",
+              "dialogue": [
+                {
+                  "character": "Callum",
+                  "text": "Rhea, I am really sorry for mocking your track before you even got to explain it. Especially after you actually listened to mine. That wasn't fair."
+                },
+                {
+                  "character": "Rhea",
+                  "text": "You didn't even wait five seconds to hear why I picked it."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Callum sets his own phone face-down completely on the seat and listens attentively without interrupting as Rhea turns partway back, sharing a quiet personal memory.",
+              "narration": "Callum placed his phone face-down on the cushion and truly listened. Softly at first, Rhea explained that 'Harbor Pines' was the last song she and her older sister Nina sang together on their road trip right before Nina left for college far across the country.",
+              "dialogue": [
+                {
+                  "character": "Rhea",
+                  "text": "Nina and I sang that chorus along the coast before she moved away to college. It reminds me of missing her, not homework."
+                },
+                {
+                  "character": "Callum",
+                  "text": "Man... Rhea, I am so sorry. I had no clue. No wonder my dumb joke felt awful."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Rhea slowly accepts the second earbud back from Callum, and both twelve-year-olds sit quietly together listening through all three warm minutes of 'Harbor Pines' as sunbeams cross the bus.",
+              "narration": "Rhea accepted the shared earbud quietly, and this time Callum sat completely still through every gentle acoustic chord of 'Harbor Pines.' Hearing the lyrics alongside Rhea's story revealed a quiet warmth even Callum could feel right inside the melody.",
+              "dialogue": [
+                {
+                  "character": "Callum",
+                  "text": "Honestly... those guitar harmonies in the bridge really do sound peaceful. Thanks for trusting me with the real story."
+                },
+                {
+                  "character": "Rhea",
+                  "text": "Thanks for actually asking instead of brushing it off."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Building One Shared Mix",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Leaning heads cheerfully together over one glowing playlist screen, Rhea and Callum arrange tracks cleanly into a clever alternating flow bridging warm acoustic guitars and bright energetic synth.",
+              "narration": "With the bruised silence healed, the friends turned their musical clash into a creative bridge! Together they crafted a playlist titled 'Highway Bridge'—starting gently with folk acoustic tracks for morning scenery, rising through indie pop, and peaking with Callum's high-energy robotics synth.",
+              "dialogue": [
+                {
+                  "character": "Callum",
+                  "text": "Wait—drop this indie-synth track right in the middle! It starts on acoustic guitar and kicks cleanly into electronic drums!"
+                },
+                {
+                  "character": "Rhea",
+                  "text": "Whoa, seamless crossover! Now both sides actually sound like one story!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Two curious classmates peering over the seat back nod along cheerfully as Callum and Rhea jot little song-memory notes beside each track in Rhea's spiral notebook.",
+              "narration": "Soon classmates one row behind leaned forward asking why they were grinning! Callum proudly played both his rover-launch synth track and Rhea's coastal folk bridge without a shred of teasing—while Rhea added his rover notes right beside her sister's song.",
+              "dialogue": [
+                {
+                  "character": "Rhea",
+                  "text": "Want our collaborative museum-trip mix queued for the drive home too?"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "As the yellow charter bus pulls up smoothly before the grand glass entrance of the science museum, Rhea and Callum step off smiling side by side with neatly coiled earbuds.",
+              "narration": "Stepping off the bus beneath the museum banners, Rhea realized how fast careless teasing could sting—yet pausing to stay curious about a friend's real reasons always built a stronger bridge right back. Moral: Curiosity about a friend's reasons can repair a careless moment.",
+              "dialogue": [
+                {
+                  "character": "Callum",
+                  "text": "You handle the road-trip bridges, I handle the victory beats—fair partnership?"
+                },
+                {
+                  "character": "Rhea",
+                  "text": "Deal—as long as nobody fakes crying on an imaginary violin again!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "F13-02",
+      "title": "The Empty Seat at Lunch",
+      "age_group": "11-15",
+      "genre": "Friendship",
+      "description": "Middle-school lunch-table buddies Jules and Amir worry when longtime friend Rowan begins eating alone near the hall door after joining the robotics club. When an awkward pressure-filled invitation goes wrong before club prep, honest conversation helps them honor shifting schedules and boundaries.",
+      "characters": [
+        {
+          "name": "Jules",
+          "role": "Main protagonist",
+          "description": "A loyal twelve-year-old who treasures her tight-knit lunch crew and learns how healthy friendships adapt to new routines."
+        },
+        {
+          "name": "Amir",
+          "role": "Supporting character",
+          "description": "Jules's perceptive friend who balances loyalty with calm empathy when schedules pull friends in new directions."
+        },
+        {
+          "name": "Rowan",
+          "role": "Supporting character",
+          "description": "Their longtime friend who needs quiet prep time on robotics-club days yet deeply values keeping their friendship strong."
+        }
+      ],
+      "moral": "Respectful friendship makes room for changing interests and boundaries.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "The Window Table",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "At their sunlit third table beside tall middle-school cafeteria windows, Jules and Amir eat sandwiches across from one conspicuously empty plastic chair.",
+              "narration": "Ever since fifth grade, Jules, Amir, and Rowan had claimed the sunny third table by the cafeteria windows every noon. Lately, however, Rowan's blue tray hadn't landed across from theirs for four straight days—leaving one empty chair staring noticeably back at them.",
+              "dialogue": [
+                {
+                  "character": "Jules",
+                  "text": "Day four without Rowan, Amir. Look over by the hall bench—he is eating completely alone again with his spiral notebook!"
+                },
+                {
+                  "character": "Amir",
+                  "text": "Wait—didn't he join the lunchtime Robotics Makerspace on Mondays and Wednesdays? Maybe he is cramming wiring notes."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Across the noisy cafeteria, Rowan eats quickly at a quiet side booth beside the lab hallway while drawing neat motor-wiring diagrams inside a graph notebook.",
+              "narration": "Watching Rowan eat alone near the quiet hall door made Jules's chest tighten with worry. Half of her wondered if Rowan was drifting away toward cooler club friends—or worse, avoiding them because something awkward had gone unsaid.",
+              "dialogue": [
+                {
+                  "character": "Jules",
+                  "text": "What if he thinks we don't care? Or what if he is mad at us? Let's walk over and ask directly instead of making up theories!"
+                },
+                {
+                  "character": "Amir",
+                  "text": "Good call—asking calmly beats guessing silently every time."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Carrying their lunch trays carefully between crowded cafeteria tables, Jules and Amir walk over to Rowan's quiet corner booth offering friendly waves.",
+              "narration": "Picking up their lunch trays, Jules and Amir wove cleanly across the crowded cafeteria toward Rowan's corner booth. Jules tried hard to smile naturally, yet she couldn't quite hide how much she missed their old daily routine.",
+              "dialogue": [
+                {
+                  "character": "Amir",
+                  "text": "Hey, Rowan! How is the new robotics motor build going this week?"
+                },
+                {
+                  "character": "Rowan",
+                  "text": "Oh—hey guys! Sorry, my wiring sketch is due in ten minutes before Mr. Cho opens lab!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Pressure at the Wrong Moment",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Jules leans eagerly over Rowan's busy desk pulling an extra plastic chair close while Rowan glances anxiously up at the cafeteria wall clock ticking toward the robotics bell.",
+              "narration": "Seeing Rowan buried in motor sketches right before the bell only sharpened Jules's worry of being replaced. Without noticing how stressed Rowan looked against the ticking wall clock, she pushed hard for him to drop his notebook and return to their loud window table right away.",
+              "dialogue": [
+                {
+                  "character": "Jules",
+                  "text": "Bring your tray back to the window table with us right now! You can sketch after school—it feels awful eating without you!"
+                },
+                {
+                  "character": "Rowan",
+                  "text": "Jules, I literally have eight minutes before lab opens! I can't concentrate on circuit diagrams in middle-table noise right before build time!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Rowan snaps his graph notebook shut with tense shoulders, scoops up his untouched apple, and hurries down the robotics hall while Jules stands stunned beside Amir.",
+              "narration": "Rowan snapped his notebook shut, mumbled a stiff goodbye, and hurried swiftly toward the robotics lab doorway. Watching him walk off tight-shouldered left Jules stinging—their well-meaning check-in had landed like heavy pressure instead of friendly care.",
+              "dialogue": [
+                {
+                  "character": "Jules",
+                  "text": "Ugh... I totally blew that! Why did he get so prickly just because we missed him at lunch?"
+                },
+                {
+                  "character": "Amir",
+                  "text": "Listen to what he actually said, Jules! Eight minutes before lab, he needed quiet focus—and we walked up demanding he ditch his prep!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "After fifth period beside their quiet hall lockers, Jules sits thoughtfully on the tiled floor beside Amir talking honestly about schedules and personal space.",
+              "narration": "Between fifth and sixth period, Jules leaned against her locker thinking over Amir's words. True friendship couldn't mean freezing fifth-grade routines forever—if Rowan needed quiet focus before club lab, respecting that boundary proved real care.",
+              "dialogue": [
+                {
+                  "character": "Jules",
+                  "text": "You are right. Missing him made me treat his new hobby like a personal betrayal instead of just a busy schedule."
+                },
+                {
+                  "character": "Amir",
+                  "text": "Let's apologize after school—and ask which days actually work for hanging out relaxed without rushing him."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Making Room for Change",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "After the final dismissal bell outside by the sunny school bike racks, Jules and Amir walk calmly up to Rowan as he clips his bike helmet, leaving relaxed open space.",
+              "narration": "After school by the sunny bike racks—no cafeteria clock, no club deadline, and zero pressure—Jules and Amir caught up with Rowan cleanly. Jules spoke honestly right away about crowding him during his pre-lab crunch.",
+              "dialogue": [
+                {
+                  "character": "Jules",
+                  "text": "Hey Rowan—sorry for pressuring you right before robotics today. I missed you at lunch and didn't respect your prep time."
+                },
+                {
+                  "character": "Rowan",
+                  "text": "Thanks for saying that, Jules. Honestly, I felt guilty sitting apart too—I still want our table, just not when I am rushing circuits!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Rowan relaxes visibly, leaning comfortably against his bicycle handlebars while pointing out his weekly schedule—Mondays and Wednesdays for robotics, Tuesdays, Thursdays, and Fridays completely open.",
+              "narration": "Hearing that Jules wasn't angry melted all the stiffness out of Rowan's shoulders! Grinning warmly, he explained that lunchtime Robotics Makerspace only met Mondays and Wednesdays—leaving Tuesdays, Thursdays, and Fridays wide open for their sunny window table.",
+              "dialogue": [
+                {
+                  "character": "Rowan",
+                  "text": "Robotics only runs Mondays and Wednesdays, so Tuesdays, Thursdays, and Fridays I am totally yours at the window table!"
+                },
+                {
+                  "character": "Amir",
+                  "text": "And on club days, we leave you peaceful quiet time—unless you want cheerleaders at Friday rover tests!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Walking their bikes down the tree-lined neighborhood sidewalk together, all three friends laugh easily while Rowan acts out his robot's sideways steering mishap.",
+              "narration": "Walking down Maple Avenue together, Rowan mimed his test rover spinning backward like a confused crab during Wednesday's trial while Jules and Amir laughed until their sides hurt. Making space for Rowan's new interest had restored their easy warmth immediately.",
+              "dialogue": [
+                {
+                  "character": "Rowan",
+                  "text": "Wait until you see it spin right over Mr. Cho's clipboard—you both have to drop by the open lab Friday!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Always a Place Ready",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "On Tuesday noon at the sunny cafeteria window table, Rowan drops smoothly onto the third plastic chair with his lunch tray while Jules and Amir grin warmly across from him.",
+              "narration": "Tuesday arrived bright and relaxed, and Rowan slid smoothly back into the third window chair as if no awkwardness had ever happened—only now lunch included hilarious robotics stories alongside their usual cafeteria jokes.",
+              "dialogue": [
+                {
+                  "character": "Jules",
+                  "text": "Welcome back to Window Headquarters, Chief Robotics Officer!"
+                },
+                {
+                  "character": "Rowan",
+                  "text": "Best seat in seventh grade—especially without a ten-minute wiring deadline hovering over my sandwich!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "On Wednesday noon, Jules and Amir glance cheerfully across the cafeteria where Rowan studies calmly in his quiet side booth, trading a brief supportive thumbs-up without crowding him.",
+              "narration": "And on Wednesday, when Rowan sat focused at his quiet side booth preparing motor plans before lab, Jules and Amir simply exchanged a friendly, zero-pressure thumbs-up across the room—protecting both their friendship and his space.",
+              "dialogue": [
+                {
+                  "character": "Amir",
+                  "text": "Look how relaxed he looks knowing nobody is mad about club prep days."
+                },
+                {
+                  "character": "Jules",
+                  "text": "Yeah. Real friendship leaves a warm open seat without turning it into a guilt trip."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Friday after school inside the bustling robotics makerspace, Jules and Amir cheer happily beside Rowan's workbench as his compact rover rolls straight across the test mat.",
+              "narration": "On Friday after school, Jules and Amir cheered loudest in the makerspace as Rowan's compact rover rolled dead-straight across the test floor! Respecting changing interests and personal boundaries hadn't pulled them apart—it had helped their friendship grow wiser. Moral: Respectful friendship makes room for changing interests and boundaries.",
+              "dialogue": [
+                {
+                  "character": "Rowan",
+                  "text": "Zero crab-spins! Thanks for cheering me on today, guys!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "F13-03",
+      "title": "The Paper Crane Pact",
+      "age_group": "11-15",
+      "genre": "Friendship",
+      "description": "Folding paper cranes at the community center for a children's hospital fundraiser, longtime friends Sana and Leo clash sharply over two different display visions. When a spilled water cup ruins dozens of cranes and tempers flare, mutual respect helps them salvage the project and build something unforgettable.",
+      "characters": [
+        {
+          "name": "Sana",
+          "role": "Main protagonist",
+          "description": "A thoughtful twelve-year-old organizer who wants the hospital fundraiser canopy to offer calm comfort and hope."
+        },
+        {
+          "name": "Leo",
+          "role": "Supporting character",
+          "description": "Sana's passionate artistic friend who loves bold, vibrant colors and energetic visual displays."
+        }
+      ],
+      "moral": "A friendship can hold disagreement when both people act with respect.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "A Thousand Folds Apart",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Inside a sunny community center craft hall, Sana and Leo sit across a long folding table covered with patterned origami squares, fishing-line spools, and nearly two hundred crisp folded paper cranes.",
+              "narration": "Sunlight streamed through the community center craft room where Sana and Leo were designing a suspended origami crane canopy for Saturday's children's hospital fundraiser. Nearly two hundred delicate cranes already covered the long table—yet trouble brewed over how to hang them.",
+              "dialogue": [
+                {
+                  "character": "Sana",
+                  "text": "If we hang pale sky-blue and white cranes in gentle ocean waves, families walking into the lobby will feel peaceful right away."
+                },
+                {
+                  "character": "Leo",
+                  "text": "Wait—peaceful is nice, yet shouldn't a hospital fundraiser explode with neon orange and gold spirals so people stop, smile, and donate?"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Sana arranges calm pale-blue cranes stiffly on the left corner of the table while Leo strings vivid orange-and-gold cranes on the far right, working silently back-to-back in competing halves.",
+              "narration": "Neither friend yielded an inch! Within twenty minutes, their shared fundraiser display had split straight down the middle—Sana folding quiet blues on the left end, Leo folding fiery golds on the right, trading clipped sighs across the wood.",
+              "dialogue": [
+                {
+                  "character": "Leo",
+                  "text": "All pale blue looks too quiet, Sana—almost like nobody is celebrating!"
+                },
+                {
+                  "character": "Sana",
+                  "text": "And neon orange everywhere looks frantic, Leo! Not everything needs to shout for attention!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Sana sets her bone paper-folder gently down and pushes a blank yellow notepad across the wood alongside a black marker, meeting Leo's eyes calmly.",
+              "narration": "Seeing their shared project fracture into two competing halves made Sana pause. Rather than snapping back over colors, she pushed a notepad across the table and asked each of them to write down what they actually hoped visitors would feel underneath.",
+              "dialogue": [
+                {
+                  "character": "Sana",
+                  "text": "Hold on—we are both doing this for the hospital kids. Write down what you want the canopy to say, and I will write mine."
+                },
+                {
+                  "character": "Leo",
+                  "text": "Okay... I wrote 'energy, bravery, and warm hope'—I don't want kids feeling gloomy in a lobby."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Splash Across the Table",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Reading each other's notes showing 'hope' and 'warmth', both kids pause—when suddenly Leo reaches hastily across for craft scissors and knocks an open plastic water cup across Sana's finished cranes.",
+              "narration": "Looking at both notes surprised them: Leo wanted courage and joy, Sana wanted calm and comfort—yet both wrote 'hope' right at the top! Suddenly, Leo reached swiftly for scissors and bumped an open water cup straight over!",
+              "dialogue": [
+                {
+                  "character": "Leo",
+                  "text": "Oh no—WATCH OUT!!"
+                },
+                {
+                  "character": "Sana",
+                  "text": "Gasp! My whole stack of sky-blue cranes!! Why was an open cup sitting right next to origami paper?!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Dark water spreads rapidly across forty soaked blue paper cranes as Leo's jaw tightens defensively and Sana blinks back angry tears, gripping dry paper towels tightly.",
+              "narration": "Water soaked instantly through forty carefully creased cranes! Anger flared hot in seconds—Sana wanted to snap that Leo was always careless and loud, and Leo braced angrily to snap back that Sana hadn't moved the cup either.",
+              "dialogue": [
+                {
+                  "character": "Leo",
+                  "text": "I didn't knock it over on purpose! Stop glaring at me like I wrecked everything intentionally!"
+                },
+                {
+                  "character": "Sana",
+                  "text": "...Give me five quiet seconds before I say something mean I can't take back."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Sana takes three slow grounding breaths while blotting the table puddle, and Leo immediately grabs a fresh stack of dry paper towels to rescue the untouched upper paper sheets first.",
+              "narration": "Taking five quiet seconds kept a messy accident from breaking a friendship. Letting go of defensiveness, Leo apologized sincerely and rushed to save dry paper stacks while Sana gently separated damp cranes from ruined ones.",
+              "dialogue": [
+                {
+                  "character": "Leo",
+                  "text": "I am really sorry, Sana. Putting water on the craft table was completely careless of me. Let's rescue every salvageable crane first."
+                },
+                {
+                  "character": "Sana",
+                  "text": "Thanks for jumping in fast, Leo. Look—only the bottom fifteen soaked completely through."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Sunrise Over Calm Water",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Spreading damp salvageable blue cranes across dry newspaper sheets to air out, Sana and Leo line up sixty crisp sky-blue cranes directly beside Leo's bright amber and gold cranes.",
+              "narration": "Blotting carefully rescued over half the damp batch, leaving a small gap in their blue count. Laying Sana's cool sea-blue cranes side by side next to Leo's warm amber-gold ones on the dry cloth made both teens freeze and stare together.",
+              "dialogue": [
+                {
+                  "character": "Leo",
+                  "text": "Wait a second... look at the pale sky blues turning gently into warm peach, amber, and bright gold at the middle!"
+                },
+                {
+                  "character": "Sana",
+                  "text": "It looks like sunrise rising peacefully over calm ocean water! Restful AND radiant!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Sitting comfortably shoulder to shoulder, Sana and Leo fold crisp replacement cranes in blended seafoam and sunrise peach—Sana showing Leo a neat wing-curve while Leo teaches Sana spaced knots.",
+              "narration": "Together they folded twenty crisp replacement cranes in sunrise transition shades—soft seafoam, morning peach, and glowing gold! Instead of competing corners, Sana showed Leo her clean wing-curve fold while Leo shared his tangle-free spacing knot.",
+              "dialogue": [
+                {
+                  "character": "Sana",
+                  "text": "Your knot spacing actually keeps the strands from twisting in hallway drafts!"
+                },
+                {
+                  "character": "Leo",
+                  "text": "And curving the wingtips slightly makes every single crane look like it is flying!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Standing carefully on low craft stools, Sana and Leo suspend shimmering fishing-line strands from a wide suspended wooden ring, revealing a breathtaking floating sunrise gradient of cranes.",
+              "narration": "Hanging every strand from a wide wooden ceiling hoop revealed pure magic! Cool peaceful blues floated smoothly along the outer ring, brightening seamlessly into joyful warm sunrise amber and radiant gold at the heart of the canopy.",
+              "dialogue": [
+                {
+                  "character": "Leo",
+                  "text": "Whoa... neither calm blue alone nor bright gold alone looked half as powerful as this together!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Signed Together",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "At Saturday's bustling community fundraiser, delighted children and parents gaze upward smiling beneath the shimmering sunrise crane canopy floating over the hospital donation desk.",
+              "narration": "On Saturday morning, the floating sunrise canopy glowed above the fundraiser welcome booth! Visitors paused beneath the gentle gradient waves, smiling upward at how smoothly calm ocean colors lifted toward bright morning gold.",
+              "dialogue": [
+                {
+                  "character": "Sana",
+                  "text": "Look at those kids pointing up at the gold center—your brightness really lifted the whole lobby, Leo!"
+                },
+                {
+                  "character": "Leo",
+                  "text": "Only because your peaceful blues gave the sunrise somewhere calm to rise from!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Beside the canopy, Sana and Leo set a proud artist placard reading 'Sunrise Waves — Designed & Folded Together by Sana & Leo' while keeping water bottles safely on the floor.",
+              "narration": "On the display card beside the donation jar, they signed both of their names together and credited each other's design halves. Setting a humorous safety rule about open cups made them both grin widely.",
+              "dialogue": [
+                {
+                  "character": "Leo",
+                  "text": "Official Paper Crane Pact Rule One: water bottles stay zipped on the floor forever!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Sana and Leo bump fists warmly beneath the gently swaying paper sunrise canopy as morning light shines across the cheerful fundraiser hall.",
+              "narration": "Clashing strongly hadn't broken their friendship—choosing respect through both stubbornness and a messy spill had turned two opposing visions into something far lovelier than either could fold alone. Moral: A friendship can hold disagreement when both people act with respect.",
+              "dialogue": [
+                {
+                  "character": "Sana",
+                  "text": "And Pact Rule Two: when we disagree, we pause and ask why first—deal, partner?"
+                },
+                {
+                  "character": "Leo",
+                  "text": "Deal!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,633 @@
+{
+  "age_group": "6-10",
+  "genre": "Inspirational",
+  "stories": [
+    {
+      "story_id": "INS-01",
+      "title": "The Last Lap at Dawn",
+      "age_group": "6-10",
+      "genre": "Inspirational",
+      "description": "Training at dawn for her first neighborhood 3K race, ten-year-old Keira feels discouraged when faster teammates surge far ahead. Guided by Coach Mateo's steady personal pacing plan—and adapting creatively with indoor drills when rainstorms cancel track days—she learns lasting progress comes from sustainable effort.",
+      "characters": [
+        {
+          "name": "Keira",
+          "role": "Main protagonist",
+          "description": "A determined ten-year-old runner who learns to measure real progress by steady personal growth rather than chasing others."
+        },
+        {
+          "name": "Coach Mateo",
+          "role": "Supporting character",
+          "description": "An encouraging neighborhood track coach who teaches smart pacing and resilient training habits."
+        }
+      ],
+      "moral": "Progress is measured by the effort and growth you can sustain.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Early Track Mornings",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "In soft rose dawn light on a red clay neighborhood track, Keira ties her bright blue running shoes beside Coach Mateo while cool morning mist hovers over dewy grass.",
+              "narration": "Pale rose dawn stretched quietly across Elmwood Track as Keira double-knotted her blue running shoes before school. Three weeks remained until her very first neighborhood three-kilometer fun run, and her heart fluttered with excitement and nerves.",
+              "dialogue": [
+                {
+                  "character": "Coach Mateo",
+                  "text": "Fresh morning to build steady rhythm, Keira! Ready for four smooth warm-up laps?"
+                },
+                {
+                  "character": "Keira",
+                  "text": "Ready, Coach! I want to cross that Saturday finish banner looking strong!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Along the far curve, two older runners stride effortlessly ahead while Keira stops bent over with hands on her knees, gasping hard beside the third lap marker.",
+              "narration": "During lap three, two older teammates surged smoothly past her shoulder. Trying furiously to match their fast stride, Keira burned out completely halfway down the backstretch—stopping breathless with aching sides while everyone else pulled far ahead.",
+              "dialogue": [
+                {
+                  "character": "Keira",
+                  "text": "Ugh... gasping already on lap three! Maybe I am just not built for running teams at all!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Coach Mateo jogs gently up beside Keira holding a small spiral notebook instead of a stopwatch, smiling encouragingly while walking easily beside her.",
+              "narration": "Coach Mateo jogged quietly over and walked easily beside Keira until her breathing smoothed out. He showed her gently that chasing someone else's third-season speed on week one ignored how real, lasting endurance actually grew.",
+              "dialogue": [
+                {
+                  "character": "Coach Mateo",
+                  "text": "Those kids trained for two full years, Keira. Stop chasing their pace—let's build YOUR steady rhythm from where you are today."
+                },
+                {
+                  "character": "Keira",
+                  "text": "My own pace? How do I know if I am improving if I am slower than them?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Losing Rhythm in the Rain",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "At her bedroom desk, Keira logs four cheerful checkmarks inside her training notebook showing steady two-minute jogs paired with calm one-minute walking intervals.",
+              "narration": "Together they set a realistic personal pacing plan: two steady minutes of easy jogging followed by one calm breathing walk! For four crisp dawn mornings, Keira completed every lap smoothly without burning out—until thick black storm clouds rolled in.",
+              "dialogue": [
+                {
+                  "character": "Keira",
+                  "text": "Four mornings straight without gasping! Wait—look at that thunder pouring outside!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Pouring gray rain floods the outdoor clay track for two straight mornings while Keira slumps gloomily by her living-room window holding dry running shoes.",
+              "narration": "Heavy storms soaked the neighborhood track for two straight mornings, forcing practice cancellations! Slumped beside her living-room window holding unused sneakers, Keira felt sure her hard-won rhythm had vanished—and that she would stall completely on race day.",
+              "dialogue": [
+                {
+                  "character": "Keira",
+                  "text": "Two whole days stuck indoors! All my steady progress is slipping right away before Saturday!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Keira's tablet chimes brightly with an upbeat message from Coach Mateo showing simple indoor footwork exercises—stair step-ups, posture marches, and ankle stretches.",
+              "narration": "Just then, Coach Mateo sent an encouraging rainy-day team message! Smart training didn't vanish because of puddles—rhythmic stair step-ups, tall indoor marches, and calm breathing drills kept running legs strong right inside the hallway.",
+              "dialogue": [
+                {
+                  "character": "Coach Mateo",
+                  "text": "Message: Weather changes the track, not our consistency! Three calm sets of stair step-ups and steady breathing drills today!"
+                },
+                {
+                  "character": "Keira",
+                  "text": "Wait—I don't need dry clay to keep my rhythm alive! Time for indoor drills!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Holding the Steady Pace",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "In her bright hallway beside the bottom stairs, Keira steps crisply up and down in steady rhythm, swinging loose relaxed arms while counting evenly beside the wall clock.",
+              "narration": "Clearing space near the bottom stairs, Keira moved smoothly through three steady sets of rhythmic step-ups and tall knee marches! Focusing on relaxed shoulders and smooth breathing made her legs feel warm, springy, and ready.",
+              "dialogue": [
+                {
+                  "character": "Keira",
+                  "text": "Breathe in two steps, breathe out two steps... my legs feel steady and strong again!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "On crisp Saturday race morning beneath colorful Maple Park banners, Keira stands calmly near the middle runner wave smiling toward Coach Mateo on the sideline as the starting horn sounds.",
+              "narration": "Saturday dawned cool and sunny! As the starting horn echoed across Maple Park, speedy front-runners bolted off at sprint speed. Remembering Coach Mateo's voice, Keira smiled calmly and settled straight into her own comfortable, steady stride.",
+              "dialogue": [
+                {
+                  "character": "Coach Mateo",
+                  "text": "Stay patient from kilometer one, Keira! Run YOUR race today!"
+                },
+                {
+                  "character": "Keira",
+                  "text": "Relaxed arms, smooth breath—I am sticking straight to my sustainable pace!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "At the second-mile park curve, Keira glides evenly past several exhausted early sprinters slowing to tired walks, grabbing a paper water cup smoothly from a cheering volunteer.",
+              "narration": "Halfway through the park loop, several runners who had sprinted wildly out of the gate slowed down gasping! Keira glided steadily past with energy to spare—smiling wide enough to thank the water-station volunteers along the path.",
+              "dialogue": [
+                {
+                  "character": "Keira",
+                  "text": "I still have plenty left in my legs on the hill! Steady pacing actually works!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Across the Line Strong",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Rounding the final sunlit straightaway, Keira opens her stride smoothly and crosses the bright finish banner grinning proudly as Coach Mateo claps warmly from beside the chute.",
+              "narration": "Turning onto the final sunlit straightaway, Keira lifted her stride smoothly and crossed the bright finish banner without walking once! She hadn't finished first overall—yet she had shattered every personal mark she thought possible three weeks earlier.",
+              "dialogue": [
+                {
+                  "character": "Coach Mateo",
+                  "text": "Strongest finish on the whole park loop, Keira! Look how tall and steady you finished!"
+                },
+                {
+                  "character": "Keira",
+                  "text": "I didn't burn out once—and I actually enjoyed the whole race!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Resting on the shady meadow grass beside her water bottle, Keira opens her track notebook comparing week one's exhausted three laps to today's smooth three-kilometer finish.",
+              "narration": "Cooling down under a shady oak tree, Keira flipped back to page one of her training journal. Three short weeks ago, three laps felt impossible—and every patient dawn jog and rainy stair drill had quietly added up!",
+              "dialogue": [
+                {
+                  "character": "Keira",
+                  "text": "From three gasping laps to three whole kilometers smiling—every small morning step counted!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Keira walks away from the sunlit park wearing her bright finisher ribbon beside smiling Coach Mateo as golden morning light shines across the track.",
+              "narration": "Walking home wearing her shiny finisher ribbon, Keira stood taller inside. Real progress never came from exhausting stunts to match someone else—it grew from steady, honest effort you could sustain day after day. Moral: Progress is measured by the effort and growth you can sustain.",
+              "dialogue": [
+                {
+                  "character": "Coach Mateo",
+                  "text": "Same dawn track Tuesday? Next month we build toward a smooth five-kilometer loop!"
+                },
+                {
+                  "character": "Keira",
+                  "text": "I will be there, Coach—steady one step at a time!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "INS-02",
+      "title": "A Thousand Small Notes",
+      "age_group": "6-10",
+      "genre": "Inspirational",
+      "description": "Ten-year-old flutist Drew dreams of playing a lively solo at the spring band concert, yet the fast sixteenth-note passage sounds hopelessly tangled. Guided by Ms. Patel's step-by-step practice plan, Drew builds real skill—and learns during rehearsal that one slip never erases hard-earned progress.",
+      "characters": [
+        {
+          "name": "Drew",
+          "role": "Main protagonist",
+          "description": "A dedicated ten-year-old flutist who learns patient daily practice and calm recovery from onstage mistakes."
+        },
+        {
+          "name": "Ms. Patel",
+          "role": "Supporting character",
+          "description": "The encouraging school music teacher who turns intimidating pieces into steady, doable small steps."
+        }
+      ],
+      "moral": "Steady practice builds skill, and mistakes do not erase progress.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "The Tangled Solo",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Inside a sunny school band room lined with brass instruments and music stands, Drew stares anxiously at dense rows of black sixteenth notes while holding a gleaming silver flute.",
+              "narration": "Late-afternoon sun spilled across the school music room as ten-year-old Drew stared hard at the spring concert solo sheet. Crowded runs of speedy sixteenth notes stretched across the page like tiny musical staircases—and Drew longed to play them cleanly onstage.",
+              "dialogue": [
+                {
+                  "character": "Drew",
+                  "text": "Ms. Patel, I want this spring flute solo so badly... yet my fingers tangle completely on measures twelve through twenty!"
+                },
+                {
+                  "character": "Ms. Patel",
+                  "text": "Slow down, Drew! Let's take just the first two measures at half speed—nobody climbs a mountain in one giant leap."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Trying to blast straight through the entire solo at fast concert tempo, Drew hits two shrill squeaks and drops the melody entirely, lowering the flute with slumped shoulders.",
+              "narration": "Hoping speed would somehow click into place, Drew raced through the whole page at concert tempo anyway. Two sharp squeaks and a missed breath tangled the bridge completely, leaving Drew ready to hand the solo music back.",
+              "dialogue": [
+                {
+                  "character": "Drew",
+                  "text": "See?! It sounds messy and broken! Maybe a faster flutist should take this solo instead."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Ms. Patel draws neat yellow and blue highlighter brackets around short two-bar phrases on Drew's sheet music and sets a wooden metronome clicking steadily at a relaxed walking beat.",
+              "narration": "Ms. Patel smiled gently and pulled out colored highlighters instead of erasing Drew's name! Grouping the solo into short two-bar phrases, she showed Drew how practicing just fifteen slow, calm minutes each day builds reliable finger memory effortlessly.",
+              "dialogue": [
+                {
+                  "character": "Ms. Patel",
+                  "text": "Play the two yellow bars cleanly at snail speed tonight. Add two blue bars tomorrow. A thousand small notes become effortless phrase by phrase!"
+                },
+                {
+                  "character": "Drew",
+                  "text": "Just two calm bars at a time? Okay... I won't quit yet!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Slip in Rehearsal",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Beside a bright bedroom desk at home, Drew practices two highlighted bars patiently beside a ticking metronome, marking five tidy gold star checks in a practice notebook.",
+              "narration": "All week at home, Drew honored the slow daily plan! Two smooth yellow measures became four, then eight, then sixteen—until Drew's fingers danced cleanly through the whole bridge smoothly without needing to panic at fast runs.",
+              "dialogue": [
+                {
+                  "character": "Drew",
+                  "text": "Five spotless runs in a row at full tempo! Those tricky notes actually sound like songbirds now!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "During full band rehearsal on the wide auditorium stage, Drew plays smoothly until a nervous thumb slips in measure sixteen, sending one sharp squeak echoing across thirty quiet bandmates.",
+              "narration": "Then came Thursday's dress rehearsal before the entire school band! Drew soared cleanly through the opening phrases—until nervous tension made one finger slip in measure sixteen, ringing a loud awkward squeak across the silent auditorium!",
+              "dialogue": [
+                {
+                  "character": "Drew",
+                  "text": "Gasp! Everyone heard that awful squeak... I stopped completely!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Backstage afterward with flushed cheeks, Drew stares glumly at the open velvet flute case while Ms. Patel sits quietly beside the bench with an understanding smile.",
+              "narration": "Sitting backstage afterward, Drew wanted to disappear inside the instrument closet. One embarrassing squeak in front of the whole band felt like it had wiped out two full weeks of patient daily practice—until Ms. Patel sat beside the bench.",
+              "dialogue": [
+                {
+                  "character": "Ms. Patel",
+                  "text": "Tell me honestly, Drew: did one slipped key erase the twenty-two gorgeous measures you played before it?"
+                },
+                {
+                  "character": "Drew",
+                  "text": "No... yet stopping froze my brain completely in front of everyone!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Learning to Recover",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Ms. Patel draws a smooth green curved arrow sweeping right past measure sixteen into measure seventeen while Drew leans in attentively with renewed posture.",
+              "narration": "Ms. Patel smiled and drew a smooth green recovery arrow skipping straight onto measure seventeen. Even symphony soloists missed a note sometimes, she explained—true musicianship meant practicing how to catch the next beat smoothly without stopping!",
+              "dialogue": [
+                {
+                  "character": "Ms. Patel",
+                  "text": "Don't practice stopping when you slip—practice jumping cleanly onto the very next measure without losing the beat!"
+                },
+                {
+                  "character": "Drew",
+                  "text": "Practice recovering instead of freezing! That takes away half the fear right there!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "In the quiet after-school practice room, Drew deliberately starts mid-phrase and taps one sneaker steadily on the floor to keep continuous rhythm flowing past any wobble.",
+              "narration": "For the next three afternoons, Drew practiced not only clean fingerings, but fearless recovery! Tapping one toe gently inside a shoe to keep the pulse steady, Drew learned to glide smoothly straight into the next phrase if a note ever wobbled.",
+              "dialogue": [
+                {
+                  "character": "Drew",
+                  "text": "Slip one beat? Catch the next! Keep the music flowing forward!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "On concert night beneath warm stage spotlights facing smiling families, Drew steps calmly up to the center solo stand catching Ms. Patel's warm encouraging nod.",
+              "narration": "Spring concert night arrived under glowing auditorium lights! Stepping up to the solo stand before rows of smiling parents and classmates, Drew took one deep, steady breath, caught Ms. Patel's reassuring nod, and raised the gleaming silver flute.",
+              "dialogue": [
+                {
+                  "character": "Ms. Patel",
+                  "text": "Breathe smooth and enjoy every phrase, Drew. You built this piece brick by brick."
+                },
+                {
+                  "character": "Drew",
+                  "text": "Steady pulse... here goes!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Music Beyond One Slip",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Bathed in warm golden stage light, Drew plays expressively as bright silver flute melodies soar gracefully over soft band harmonies across the quiet auditorium.",
+              "narration": "Pure silver flute tones floated joyfully across the darkened hall! Halfway through the rapid bridge, one quick sixteenth note brushed slightly softly—yet instead of freezing, Drew caught the very next downbeat seamlessly and carried the soaring finale home!",
+              "dialogue": [
+                {
+                  "character": "Drew",
+                  "text": "Barely even rippled—right onto the final soaring chorus!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "The auditorium erupts into joyful applause as Drew lowers the silver flute beaming broadly and bows proudly alongside cheering bandmates onstage.",
+              "narration": "When the final radiant high note faded softly into the rafters, warm applause thundered through the auditorium! Bandmates grinned and clapped from their chairs as Drew bowed—proud not of robotic perfection, yet of resilient craft built day by day.",
+              "dialogue": [
+                {
+                  "character": "Ms. Patel",
+                  "text": "Bravo, Drew!! That seamless glide past measure sixteen sounded like a seasoned concert soloist!"
+                },
+                {
+                  "character": "Drew",
+                  "text": "Thank you for teaching me not to quit when one note wobbles!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Packing the silver flute neatly into its blue velvet case backstage, Drew smiles warmly at the colorful yellow-and-blue highlighted brackets across the sheet music.",
+              "narration": "Clicking the velvet case shut backstage, Drew tucked the rainbow-highlighted solo carefully inside the folder. Steady daily practice had built real skill—and no single tiny slip could ever erase the music inside. Moral: Steady practice builds skill, and mistakes do not erase progress.",
+              "dialogue": [
+                {
+                  "character": "Drew",
+                  "text": "Two bars at a time, plus calm recovery—I am ready to pick next semester's solo!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "INS-03",
+      "title": "The Bridge Builders' Club",
+      "age_group": "6-10",
+      "genre": "Inspirational",
+      "description": "At the town hall makerspace, Maya and Ethan enter a youth bridge-design challenge with a wooden model span. When their flat bridge snaps under test weights and a bulky hasty rebuild tips sideways, curious questioning and teamwork help them engineer a strong triangular truss.",
+      "characters": [
+        {
+          "name": "Maya",
+          "role": "Main protagonist",
+          "description": "An analytical ten-year-old builder who turns failed tests into practical clues for stronger designs."
+        },
+        {
+          "name": "Ethan",
+          "role": "Supporting character",
+          "description": "Maya's enthusiastic design partner who learns why balanced geometry beats piling on extra glue and sticks."
+        },
+        {
+          "name": "Judge Ramirez",
+          "role": "Supporting character",
+          "description": "A structural engineer judging the youth makerspace contest who celebrates honest design iteration."
+        }
+      ],
+      "moral": "Curiosity, revision, and teamwork turn setbacks into learning.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Makerspace Contest",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Inside a lively town-hall makerspace filled with craft wood, rulers, and glue guns, Maya and Ethan admire their sleek flat wooden-stick model bridge resting cleanly between two testing blocks.",
+              "narration": "Excitement buzzed around the town-hall makerspace during the Saturday Youth Bridge Challenge. Maya and Ethan stood proudly beside their sleek first model bridge—a neat flat roadway of craft sticks glued cleanly across a thirty-centimeter gap.",
+              "dialogue": [
+                {
+                  "character": "Ethan",
+                  "text": "Look how clean and minimalist our flat deck looks, Maya! Zero clutter, pure speed!"
+                },
+                {
+                  "character": "Maya",
+                  "text": "Let's test its load limit now! Hook the bucket carefully onto the center span!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "As Maya drops three metal washers into the hanging test bucket, the flat wooden roadway sags sharply downward in the middle and snaps cleanly in two with a loud CRACK.",
+              "narration": "Maya hooked the small load bucket gently underneath the center span and dropped in only three iron weights! Instantly, the flat wooden beam bowed sharply downward—and CRACK! It snapped cleanly in two right before their eyes!",
+              "dialogue": [
+                {
+                  "character": "Ethan",
+                  "text": "Whoa—only three weights and it snapped straight down the center! Why did it fold so easily?!"
+                },
+                {
+                  "character": "Maya",
+                  "text": "Flat sticks have zero vertical bracing to share the pull! Let's walk around and ask other teams how they stiffen their spans!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Maya and Ethan step curiously over to neighboring makerspace tables, studying tall arched wooden ribs and crisp triangular truss walls while sketching notes onto graph paper.",
+              "narration": "Instead of moping over broken wood, Maya and Ethan walked curiously around the room asking questions! Watching how neighboring teams braced their spans showed them a simple truth: squares squash flat under weight, whereas triangles lock tight!",
+              "dialogue": [
+                {
+                  "character": "Maya",
+                  "text": "Aha! Squares fold sideways when pushed, yet triangles transfer weight straight out to the support blocks!"
+                },
+                {
+                  "character": "Ethan",
+                  "text": "Got it! Let's rebuild right now using huge thick bundles of sticks—stronger and thicker everywhere!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Too Heavy to Balance",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "With forty minutes left, Ethan glues thick double-layered bundles of sticks along one top rail while Maya holds the deck—and as soon as they test it on the blocks, the lopsided bridge rolls sideways off the edge.",
+              "narration": "Hurrying against the forty-minute contest clock, Ethan glued thick heavy bundles of sticks high along the top rail while rushing the side joints. Placed on the test blocks, the top-heavy, lopsided bridge promptly wobbled and rolled straight off sideways!",
+              "dialogue": [
+                {
+                  "character": "Ethan",
+                  "text": "What?! We used TWICE as many sticks and extra glue—how did it tip off the blocks before we even hung a bucket?!"
+                },
+                {
+                  "character": "Maya",
+                  "text": "We piled way too much heavy wood high up on one side without balancing both rails! More weight isn't smarter design!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Ethan rubs stray glue off his fingers looking defeated at the ticking digital wall clock while Maya lines both broken wooden prototypes calmly side by side on their mat.",
+              "narration": "Ethan groaned as the digital timer ticked under thirty minutes left. Two broken models sat on their table—one too fragile, one bulky and crooked. Yet Maya refused to give up, lining both wrecks side by side like clues.",
+              "dialogue": [
+                {
+                  "character": "Maya",
+                  "text": "Bridge One taught us flat decks need triangles. Bridge Two taught us bracing must stay light and balanced on BOTH sides!"
+                },
+                {
+                  "character": "Ethan",
+                  "text": "So instead of gluing random extra sticks, we use slim hollow triangles matching symmetrically left and right!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Maya sketches a clean symmetrical triangular truss layout on graph paper while Ethan sorts straight matched wooden craft sticks neatly into matched left-wall and right-wall stacks.",
+              "narration": "Working calmly now, Maya drew a crisp, symmetrical equilateral triangle pattern on graph paper while Ethan sorted straight sticks by length so left and right side trusses matched down to the millimeter. Smart geometry beat frantic bulk every time.",
+              "dialogue": [
+                {
+                  "character": "Maya",
+                  "text": "You build identical left and right triangle trusses flat on the mat while I pin balanced deck cross-ties!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "The Triangle Frame",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Maya and Ethan work together in smooth focus, pinning identical equilateral triangle trusses cleanly flat on the blueprint and connecting them upright with slim overhead cross-beams.",
+              "narration": "Their table hummed like clockwork! Ethan aligned crisp triangle joints flat on the blueprint so glue dried perfectly straight, while Maya linked both upright walls cleanly with slender cross-beams—creating a feather-light, balanced hollow frame.",
+              "dialogue": [
+                {
+                  "character": "Ethan",
+                  "text": "Left wall and right wall match down to the millimeter! And it weighs half as much as Build Two!"
+                },
+                {
+                  "character": "Maya",
+                  "text": "Five minutes left to set the glue—double-check every corner joint!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "At the judging stand, structural engineer Judge Ramirez hooks the steel weight basket smoothly onto Maya and Ethan's slender triangular bridge while cheering kids gather close.",
+              "narration": "Time was called! At the central judging stand, structural engineer Judge Ramirez placed their sleek triangular truss gently across the test blocks and hooked the load bucket underneath. Ethan gripped Maya's sleeve as weights dropped smoothly inside.",
+              "dialogue": [
+                {
+                  "character": "Judge Ramirez",
+                  "text": "Weight five... weight eight... weight ten! Not even a millimeter of sag in the center yet!"
+                },
+                {
+                  "character": "Ethan",
+                  "text": "It is holding FOUR times more than our snapped flat deck AND our bulky bridge!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Their lightweight triangular bridge holds twelve heavy iron weights cleanly without twisting while Maya points proudly to their graph-paper sketches explaining each revision to Judge Ramirez.",
+              "narration": "Their sleek truss supported twelve heavy iron weights before Judge Ramirez paused the test! Best of all, when presenting to the room, Maya and Ethan proudly held up their two earlier broken sketches and explained honestly what each setback taught them.",
+              "dialogue": [
+                {
+                  "character": "Maya",
+                  "text": "Our first deck snapped, and our second heavy build tipped—those failures led us straight to balanced light triangles!"
+                },
+                {
+                  "character": "Judge Ramirez",
+                  "text": "Tracing WHY you revised your engineering proves true scientific thinking!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Built on Setbacks",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Judge Ramirez awards beaming Maya and Ethan the gleaming 'Best Design Revision' blue ribbon while fellow young builders clap warmly around the makerspace.",
+              "narration": "At award time, an older team carried highest total weight, yet Judge Ramirez called Maya and Ethan forward to receive the coveted 'Best Design Revision' ribbon! Every student in the makerspace cheered their smart comeback.",
+              "dialogue": [
+                {
+                  "character": "Ethan",
+                  "text": "We literally turned two broken wooden wrecks into a blue ribbon!"
+                },
+                {
+                  "character": "Maya",
+                  "text": "Couldn't have spotted those triangles without asking other tables for tips!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "On the makerspace display shelf, Maya and Ethan set their winning triangular truss proudly beside small labeled cards displaying Prototype 1 and Prototype 2.",
+              "narration": "On the showcase shelf, Maya and Ethan displayed their winning triangular truss right beside labeled samples of their first two failures. Younger kids crowded close to test how sturdy the hollow triangles felt.",
+              "dialogue": [
+                {
+                  "character": "Maya",
+                  "text": "Every strong bridge starts with a shaky draft—asking questions is how you rebuild stronger!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Walking out of the sunlit town hall holding their blue ribbon and sleek truss bridge, Maya and Ethan grin while sketching ideas for next month's glider challenge.",
+              "narration": "Walking out into crisp late-afternoon sunshine, Maya and Ethan were already sketching balsa-wood gliders for next month's makerspace challenge! Curiosity, honest revision, and teamwork had turned every setback into their favorite way to learn. Moral: Curiosity, revision, and teamwork turn setbacks into learning.",
+              "dialogue": [
+                {
+                  "character": "Ethan",
+                  "text": "Ready to crash a few gliders next month, partner?"
+                },
+                {
+                  "character": "Maya",
+                  "text": "Only if we learn why every single one nosedives!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

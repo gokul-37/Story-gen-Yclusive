@@ -1,0 +1,645 @@
+{
+  "age_group": "3-5",
+  "genre": "Honesty",
+  "stories": [
+    {
+      "story_id": "HON-01",
+      "title": "The Painty Paw Print",
+      "age_group": "3-5",
+      "genre": "Honesty",
+      "description": "While helping paint a giant classroom garden mural for parents' night, Eli accidentally smears a bright orange paint blotch across the finished blue sky. Afraid his classmates will be angry, Eli chooses to tell Ms. Noor the truth—discovering how honesty invites everyone to fix mistakes together.",
+      "characters": [
+        {
+          "name": "Eli",
+          "role": "Main protagonist",
+          "description": "A kind six-year-old student artist who cares deeply about his classmates' mural and learns that honesty brings help."
+        },
+        {
+          "name": "Ms. Noor",
+          "role": "Supporting character",
+          "description": "Eli's encouraging art teacher who greets honest mistakes with calm kindness and creative solutions."
+        }
+      ],
+      "moral": "Telling the truth lets people fix a mistake together.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "The Class Garden Mural",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Inside a sunlit elementary art room, Eli wears an oversized blue paint smock while carefully adding crisp green leaves beside tall yellow sunflowers on a long paper wall mural.",
+              "narration": "All week long, Eli's class had worked together on a giant paper garden mural for family night. Eli beamed proudly as he painted smooth green leaves along the sunflower stems while Ms. Noor rinsed brushes nearby.",
+              "dialogue": [
+                {
+                  "character": "Eli",
+                  "text": "Look at these sunflowers, Ms. Noor! Our painted garden looks big enough to walk right into!"
+                },
+                {
+                  "character": "Ms. Noor",
+                  "text": "Wonderful steady brushwork, Eli! Just two minutes left before cleanup time."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Reaching quickly across the art table for a sponge, Eli accidentally drags his wide cuff straight through wet orange paint and smears a paw-shaped orange streak right across the dry blue mural sky.",
+              "narration": "Eli reached over the paint tray for a clean damp sponge. Swish—oops! His loose sleeve dipped into bright orange paint and dragged a wide, smudgy paw-shaped blotch right across the finished pale blue sky!",
+              "dialogue": [
+                {
+                  "character": "Eli",
+                  "text": "Gasp! Oh no! My painty sleeve smeared a huge orange blotch straight across our finished sky!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Eli stares frozen at the bright orange smear while Ms. Noor turns toward the sink across the quiet room; Eli clutches his stained cuff and swallows nervously.",
+              "narration": "Eli's stomach dropped like a stone! Nobody else was standing near the mural wall right then. He could slip off his smock silently and pretend not to know how it happened—or walk over and tell Ms. Noor the truth.",
+              "dialogue": [
+                {
+                  "character": "Eli",
+                  "text": "Nobody saw me do it... Wait, hiding won't fix the sky! Deep breath—I have to tell Ms. Noor right away."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "A Nervous Confession",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Eli walks bravely up to Ms. Noor by the art sink, holding up his orange-stained cuff and pointing gently back toward the big mural with honest, worried eyes.",
+              "narration": "With shaky hands, Eli walked straight over to Ms. Noor before the cleanup bell rang. Even though his throat felt tight, he held out his paint-stained cuff and told her honestly how his sleeve had bumped the sky.",
+              "dialogue": [
+                {
+                  "character": "Eli",
+                  "text": "Ms. Noor, I made a big mistake. I reached too fast, and my painty sleeve smudged the mural sky."
+                },
+                {
+                  "character": "Ms. Noor",
+                  "text": "Thank you for coming straight to tell me, Eli. Let's walk over and look closely together."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Looking anxiously toward the classroom cubbies where two classmates are putting away scissors, Eli twists his fingers nervously in front of the smudged orange blotch.",
+              "narration": "Walking back toward the wall, Eli's cheeks burned hot. Every student had spent days painting tiny flowers and crisp blue clouds—what if his classmates got upset that his careless sleeve had ruined everyone's work?",
+              "dialogue": [
+                {
+                  "character": "Eli",
+                  "text": "Everyone worked all week on that blue sky! Are my friends going to be super mad at me?"
+                },
+                {
+                  "character": "Ms. Noor",
+                  "text": "Real artists make accidental smudges every day, Eli. Telling the truth early means the paint is still fresh enough to work with!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Ms. Noor kneels calmly beside Eli in front of the bright mural, tilting her head with a curious smile as she traces a shape in the air around the curved orange smear.",
+              "narration": "Ms. Noor didn't frown or scold Eli at all! Instead, she knelt beside him, tilted her head cheerfully, and asked him to look closely at what playful shape the curved orange smear reminded him of.",
+              "dialogue": [
+                {
+                  "character": "Ms. Noor",
+                  "text": "Squint your eyes just a bit, Eli! Does that curved orange mark look like anything that visits sunflowers?"
+                },
+                {
+                  "character": "Eli",
+                  "text": "Wait a second... curved orange petals? No—curved wings?!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Turning Smudges into Wings",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Eli points excitedly at the curved orange smudge while imagining delicate black butterfly feelers and a second matching orange wing floating above the yellow sunflowers.",
+              "narration": "Eli gasped and broke into a wide grin! With a slim black body, curly feelers, and one matching curved wing beside it, that accidental sleeve smudge looked just like a bright orange monarch butterfly fluttering above the garden!",
+              "dialogue": [
+                {
+                  "character": "Eli",
+                  "text": "It looks just like half of an orange monarch butterfly! Can we paint the other wing and invite the class to add more?!"
+                },
+                {
+                  "character": "Ms. Noor",
+                  "text": "What a brilliant rescue! Let's tell our table partners what happened and grab fine brushes!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Two smiling classmates join Eli happily along the wall mural holding slim paintbrushes; Eli rolls his sleeves tightly up to his elbows as everyone paints colorful butterflies.",
+              "narration": "When two classmates heard Eli tell the truth about his sleeve, nobody got grumpy at all—they laughed kindly and cheered his butterfly idea! Rolling his cuffs neatly up first, Eli carefully outlined crisp black monarch wings.",
+              "dialogue": [
+                {
+                  "character": "Eli",
+                  "text": "Sleeves rolled up tight this time! Thank you guys for not being mad!"
+                },
+                {
+                  "character": "Ms. Noor",
+                  "text": "Look how steady your brush moves when you slow down and take your time, Eli!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Eli and his classmates dab delicate white wing dots and blend fresh pale blue sky paint neatly around the butterfly edges until no trace of a smudge remains.",
+              "narration": "Working side by side, they dotted tiny white spots along the black wing rims, blended pale blue sky cleanly around the edges, and painted two extra yellow butterflies dancing over the sunflowers.",
+              "dialogue": [
+                {
+                  "character": "Eli",
+                  "text": "Whoa! Our sky actually looks way happier and livelier with butterflies flying across it!"
+                },
+                {
+                  "character": "Ms. Noor",
+                  "text": "And nobody could ever guess where the accident started!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Honest Art",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "The class steps back across the art rug together to admire the finished wall mural, where bright orange and yellow butterflies soar above blooming sunflowers against crisp blue sky.",
+              "narration": "At cleanup time, the whole class stepped back onto the rug and cheered! Three colorful butterflies floated gracefully over the sunlit sunflowers—making the whole mural look even richer than the original plan.",
+              "dialogue": [
+                {
+                  "character": "Ms. Noor",
+                  "text": "Look at that masterpiece! Our favorite part grew straight out of an honest voice and friendly teamwork!"
+                },
+                {
+                  "character": "Eli",
+                  "text": "I was so scared at first, and speaking up let everyone fix it together!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Eli washes his brushes cleanly under warm running water at the sink and hangs his folded smock neatly on its wooden hook with a light, relieved smile.",
+              "narration": "Washing his brushes cleanly at the sink, Eli felt light as a feather inside. Hiding a mistake would have left a heavy secret in his chest—telling the truth right away had opened the door to help.",
+              "dialogue": [
+                {
+                  "character": "Eli",
+                  "text": "Next time something spills or smudges, I won't ever hide—I will speak up right away!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "During evening family showcase, Eli smiles proudly pointing up at the bright orange monarch butterfly at the heart of the mural while Ms. Noor gives him a warm nod.",
+              "narration": "At parents' night that evening, Eli pointed proudly to the center monarch butterfly gleaming above the sunflowers. Telling the truth had turned an embarrassing mistake into his favorite story on the wall. Moral: Telling the truth lets people fix a mistake together.",
+              "dialogue": [
+                {
+                  "character": "Ms. Noor",
+                  "text": "Honest artists build the strongest classrooms, Eli. Happy family night!"
+                },
+                {
+                  "character": "Eli",
+                  "text": "Wait until my mom hears how our orange butterfly really landed on the sky!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "HON-02",
+      "title": "One Cookie Left",
+      "age_group": "3-5",
+      "genre": "Honesty",
+      "description": "Returning from a family park picnic, Pia realizes she ate the last big oatmeal cookie she and her brother Rohan had planned to share. Instead of blaming the family dog or hiding the empty jar, Pia tells the truth, apologizes sincerely, and bakes a fresh batch together with Rohan.",
+      "characters": [
+        {
+          "name": "Pia",
+          "role": "Main protagonist",
+          "description": "An energetic six-year-old girl who loves sweet snacks and learns how sincere apologies rebuild trust."
+        },
+        {
+          "name": "Rohan",
+          "role": "Supporting character",
+          "description": "Pia's fair-minded older brother who appreciates honest words and loves baking treats together."
+        },
+        {
+          "name": "Dad",
+          "role": "Supporting character",
+          "description": "Pia and Rohan's helpful father who guides them safely as they bake a fresh tray of oatmeal cookies."
+        }
+      ],
+      "moral": "Honesty and a sincere apology can rebuild trust.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "The Empty Jar",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Pia and Rohan carry folded checkered picnic blankets into their sunny kitchen, setting baskets beside a clear glass cookie jar sitting on the wooden counter.",
+              "narration": "Pia and Rohan returned home cheerful and hungry after a sunny afternoon picnic at the park. Earlier that morning, they had carefully saved one big cinnamon oatmeal cookie in the glass jar to split together after unpacking.",
+              "dialogue": [
+                {
+                  "character": "Rohan",
+                  "text": "Once we fold these picnic blankets, let's pour cold milk and split that giant oatmeal cookie!"
+                },
+                {
+                  "character": "Pia",
+                  "text": "Wait... uh-oh... Rohan, hold on a second!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Pia stares wide-eyed at the glass cookie jar holding only three tiny crumbs at the bottom, remembering earlier when she dashed inside for a sunhat and gobbled the cookie without thinking.",
+              "narration": "Looking at the clear glass jar made Pia freeze! Only a sprinkle of oat crumbs sat at the bottom—she suddenly remembered dashing back inside for her sunhat before the picnic and gobbling the whole cookie down in two quick bites!",
+              "dialogue": [
+                {
+                  "character": "Pia",
+                  "text": "Oh no... I gobbled that last cookie before we left and completely forgot we promised to split it!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Glancing briefly at the family's sleepy brown puppy curled peacefully near the pantry door, Pia shakes her head firmly and walks straight toward Rohan with honest eyes.",
+              "narration": "For half a second, Pia thought about shrugging and pretending she didn't know—or joking that maybe the puppy snatched it! Then she stopped herself: telling a fib would break Rohan's trust far worse than eating a cookie.",
+              "dialogue": [
+                {
+                  "character": "Pia",
+                  "text": "Rohan, before you open the lid, I need to tell you the truth about the cookie."
+                },
+                {
+                  "character": "Rohan",
+                  "text": "What do you mean, Pia? Isn't it in the jar?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Speaking the Truth",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Rohan lifts the metal lid off the empty cookie jar with a visibly disappointed frown while Pia stands beside him looking sincerely sorry.",
+              "narration": "Taking a deep breath, Pia told Rohan everything—that she ran back inside before the picnic, got hungry, and ate the entire cookie without remembering their promise. Seeing the empty jar wiped Rohan's happy smile away immediately.",
+              "dialogue": [
+                {
+                  "character": "Pia",
+                  "text": "I ate the last cookie earlier when I ran in for my sunhat. I am really, truly sorry, Rohan."
+                },
+                {
+                  "character": "Rohan",
+                  "text": "Aww, Pia... I waited all afternoon at the park thinking about sharing that cookie with you."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Sitting quietly on a kitchen stool with slumped shoulders, Pia watches Rohan stack picnic plates neatly near the sink, worrying her honest words only hurt their afternoon.",
+              "narration": "Watching Rohan turn quietly to put away plates made Pia's tummy ache. Telling the truth hadn't magically fixed everything in one second—part of her wondered if honesty had just made her brother stay sad.",
+              "dialogue": [
+                {
+                  "character": "Pia",
+                  "text": "Are you still upset with me, Rohan? I really didn't mean to break our promise."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Rohan walks calmly back to sit across the kitchen table from Pia with a softer expression while Dad listens kindly from the pantry doorway.",
+              "narration": "Rohan let out a slow breath and sat down across from his little sister. Even though he still felt bummed about the missing snack, knowing Pia hadn't lied or blamed the puppy mattered deeply to him.",
+              "dialogue": [
+                {
+                  "character": "Rohan",
+                  "text": "I am a little disappointed, Pia, yet I am really glad you told me honestly instead of hiding it."
+                },
+                {
+                  "character": "Pia",
+                  "text": "Thank you for forgiving me. How can I make our shared snack right?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Baking a Fresh Batch",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Pia jumps up eagerly toward Dad at the open pantry shelf, pointing at rolled oats, brown sugar, and cinnamon beside a large yellow ceramic mixing bowl.",
+              "narration": "Pia thought of a thoughtful way to show she truly meant her apology! She asked Dad and Rohan if they could team up right now and bake a brand-new batch of warm oatmeal cookies for everyone to share.",
+              "dialogue": [
+                {
+                  "character": "Pia",
+                  "text": "Dad, can I help bake a fresh batch of oatmeal cookies so Rohan gets plenty—and I do the mixing?"
+                },
+                {
+                  "character": "Dad",
+                  "text": "Now that is an apology made with real care! Wash your hands and pull out the oats, bakers!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Wearing aprons side by side, Pia carefully measures fragrant cinnamon and stirs thick cookie dough while Rohan drops neat round spoonfuls onto a parchment-lined baking sheet.",
+              "narration": "Wearing matching kitchen aprons, Pia measured sweet cinnamon and stirred the thick dough until her arms tired, while Rohan scooped neat round cookie balls onto the shiny tray. Working side by side filled the kitchen with laughter again.",
+              "dialogue": [
+                {
+                  "character": "Rohan",
+                  "text": "Look how plump and even these dough balls look! Good stirring, Pia!"
+                },
+                {
+                  "character": "Pia",
+                  "text": "I promise I won't sneak a single crumb before we all sit down together!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Wearing thick blue oven mitts, Dad lifts a tray of golden-brown cinnamon oatmeal cookies from the warm oven as Pia and Rohan watch happily from a safe step back.",
+              "narration": "Ten minutes later, warm vanilla and cinnamon drifted through the whole house! Dad slid a golden tray of crisp-edged cookies out of the oven, and Pia let Rohan choose the biggest warm cookie first.",
+              "dialogue": [
+                {
+                  "character": "Dad",
+                  "text": "Golden brown and fresh! Give them five cool minutes before grabbing one."
+                },
+                {
+                  "character": "Pia",
+                  "text": "First pick is all yours this time, Rohan!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Sweeter Together",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Around the sunlit kitchen table, Rohan breaks the biggest warm cookie smoothly in two and hands half back to Pia with a bright grin as Dad pours cold milk.",
+              "narration": "When the cookies cooled, Rohan picked up the biggest golden cookie—and broke it cleanly in half to share with Pia anyway! Both kids laughed as they crunched the warm treats beside tall glasses of milk.",
+              "dialogue": [
+                {
+                  "character": "Rohan",
+                  "text": "Half for me, half for you—just like we planned after the picnic!"
+                },
+                {
+                  "character": "Pia",
+                  "text": "Thank you, Rohan! Sharing warm cookies together tastes ten times better than sneaking one fast!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Pia stacks the remaining fresh cookies carefully inside the clean glass jar and sticks a bright hand-drawn reminder label reading 'Ask Before Last One!' onto the lid.",
+              "narration": "Together they stacked the extra cookies neatly back into the clean glass jar. Pia drew a cheerful smiley note on the lid to remind herself to pause and check before taking the very last treat.",
+              "dialogue": [
+                {
+                  "character": "Pia",
+                  "text": "Look! A cheerful lid reminder so I always remember our sharing promise!"
+                },
+                {
+                  "character": "Dad",
+                  "text": "Smart plan—and our sleepy puppy stayed completely out of trouble too!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Rohan ruffles Pia's hair playfully as they wipe cinnamon sugar off the kitchen counter side by side, smiling warmly in late-afternoon sunshine.",
+              "narration": "Wiping cinnamon dust off the counter beside her smiling brother, Pia felt thankful and proud. Honesty had stung for a minute, yet paired with a sincere apology, it had rebuilt their trust stronger than ever. Moral: Honesty and a sincere apology can rebuild trust.",
+              "dialogue": [
+                {
+                  "character": "Rohan",
+                  "text": "I know I can trust your word, Pia—and anytime you want a baking partner, just ask!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "HON-03",
+      "title": "The Library Book in the Rain",
+      "age_group": "3-5",
+      "genre": "Honesty",
+      "description": "Walking home from school beneath gathering clouds, Sam gets caught in a sudden rainstorm that splashes and curls his borrowed dinosaur library book. Afraid he will lose borrowing privileges, Sam tells Librarian Jo the whole truth and learns how honesty invites kind, fair solutions.",
+      "characters": [
+        {
+          "name": "Sam",
+          "role": "Main protagonist",
+          "description": "A book-loving six-year-old boy who cherishes his neighborhood library card and learns courage in telling the truth."
+        },
+        {
+          "name": "Librarian Jo",
+          "role": "Supporting character",
+          "description": "The warm neighborhood librarian whose gentle wisdom helps kids repair damaged books and protect future reads."
+        }
+      ],
+      "moral": "Being truthful helps others respond fairly and kindly.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Caught in a Shower",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Walking briskly along the leafy path between school and home beneath heavy gray clouds, Sam hugs a bright green dinosaur library book tightly against his blue jacket.",
+              "narration": "Sam skipped eagerly along the path from school clutching his favorite thick library book about towering dinosaurs. Dark gray clouds gathered swiftly overhead, yet the sidewalk stayed completely dry as Sam hurried toward home.",
+              "dialogue": [
+                {
+                  "character": "Sam",
+                  "text": "I can't wait to read the triceratops chapter all over again after snack!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Suddenly, big heavy raindrops splash across the pavement; Sam ducks beneath his unzipped blue coat trying to shield the dinosaur book while splashes curl its lower page corners.",
+              "narration": "Whoosh—splatter! Without warning, fat raindrops poured straight out of the sky! Sam tucked the hardcover book quickly under his coat and dashed for the porch, yet cold rainwater still splashed the glossy cover and curled three lower pages.",
+              "dialogue": [
+                {
+                  "character": "Sam",
+                  "text": "Whoa! Where did all this rain come from?! Oh no—the bottom corner of my library book got soaked!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Inside at the sunny kitchen table, Sam pats the damp pages gently with a clean dry dish towel, looking anxiously at the crinkly wavy corner edges.",
+              "narration": "At home, Sam carefully blotted every damp spot with a soft clean dish towel. When the cover dried, the paper words stayed neat—yet the bottom corner remained wavy and crinkled. Sam knew he had to bring it straight back and explain.",
+              "dialogue": [
+                {
+                  "character": "Sam",
+                  "text": "The pictures look okay, yet these bottom corners stayed all wavy. I need to tell Librarian Jo tomorrow exactly what happened."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Nervous Steps Inside",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "The next afternoon inside the quiet library lobby, Sam pauses near the shiny brass book-drop slot holding the crinkled dinosaur book, glancing nervously toward Librarian Jo's desk.",
+              "narration": "Walking into the cozy neighborhood library the next afternoon, Sam slowed near the brass book-return slot. Dropping the crinkled book quietly down the chute where nobody would see his face felt tempting—yet sneaking away didn't feel honest.",
+              "dialogue": [
+                {
+                  "character": "Sam",
+                  "text": "If I drop it in the return slot, nobody will know it was me... No, Sam—you borrowed it, so you tell the truth."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Walking bravely toward the wooden checkout desk where Librarian Jo stamps books, Sam imagines a big red stamp saying 'NO MORE BOOKS' and grips his library card tightly.",
+              "narration": "Sam's sneakers squeaked softly as he walked up to the counter with pounding heartbeats. He worried Librarian Jo might frown sternly or tell him his library card couldn't check out dinosaur books ever again.",
+              "dialogue": [
+                {
+                  "character": "Sam",
+                  "text": "Excuse me, Librarian Jo... I brought back my dinosaur book, and I need to tell you something."
+                },
+                {
+                  "character": "Librarian Jo",
+                  "text": "Hello, Sam! What is on your mind today?"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Sam places the dinosaur book gently on the oak desk and points honestly at the wavy corner while Librarian Jo leans forward over round glasses with a calm, attentive expression.",
+              "narration": "Taking a slow breath, Sam placed the book onto the wooden counter and explained honestly how a sudden rainstorm caught him walking home and curled the corner pages despite his coat. Librarian Jo opened the book carefully without frowning once.",
+              "dialogue": [
+                {
+                  "character": "Sam",
+                  "text": "I tried hiding it inside my jacket when a sudden rain shower hit, yet the bottom got splashed. I am really sorry."
+                },
+                {
+                  "character": "Librarian Jo",
+                  "text": "Thank you for walking up and telling me truthfully instead of tossing it in the chute, Sam. Let's inspect it together!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Saving the Pages",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Librarian Jo turns the illustrated dinosaur pages gently and smiles warmly, pointing out to wide-eyed Sam that every picture and printed sentence remained clean and sharp.",
+              "narration": "Librarian Jo turned through every chapter carefully and broke into a warm smile! Because Sam had blotted the wet edges right away at home instead of letting rainwater sit overnight, not a single picture or word had smeared!",
+              "dialogue": [
+                {
+                  "character": "Librarian Jo",
+                  "text": "Good news, Sam! Every word and dinosaur painting is completely clear—blotting it at home saved the ink!"
+                },
+                {
+                  "character": "Sam",
+                  "text": "Wait—really?! So the dinosaur book isn't ruined after all?!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "At a side worktable, Librarian Jo shows Sam how to tuck crisp white blotting sheets neatly between the wavy corners and press the closed book flat beneath two thick atlases.",
+              "narration": "Next, Librarian Jo invited Sam behind the counter for a real book-doctor lesson! They slipped clean absorbent blotting paper between the wavy pages and pressed the book flat under two heavy world atlases to smooth the corners gently.",
+              "dialogue": [
+                {
+                  "character": "Librarian Jo",
+                  "text": "Dry blotting paper pulls leftover dampness out while heavy atlases press the wavy corners smooth again!"
+                },
+                {
+                  "character": "Sam",
+                  "text": "Whoa, like a cozy book bandage! Can I help line up the pages straight?"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Librarian Jo reaches under the counter and hands smiling Sam a sturdy clear zippered plastic book pouch stamped with a cheerful green library owl.",
+              "narration": "Once the book was resting safely under the atlases, Librarian Jo helped Sam build a simple rainy-day care plan. She handed him a sturdy, waterproof zippered book sleeve stamped with the library's cheerful green owl.",
+              "dialogue": [
+                {
+                  "character": "Librarian Jo",
+                  "text": "Keep this waterproof owl sleeve folded in your backpack—zip books inside whenever gray clouds appear!"
+                },
+                {
+                  "character": "Sam",
+                  "text": "Thank you, Librarian Jo! No surprise shower is ever catching my books again!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "A Fair Kindness",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Librarian Jo scans Sam's library card cheerfully and helps him slide a brand-new book about glowing ocean volcanoes neatly inside the clear waterproof owl sleeve.",
+              "narration": "Far from taking away his card, Librarian Jo beamed and helped Sam check out his next adventure book—one packed with glowing underwater volcanoes—and zipped it snugly inside his shiny new waterproof pouch!",
+              "dialogue": [
+                {
+                  "character": "Librarian Jo",
+                  "text": "When readers tell the truth, we can rescue books together and keep sharing every shelf safely."
+                },
+                {
+                  "character": "Sam",
+                  "text": "I was so scared I would lose my card—instead you taught me how to care for books even better!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Sam zips his backpack snugly around the waterproof book sleeve and waves happily back at Librarian Jo from the cozy library doorway.",
+              "narration": "Sam tucked the zipped sleeve comfortably into his backpack with a huge, relieved smile. Being honest when something went wrong had felt scary at first, yet truthfulness had invited fairness and kindness right back.",
+              "dialogue": [
+                {
+                  "character": "Sam",
+                  "text": "Bye, Librarian Jo! I will bring this volcano book back dry and spotless next Tuesday!"
+                },
+                {
+                  "character": "Librarian Jo",
+                  "text": "Happy reading, book protector! Watch out for puddles!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Walking cheerfully home under a misty afternoon drizzle beneath his yellow umbrella, Sam smiles peacefully knowing his backpack book stays completely dry inside.",
+              "narration": "Outside, a gentle afternoon drizzle tapped lightly against Sam's umbrella, yet he walked home whistling happily. Telling the truth always made space for people to understand, forgive, and help kindly. Moral: Being truthful helps others respond fairly and kindly.",
+              "dialogue": [
+                {
+                  "character": "Sam",
+                  "text": "Safe, dry, and always honest—just like a true library explorer!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

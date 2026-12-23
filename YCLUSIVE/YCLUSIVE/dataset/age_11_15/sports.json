@@ -1,0 +1,625 @@
+{
+  "age_group": "11-15",
+  "genre": "Sports",
+  "stories": [
+    {
+      "story_id": "SPO-01",
+      "title": "The Quiet Point",
+      "age_group": "11-15",
+      "genre": "Sports",
+      "description": "During a deafening middle-school volleyball tiebreaker, setter Talia realizes cheering bleachers drown out every spoken play call. After her first improvised hand signal fails because a blocker blocks her teammate's view, honest timeout review helps the squad synchronize and claim match point.",
+      "characters": [
+        {
+          "name": "Talia",
+          "role": "Main protagonist",
+          "description": "A poised twelve-year-old volleyball setter who keeps her squad calm and sharp under noisy arena pressure."
+        },
+        {
+          "name": "Coach Ren",
+          "role": "Supporting character",
+          "description": "The squad's encouraging coach who turns mid-match miscommunication into clear, blame-free adjustments."
+        },
+        {
+          "name": "Kira",
+          "role": "Supporting character",
+          "description": "A quick middle hitter on Talia's team whose court view gets blocked during crowded net setups."
+        }
+      ],
+      "moral": "Communication is a team skill that improves through honest review.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Roar of the Bleachers",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Inside a packed middle-school gymnasium echoing with thunderous cheering, setter Talia crouches calmly behind the net scanning rival blockers while Coach Ren calls encouragement from the sideline.",
+              "narration": "Friday's championship volleyball tiebreaker shook the bleachers with stomping feet and deafening cheers. Setter Talia crouched calmly near the net, scanning opposing blockers across the gleaming hardwood while set three hung deadlocked at eighteen points apiece.",
+              "dialogue": [
+                {
+                  "character": "Talia",
+                  "text": "Kira, watch their left blocker drifting! I am setting you a quick middle hit on two!"
+                },
+                {
+                  "character": "Kira",
+                  "text": "What?! Louder, Talia—I can't hear anything over those stomping bleachers!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Cheering drums erupt right as Talia calls out the play, causing middle hitter Kira and the outside hitter to collide lightly while jumping toward the exact same set above the net.",
+              "narration": "As rival students slammed the bleachers in unison, Talia's spoken play call vanished completely into noise! Both Kira and the outside wing broke toward the same lane—bumping shoulders mid-jump as the volleyball dropped untouched between them!",
+              "dialogue": [
+                {
+                  "character": "Coach Ren",
+                  "text": "Timeout! Bring it in quick, squad—sixty seconds to reset!"
+                },
+                {
+                  "character": "Talia",
+                  "text": "Nobody can hear spoken calls out there! My voice is completely lost in the crowd!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Huddled around Coach Ren's dry-erase court board, Talia demonstrates crisp behind-the-back hand signals—one finger for middle quick, open palm for deep corner pin.",
+              "narration": "During the sixty-second timeout, Talia proposed switching immediately to silent varsity-style hand signals! Coach Ren nodded sharply, helping the front row lock in two unmistakable behind-the-back signals before the referee's whistle blew.",
+              "dialogue": [
+                {
+                  "character": "Talia",
+                  "text": "One finger tucked behind my waist means quick middle to Kira. Open palm means deep set to the left pin!"
+                },
+                {
+                  "character": "Coach Ren",
+                  "text": "Eyes on Talia's hip before every serve receive—simple, sharp, and silent!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "The Hidden Signal",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Back on the noisy court, Talia flashes an open palm low behind her waist—accidentally standing directly behind tall blocker Devon, completely hiding her fingers from Kira's side.",
+              "narration": "Play resumed with gym noise louder than ever! Talia tucked an open palm behind her waist to call a deep left pin set—never realizing tall teammate Devon stood directly between her hand and Kira's sightline!",
+              "dialogue": [
+                {
+                  "character": "Talia",
+                  "text": "Setting deep left—wait, why isn't anyone breaking toward the outside pin?!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Talia floats a clean high set toward the unguarded left sideline while Kira sprints straight into the middle gap, watching helplessly as the ball lands cleanly out of bounds.",
+              "narration": "Seeing no signal at all, Kira charged straight into her usual middle jump while Talia floated a crisp set straight to an empty left corner! The referee's whistle blew—visitors led twenty-one to nineteen, two points from victory.",
+              "dialogue": [
+                {
+                  "character": "Kira",
+                  "text": "Wait—you set outside?! I couldn't see your hand behind Devon at all!"
+                },
+                {
+                  "character": "Talia",
+                  "text": "I flashed open palm clear as day! Why didn't you check?!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "During a quick towel-off near the sideline bench, Coach Ren calmly motions both girls to inspect their court sightlines honestly rather than trading blame.",
+              "narration": "Sharp frustration flared for a second until Coach Ren called both girls briefly to the sideline line-up. Blaming each other would hand over the championship—only honest, calm review could catch the blind spot right now.",
+              "dialogue": [
+                {
+                  "character": "Coach Ren",
+                  "text": "Drop the finger-pointing and inspect the angles! Where was Talia's hand, and where was Kira standing?"
+                },
+                {
+                  "character": "Talia",
+                  "text": "Wait... I tucked my hand dead behind my spine while Devon screened the middle lane!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Adjusting the Sightline",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Kira shifts half a step wider toward the sideline while Talia flashes her pre-serve signal visibly beside her right jersey hip—open to teammates yet hidden from across the net.",
+              "narration": "Testing their exact stance for five seconds solved the blind spot! By flashing the hand sign clearly beside her outer hip—and adding a quick confirmation shoulder tap from Kira—both hitters gained crystal sightlines without tipping off rival blockers.",
+              "dialogue": [
+                {
+                  "character": "Kira",
+                  "text": "Right beside your outer hip! I see every finger cleanly—and I will tap my shoulder twice to confirm!"
+                },
+                {
+                  "character": "Talia",
+                  "text": "Signal plus confirmation tap! Zero blind spots this rally!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "As the rival server tosses high, Talia flashes one crisp finger beside her outer hip; Kira gives two swift shoulder taps and charges smoothly for a lightning middle approach.",
+              "narration": "The crowd roared again as the visitors served hard at twenty-four to twenty-two, facing match point! Behind a crisp back-row pass, Talia flashed one clear finger beside her hip. Instantly, Kira tapped her shoulder twice—message received cleanly!",
+              "dialogue": [
+                {
+                  "character": "Talia",
+                  "text": "Confirmed! Watch this quick middle strike!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Talia snaps a fast, razor-low set right above the white net tape as Kira rises cleanly ahead of frozen opposing blockers and drives the ball straight into open wood.",
+              "narration": "Talia's fingertips popped a lightning-fast set barely inches above the white net tape! Kira soared cleanly before the opposing blockers even left the hardwood, hammering the ball straight down onto untouched floor!",
+              "dialogue": [
+                {
+                  "character": "Kira",
+                  "text": "BOOM!! Not even a fingertip touched our block!"
+                },
+                {
+                  "character": "Coach Ren",
+                  "text": "Silent, synchronized, and fearless! Stay locked in on serve!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Winning Without a Word",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "On tied match point twenty-four all, Talia flashes an open palm clearly beside her hip; Kira taps confirmation and runs a decoy middle leap, pulling blockers inward as Talia lofts a clean back-set to an open wing.",
+              "narration": "Tied at twenty-four all, the gymnasium shook so loudly the net poles trembled! Talia flashed open palm clearly, Kira confirmed and leaped on a convincing middle fake to pull both blockers inward—and Talia lofted a pinpoint back-set to the wide-open right wing!",
+              "dialogue": [
+                {
+                  "character": "Kira",
+                  "text": "Blockers pulled middle—right wing is wide open!"
+                },
+                {
+                  "character": "Talia",
+                  "text": "Take the open line!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "The volleyball slams cleanly inside the back chalk boundary as the referee raises a match-point arm and cheering teammates rush together into a joyful court huddle.",
+              "narration": "Down the chalk line—IN! The referee's whistle pierced the roar as the entire squad stormed together cheering in the center circle! Amid deafening arena noise, not one single spoken shout had been needed to pull off their sharpest comeback of the season.",
+              "dialogue": [
+                {
+                  "character": "Coach Ren",
+                  "text": "That championship rally started the second you two fixed your sightline honestly instead of blaming!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Cooling down on the wooden gym bench afterward with water bottles, Talia and Kira laugh while adding their hip-signal-and-confirm rule neatly into the team binder.",
+              "narration": "Cooling down on the bench afterward, Talia sketched their new signal-plus-confirm system cleanly into the team binder. True communication wasn't shouting loudest—it was a team skill sharpened steadily through honest review. Moral: Communication is a team skill that improves through honest review.",
+              "dialogue": [
+                {
+                  "character": "Talia",
+                  "text": "Next noisy away tournament, our silent system is going to feel unstoppable."
+                },
+                {
+                  "character": "Kira",
+                  "text": "Just promise never to hide behind Devon again, setter!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "SPO-02",
+      "title": "The River Road Relay",
+      "age_group": "11-15",
+      "genre": "Sports",
+      "description": "Preparing for a winding riverside cross-country relay, twelve-year-old Evan always burns out sprinting early hills before reaching partner Mina's baton exchange. With Mina's trail-elevation map—and steady responsibility when a muddy bend threatens both runners—they prove preparation and trust carry a team home.",
+      "characters": [
+        {
+          "name": "Evan",
+          "role": "Main protagonist",
+          "description": "A fast, competitive twelve-year-old runner learning to pace smartly and protect his relay partner's run."
+        },
+        {
+          "name": "Mina",
+          "role": "Supporting character",
+          "description": "Evan's strategic anchor-leg partner who maps hills carefully and trusts Evan's mid-race judgment."
+        }
+      ],
+      "moral": "Team success depends on preparation, trust, and responsibility.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Mapping the River Course",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Along a winding gravel trail beside rushing autumn river currents, Evan finishes a practice run bent over gasping fifty yards short of the orange baton-exchange cone where Mina waits calmly.",
+              "narration": "Crisp autumn gusts swept off Silver River as the middle-school cross-country squad practiced for Saturday's two-person relay. True to habit, Evan tore off the starting line like a hundred-meter sprinter—only to hit the second wooded hill utterly spent well short of Mina's exchange zone.",
+              "dialogue": [
+                {
+                  "character": "Evan",
+                  "text": "Ugh... my legs turned to heavy sandbags on Cedar Hill again! Why do I always crash right before your baton handoff?!"
+                },
+                {
+                  "character": "Mina",
+                  "text": "Because you burn all your matches in kilometer one, Evan! Grab your water bottle and walk the ridge map with me."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Sitting together on a weathered wooden riverside bench, Mina spreads a laminated elevation map between them, tracing gentle flat reed loops and steep hill markers with a green pen.",
+              "narration": "Mina pulled a laminated course elevation map from her gear bag and walked Evan carefully through every curve. Together they divided his three-kilometer leg into deliberate effort zones: calm rhythm on the flats, steady compact strides up Cedar Hill, and a late kick downhill.",
+              "dialogue": [
+                {
+                  "character": "Mina",
+                  "text": "Save ten percent energy along the flat gravel reeds, shorten your steps climbing Cedar Hill, and save your real surge for the downhill straight toward me!"
+                },
+                {
+                  "character": "Evan",
+                  "text": "Divide the effort across the actual course instead of guessing with speed... okay, let's drill that pace!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "On bright Saturday race morning under flapping school pennants, Evan pins his race bib steadily while Mina warms up across the clearing at the exchange chute, giving him a confident thumbs-up.",
+              "narration": "Saturday dawned cool and golden beneath flapping school banners! As the starting horn echoed up the river valley, fast rivals bolted ahead through the opening reeds—yet Evan held steady in fourth place, trusting Mina's trail map completely.",
+              "dialogue": [
+                {
+                  "character": "Evan",
+                  "text": "Loose shoulders, steady breathing... stick right to Mina's hill plan!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Slipped in the Mud",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Powering evenly up Cedar Hill without fading, Evan passes two winded rivals cleanly—only to spy dark glistening river mud pooling wide across the shaded willow curve directly ahead.",
+              "narration": "Mina's pacing plan worked brilliantly! Evan powered smoothly up Cedar Hill, reeling in two gasping rivals cleanly. Yet rounding shaded Willow Bend near the exchange lane, overnight riverbank seepage had turned the outer dirt path into slick, glistening clay mud.",
+              "dialogue": [
+                {
+                  "character": "Evan",
+                  "text": "Whoa—mud slick all across the outer bend! Shorten stride right—"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Evan's left shoe skids wide across slippery wet clay; he catches his balance quickly on one muddy palm without crashing, yet two rival runners zip inside as Mina lowers her hand briefly in surprise.",
+              "narration": "Evan's heel skidded! Catching himself swiftly on one muddy palm kept him upright, yet losing three strides let two rival teams slip past into the exchange lane. Seeing Mina's arm drop slightly in surprise tempted Evan to bark an excuse about the mud.",
+              "dialogue": [
+                {
+                  "character": "Evan",
+                  "text": "Ugh! Nobody warned us about Willow Bend—wait, no! Blaming trail mud won't help Mina!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Recovering smoothly onto firm dry grass along the inner curve, Evan notices a similar treacherous wet clay patch directly in Mina's upcoming downhill leg and shouts clearly while accelerating cleanly.",
+              "narration": "Swallowing frustration instantly, Evan realized blaming mud or rushing silently would send Mina sliding into the exact same slick bend on her anchor loop! Driving forward on firm inner grass, he took responsibility for warning his partner clearly ahead of the baton handoff.",
+              "dialogue": [
+                {
+                  "character": "Evan",
+                  "text": "Mina! Stay tight inside on the grass at Willow Bend—outer clay is slick!"
+                },
+                {
+                  "character": "Mina",
+                  "text": "Copy that, Evan! Drive straight through the chute—my hand is locked ready!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Clean Handoff",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "With focused eyes and conserved strength, Evan matches Mina's accelerating stride inside the yellow exchange chute and snaps the gleaming baton smoothly into her outstretched palm.",
+              "narration": "Because Evan hadn't burned out early on Cedar Hill, he still held explosive energy for the exchange! Matching Mina's accelerating stride cleanly inside the yellow lane, he snapped the aluminum baton solidly into her waiting palm—zero fumble, zero slowdown.",
+              "dialogue": [
+                {
+                  "character": "Evan",
+                  "text": "Stick! Go chase 'em down, Mina—inside grass on the bend!"
+                },
+                {
+                  "character": "Mina",
+                  "text": "Got it! Awesome pacing and save, Evan!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Mina charges gracefully along the riverside loop, hugging the crisp dry grass ribbon tightly inside Willow Bend while rival anchor runners splash awkwardly through deep outer clay.",
+              "narration": "Trusting Evan's heads-up completely, Mina hugged the dry grassy inner edge straight around Willow Bend! Just ahead, one rival runner skidded wide through the outer clay—and Mina glided cleanly past into third place with effortless rhythm.",
+              "dialogue": [
+                {
+                  "character": "Mina",
+                  "text": "Evan's clear warning saved me four whole seconds right there! Time to kick hard down the river straight!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Catching his breath beside the finish straightaway fence, Evan sprints enthusiastically down the spectator lawn cheering loudly as Mina battles shoulder-to-shoulder up the final slope toward second place.",
+              "narration": "Wiping mud from his palm beside the course fence, Evan jogged across the park lawn cheering his lungs out as Mina charged relentlessly up the final rise! Watching his partner run strong because of shared preparation felt better than any solo win.",
+              "dialogue": [
+                {
+                  "character": "Evan",
+                  "text": "Drive those arms, Mina! You are reeling in second place right now!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Across Together",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "With a sharp final burst across the gravel chute, Mina surges cleanly into second place overall across the timing mat while Evan meets her right past the line with cold water bottles.",
+              "narration": "Unleashing a sharp final kick over the last fifty meters, Mina surged cleanly into second place overall across the timing mat! Seconds later, Evan met her past the chute holding cold water bottles and sporting huge relieved grins.",
+              "dialogue": [
+                {
+                  "character": "Mina",
+                  "text": "Second place overall! That grass warning on Willow Bend won us the spot!"
+                },
+                {
+                  "character": "Evan",
+                  "text": "Only because your hill map kept my legs alive past kilometer two!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Sitting on the sunlit grass untying mud-flecked sneakers beside teammates, Evan and Mina grin over their printed split-time slip handed down by their track coach.",
+              "narration": "Checking official split slips afterward, their coach grinned at something even sweeter than silver ribbons: Evan's final hill kilometer had clocked faster than his opening kilometer for the very first time all season!",
+              "dialogue": [
+                {
+                  "character": "Mina",
+                  "text": "Negative splits on a muddy hill trail—not bad at all for an ex-sprinter!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Evan and Mina walk calmly along the sunlit riverside gravel trail holding their silver relay ribbons while bright autumn leaves drift gently past the water.",
+              "narration": "Walking beside Silver River at dusk with their silver ribbons, Evan smiled warmly. True team victories didn't belong to reckless solo sprints—they grew straight out of smart preparation, mutual trust, and taking responsibility for your partner's path. Moral: Team success depends on preparation, trust, and responsibility.",
+              "dialogue": [
+                {
+                  "character": "Evan",
+                  "text": "Next relay Saturday, we map every single puddle and hill together first!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "SPO-03",
+      "title": "The Rebound Plan",
+      "age_group": "11-15",
+      "genre": "Sports",
+      "description": "During playoff week, co-captains Zoya and Malik watch their smaller middle-school basketball squad lose rebound after rebound to taller opponents. When chaotic rapid-fire drills cause a dangerous loose-ball trip, they slow practice down to prioritize safe box-outs, smart court spacing, and disciplined defense.",
+      "characters": [
+        {
+          "name": "Zoya",
+          "role": "Main protagonist",
+          "description": "A sharp twelve-year-old basketball guard who tracks shot-bounce geometry and insists on safe, disciplined drills."
+        },
+        {
+          "name": "Malik",
+          "role": "Supporting character",
+          "description": "Zoya's energetic co-captain who rallies the squad and learns that safe fundamentals beat frantic rushing."
+        }
+      ],
+      "moral": "Smart practice and safety help a team adapt to a challenge.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Outreached Under the Rim",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Inside a brightly lit school basketball gym during playoff practice, co-captains Zoya and Malik frown from the baseline as their shorter guards lose another rebound to towering scrimmage defenders.",
+              "narration": "Playoff week intensity echoed across the polished hardwood gym. Co-captains Zoya and Malik watched grimly from the baseline as their agile, smaller squad gave up yet another offensive rebound—their Friday quarterfinal opponents simply stood four inches taller beneath the basket.",
+              "dialogue": [
+                {
+                  "character": "Malik",
+                  "text": "Five second-chance buckets in three minutes! Every time we jump straight up under the glass, they just snatch it over our heads!"
+                },
+                {
+                  "character": "Zoya",
+                  "text": "None of us are growing four inches before tip-off, Malik—so jumping straight up under the rim is the wrong battle!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Zoya sketches bright curved rebound arcs across a dry-erase basketball clipboard showing long missed jumpers kicking past the paint while teammates lean close around the key.",
+              "narration": "Instead of forcing exhausting extra jump drills, Zoya gathered the team around her clipboard and mapped where missed three-pointers actually landed! Long shots rarely dropped vertically beneath the hoop—they kicked six feet out into mid-paint!",
+              "dialogue": [
+                {
+                  "character": "Zoya",
+                  "text": "Track the angles! Tall players crowd right under the rim, yet long misses bounce wide! Claim early box-out space and read the bounce!"
+                },
+                {
+                  "character": "Malik",
+                  "text": "Genius! Let's run rapid box-out rebounding right now—maximum speed, grab every board!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Teammates crowd tightly around the painted lane in eager haste as Malik fires one rebound test shot after another off the glass without clearing earlier balls off the floor.",
+              "narration": "Fired up to fix the issue fast before practice ended, Malik kept firing consecutive test shots off the backboard one after another—never pausing to roll stray basketballs cleanly out of the crowded lane first.",
+              "dialogue": [
+                {
+                  "character": "Malik",
+                  "text": "Next shot up! Box out hard! Keep flying after every loose bounce!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Loose Ball Hazard",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Two basketballs roll loosely across the key as frantic players backpedal rapidly to box out; forward Sam's sneaker clips a rolling ball and he tumbles hard onto the hardwood floor.",
+              "narration": "With three loose basketballs rolling simultaneously inside the key, chaos struck fast! Backpedaling blindly to seal his defender during a frantic rebound drill, forward Sam stepped right onto a stray rolling basketball and crashed hard onto his knee!",
+              "dialogue": [
+                {
+                  "character": "Zoya",
+                  "text": "HOLD EVERYTHING! Stop shooting! Sam, stay still a second—are your ankle and knee okay?!"
+                },
+                {
+                  "character": "Malik",
+                  "text": "Whoa—my bad, Sam! I kept firing shots while stray balls were rolling right under everyone's feet!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Sam sits up rubbing his knee gratefully with only a mild bruise while Zoya briskly rolls every spare basketball neatly back onto the upright sideline storage rack.",
+              "narration": "Thankfully Sam only caught a bruised knee rather than a twisted ankle, yet the scare shook both captains deeply! Frantic, sloppy drills risked injuring key teammates right before playoffs—and taught panicked footwork instead of real control.",
+              "dialogue": [
+                {
+                  "character": "Zoya",
+                  "text": "Thank goodness nothing is sprained! Yet if we run crowded chaotic drills, someone misses Friday's game on crutches!"
+                },
+                {
+                  "character": "Malik",
+                  "text": "You are right, Zoya. Slowing practice down isn't soft—it builds clean, safe habits we can actually execute under pressure."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Zoya lays bright blue floor tape strips cleanly along safe spacing lanes around the key while Malik holds a single crisp game basketball calmly in both hands.",
+              "narration": "Clearing every extra ball onto the rack until just one basketball remained, Zoya and Malik reset the court properly! They marked balanced blue spacing zones around the paint so defenders learned wide, sturdy box-out stances without colliding into landing zones.",
+              "dialogue": [
+                {
+                  "character": "Zoya",
+                  "text": "One basketball on the hardwood at a time! Wide base, knees low, elbows safe—claim position BEFORE jumping!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Owning the Space",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "In crisp controlled drill sets, shorter guards pivot firmly into safe wide stances to hold taller scrimmage players smoothly away from the painted rebound lanes.",
+              "narration": "Slowing the drill down unlocked real mastery! Without tripping hazards, every player practiced turning smoothly on shot release, holding wide balanced space with strong legs so towering opponents couldn't step around into prime bounce territory.",
+              "dialogue": [
+                {
+                  "character": "Malik",
+                  "text": "Feel how solid your stance holds when you pivot early instead of lunging wild?!"
+                },
+                {
+                  "character": "Zoya",
+                  "text": "And look—every time the shot clanks long, our guards are already waiting cleanly where the ball drops!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "On Friday playoff night under glowing arena scoreboards, Zoya's smaller team holds calm defensive spacing as a tall opposing shooter launches a deep three-pointer off the front iron.",
+              "narration": "Friday's playoff quarterfinal roared to life! Trailing by two points late in the third quarter, the tall visiting squad launched a high three-pointer that clanged hard off the front iron—kicking out into mid-lane exactly as Zoya had mapped.",
+              "dialogue": [
+                {
+                  "character": "Zoya",
+                  "text": "SHOT UP—PIVOT AND SEAL! Claim your space!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Sam and Malik turn sharply with textbook wide low stances, sealing towering opponents politely behind their backs while quick guard Zoya snatches the bouncing long rebound cleanly in stride.",
+              "narration": "In crisp harmony, Sam and Malik pivoted cleanly into wide, grounded box-outs—zero fouls, zero collisions—holding taller defenders respectfully behind them while quick guard Zoya glided smoothly into the open seam and snatched the long rebound cleanly!",
+              "dialogue": [
+                {
+                  "character": "Malik",
+                  "text": "Sealed clean! Push the break upcourt, Zoya!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Smart Bounce to Victory",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Zoya fires a crisp bounce pass ahead to a sprinting wing for a clean layup as the playoff scoreboard flips decisively in their favor amid roaring home fans.",
+              "narration": "Disciplined rebounding flipped the entire game! Turning every defensive board into crisp transition passes, the smaller squad out-rebounded their tall rivals across the fourth quarter and pulled ahead by six points when the final horn sounded!",
+              "dialogue": [
+                {
+                  "character": "Zoya",
+                  "text": "Twelve fourth-quarter defensive boards! Smart spacing beat four extra inches every single trip!"
+                },
+                {
+                  "character": "Malik",
+                  "text": "And every single player finished healthy, sharp, and confident!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Near the team bench after post-game handshakes, Malik wheels the neat basketball rack safely aside while Sam grins happily beside them without a hint of a limp.",
+              "narration": "After shaking hands respectfully with the visiting captains, Malik personally checked that zero stray balls lingered near walking lanes. Sam grinned broadly beside them—proving smart, safe habits had saved both his knee and their playoff run.",
+              "dialogue": [
+                {
+                  "character": "Malik",
+                  "text": "Slowing down that Tuesday drill saved our whole season way more than frantic sprints ever could."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Zoya and Malik walk out through the bright school hallway shoulder to shoulder, already sketching defensive rebound spacing notes for next week's semifinal.",
+              "narration": "Stepping out into cool night air after the game, Zoya smiled down at their folded rebound diagram. Confronted with any tough mismatch, smart practice and protecting teammates' safety helped any squad rise taller together. Moral: Smart practice and safety help a team adapt to a challenge.",
+              "dialogue": [
+                {
+                  "character": "Zoya",
+                  "text": "Semifinals next Friday—one ball on the floor, sharp eyes on every bounce!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

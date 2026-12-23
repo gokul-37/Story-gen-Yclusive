@@ -1,0 +1,690 @@
+{
+  "age_group": "3-5",
+  "genre": "Friendship",
+  "stories": [
+    {
+      "story_id": "FRI-01",
+      "title": "The Kite with Two Tails",
+      "age_group": "3-5",
+      "genre": "Friendship",
+      "description": "Lila and Dev carry their new handmade kite up Maple Park Hill, only to disagree about whether it should fly with one tail or two. After the kite spins and nose-dives in gusty wind, they learn to listen, balance their ideas, and fly together.",
+      "characters": [
+        {
+          "name": "Lila",
+          "role": "Main protagonist",
+          "description": "An enthusiastic six-year-old who loves building kites and wants theirs to climb smoothly into the clouds."
+        },
+        {
+          "name": "Dev",
+          "role": "Supporting character",
+          "description": "Lila's clever best friend who loves experimenting with kite tails and testing breezy designs."
+        }
+      ],
+      "moral": "Friends can solve disagreements by listening and trying ideas together.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Wind on Maple Hill",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "On the sunny grassy summit of Maple Park Hill overlooking green treetops, Lila holds up a bright yellow diamond kite while Dev unspools colorful ribbon strips and sturdy white string.",
+              "narration": "A crisp autumn breeze swept across the grassy crest of Maple Park Hill. Lila lifted their bright yellow diamond kite into the sunlight while Dev unwound a thick spool of kite string, excited for their very first launch together.",
+              "dialogue": [
+                {
+                  "character": "Lila",
+                  "text": "Feel how steady the breeze blows up here, Dev! Today is perfect for our first kite flight!"
+                },
+                {
+                  "character": "Dev",
+                  "text": "Wait until everyone at the park sees how high our yellow diamond climbs!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Dev holds two long blue-and-orange crepe paper ribbon tails beside the bottom kite loop while Lila shakes her head firmly, pointing at a single lighter yellow tail.",
+              "narration": "Before they launched, the two friends hit an argument. Dev wanted to tie on two bold tails for steady balance in gusts, while Lila insisted two tails would weigh the kite down and keep it near the grass.",
+              "dialogue": [
+                {
+                  "character": "Dev",
+                  "text": "Two ribbon tails look awesome and keep kites from spinning sideways!"
+                },
+                {
+                  "character": "Lila",
+                  "text": "No way, Dev! Two tails are way too heavy—one slim tail flies way higher!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Lila lowers the yellow kite gently onto the grass and looks thoughtfully at Dev as the wind flutters the loose paper edges between them.",
+              "narration": "The wind snapped loudly against the paper corners while they stood arguing. Taking a breath, Lila realized guessing wouldn't settle anything—why not let the real sky show which tail worked best?",
+              "dialogue": [
+                {
+                  "character": "Lila",
+                  "text": "Wait—what if we stop arguing, fly one tail first, and watch how the wind treats it?"
+                },
+                {
+                  "character": "Dev",
+                  "text": "Fair deal! Then we test two tails after and compare!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Tumbling in the Gusts",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Lila sprints downhill holding the single-tail kite aloft; the kite shoots steeply upward at first, then whips and tumbles in dizzy sideways loops above the clover.",
+              "narration": "They launched the kite with Lila's single yellow tail first. Up it shot like a rocket—then suddenly, a brisk gust hit the frame and sent the kite whipping wildly in dizzy figure-eight loops!",
+              "dialogue": [
+                {
+                  "character": "Lila",
+                  "text": "Whoa! Look at it spinning crazy circles! Hold the spool tight, Dev!"
+                },
+                {
+                  "character": "Dev",
+                  "text": "It is dancing all over the sky! One thin tail isn't holding it straight!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Both Lila and Dev grab opposite sides of the wooden string spool and tug against each other, sending the yellow kite diving straight into a thick patch of clover.",
+              "narration": "Lila pulled the string sharply left while Dev tugged right trying to steer! Pulling against each other without talking yanked the kite's nose straight down—thump!—right into a soft patch of white clover.",
+              "dialogue": [
+                {
+                  "character": "Dev",
+                  "text": "Hey! Why did you jerk the spool away from my hands?"
+                },
+                {
+                  "character": "Lila",
+                  "text": "I thought you were dropping it! Now our kite crashed in the grass!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Sitting side by side in the clover beside the unharmed yellow kite, Lila and Dev smooth out a crumpled ribbon and talk calmly with apologetic smiles.",
+              "narration": "Thankfully, the wooden sticks hadn't snapped at all. Sitting together in the soft clover, both friends realized the crash came from two mistakes: uneven balance in gusts and tugging against each other instead of teaming up.",
+              "dialogue": [
+                {
+                  "character": "Dev",
+                  "text": "I am sorry I grabbed the spool out of your hands, Lila."
+                },
+                {
+                  "character": "Lila",
+                  "text": "Me too. Next launch, one person holds the kite while the other steers cleanly—and clearly it needs more tail balance!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Testing Together",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Dev ties a slender second ribbon neatly beside the first tail while Lila trims both strips shorter and lighter with safety scissors so the kite stays nimble.",
+              "narration": "This time, they listened carefully to each other's best ideas and combined them! Dev added a second tail for steady balance, while Lila trimmed both ribbons shorter and lighter so the kite wouldn't sag under heavy weight.",
+              "dialogue": [
+                {
+                  "character": "Lila",
+                  "text": "Two short, feathery tails give steady balance without dragging it down!"
+                },
+                {
+                  "character": "Dev",
+                  "text": "Both of our ideas in one kite! Let's see how it flies now!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Dev stands ten steps upwind holding the yellow kite upright in both hands while Lila stands ready with the wooden spool, watching the grass bend in a smooth breeze.",
+              "narration": "Next, they agreed on clear launch roles so nobody fought over the spool. Dev held the kite high facing the breeze while Lila stood ready with taut string, waiting for a smooth, steady gust.",
+              "dialogue": [
+                {
+                  "character": "Dev",
+                  "text": "Tell me when you feel a smooth gust, Lila—I will toss it up cleanly!"
+                },
+                {
+                  "character": "Lila",
+                  "text": "Feel the clover swaying? Ready... three, two, one—let go!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "The yellow kite lifts smoothly into the blue sky above Maple Hill, its twin slender blue-and-orange tails rippling gracefully behind it in a steady upward climb.",
+              "narration": "Dev released the kite cleanly into the steady wind. Up, up, up it soared! With two light ribbons streaming smoothly behind it, the yellow diamond climbed straight toward the clouds without a single wobble.",
+              "dialogue": [
+                {
+                  "character": "Dev",
+                  "text": "Look at it climb! Not a single spin—just soaring straight and steady!"
+                },
+                {
+                  "character": "Lila",
+                  "text": "It needed two tails AND light ribbons! We both had half the answer!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Soaring High",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Standing on the sunny hilltop, Lila carefully passes the wooden string spool over into Dev's hands while the high yellow kite dances peacefully against white clouds.",
+              "narration": "Once the kite floated high above the treetops like a golden star, Lila smiled and handed the wooden spool gently over to Dev so he could feel the breeze pulling smoothly through the string.",
+              "dialogue": [
+                {
+                  "character": "Lila",
+                  "text": "Your turn to fly, co-pilot! Feel how calm and steady the string pulls now!"
+                },
+                {
+                  "character": "Dev",
+                  "text": "Whoa! It tugs like a tiny sailboat riding waves in the sky!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Lila and Dev sit side by side on the grassy hilltop passing the spool gently back and forth as their two-tailed kite glides across the warm afternoon sky.",
+              "narration": "Sitting side by side in the warm grass, they took easy turns guiding their kite past drifting white clouds. Listening to each other had turned a stubborn argument into their best afternoon at Maple Park.",
+              "dialogue": [
+                {
+                  "character": "Dev",
+                  "text": "Good thing you trimmed those ribbons light, Lila."
+                },
+                {
+                  "character": "Lila",
+                  "text": "And good thing you knew one tail couldn't hold the gusts, Dev!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "As sunset warms the hill gold and pink, Lila winds the white string neatly onto the spool while Dev gently catches the landing kite with both ribbons intact.",
+              "narration": "When sunset painted the hillside warm pink, Dev reeled in slowly while Lila caught the landing kite cleanly. Whenever friends listened first and tested ideas together, even disagreements could soar. Moral: Friends can solve disagreements by listening and trying ideas together.",
+              "dialogue": [
+                {
+                  "character": "Lila",
+                  "text": "Same windy hill next Saturday, partner?"
+                },
+                {
+                  "character": "Dev",
+                  "text": "You bet! And next time we listen before launching!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "FRI-02",
+      "title": "The Clubhouse Welcome",
+      "age_group": "3-5",
+      "genre": "Friendship",
+      "description": "Niko and Asha paint a bold sign for their backyard oak treehouse while new classmate Bea watches shyly from the grass below. When their paper invitation drops straight into a puddle, they climb down to greet Bea face to face and discover how her book ideas make the club even better.",
+      "characters": [
+        {
+          "name": "Niko",
+          "role": "Main protagonist",
+          "description": "An imaginative six-year-old boy who loves secret clubhouses, maps, and painting bold wooden signs."
+        },
+        {
+          "name": "Asha",
+          "role": "Supporting character",
+          "description": "Niko's warm, observant friend who notices when someone nearby feels shy or left out."
+        },
+        {
+          "name": "Bea",
+          "role": "Supporting character",
+          "description": "A quiet new classmate holding an illustrated adventure book who hopes to make friends."
+        }
+      ],
+      "moral": "A welcoming friend makes belonging easier.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "The Treehouse Sign",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "High inside a shady oak treehouse beside a schoolyard fence, Niko paints bold green letters onto a cardboard sign reading 'MEMBERS ONLY' while Asha holds bright paint cups.",
+              "narration": "Sunlight filtered through green oak leaves as Niko and Asha decorated their backyard treehouse. Niko finished painting big green letters on a sign for the door, proud of their secret hideout for drawing and reading.",
+              "dialogue": [
+                {
+                  "character": "Niko",
+                  "text": "Look at that sign, Asha! 'Oak Leaf Clubhouse—Members Only!' Sounds official, right?"
+                },
+                {
+                  "character": "Asha",
+                  "text": "Wait, Niko... look down by the side fence before we hang that up."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Down below near the wooden fence, new classmate Bea stands hugging a thick hardcover adventure book tightly against her chest, gazing up wistfully without stepping onto the grass.",
+              "narration": "Standing quietly by the fence below was Bea, the new student who had joined their first-grade class on Monday! She clutched a thick picture book tightly, looking up at the treehouse yet feeling too shy to ask if she could climb up.",
+              "dialogue": [
+                {
+                  "character": "Bea",
+                  "text": "Their treehouse looks so cozy... though 'Members Only' probably means they don't want new kids."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Asha points gently down toward Bea and speaks earnestly to Niko, who looks thoughtfully from the stern sign in his hand down to the lonely classmate below.",
+              "narration": "Asha remembered how scary the first week at a new school felt. She reminded Niko that quiet signs didn't explain how friendly their club really was—and suggested writing a warm paper invite telling Bea all about it.",
+              "dialogue": [
+                {
+                  "character": "Asha",
+                  "text": "Bea looks lonely down there! Let's send a welcome invite telling her our club reads stories and draws maps!"
+                },
+                {
+                  "character": "Niko",
+                  "text": "Great idea! I will fold it into an airplane invite and send it right down!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Splash in the Puddle",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Niko tosses a folded yellow paper invitation out the treehouse window; a sudden breeze catches the wing and drops the note flat into a muddy puddle near the oak roots.",
+              "narration": "Niko scribbled a cheerful invitation on yellow paper, folded it neatly, and tossed it gently from the treehouse window. Whoosh! A sneaky breeze swept the note sideways—plop!—straight into a muddy puddle by the roots!",
+              "dialogue": [
+                {
+                  "character": "Niko",
+                  "text": "Whoa—oh no! The wind dumped our welcome note right in the mud puddle!"
+                },
+                {
+                  "character": "Bea",
+                  "text": "Uh-oh... did they throw scrap paper down? Maybe I should just walk home."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "From the treehouse window, Asha and Niko watch Bea turn away with slumped shoulders toward the sidewalk gate while the soggy yellow note sits in the puddle.",
+              "narration": "Bea couldn't read the muddy paper and started turning slowly back toward the street with drooping shoulders. Asha saw right away that shouting down or tossing notes from high up felt confusing instead of welcoming.",
+              "dialogue": [
+                {
+                  "character": "Asha",
+                  "text": "Wait, Niko—she thinks we didn't want her here! Waiting up in the tree makes us look distant."
+                },
+                {
+                  "character": "Niko",
+                  "text": "You are right! Let's climb straight down and invite her face to face!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Niko and Asha climb briskly down the wooden ladder, scoop the muddy note neatly out of the puddle, and jog happily toward the garden gate waving both arms.",
+              "narration": "Niko and Asha scrambled quickly down the wooden ladder. Niko picked up the soggy paper so it wouldn't litter the yard, and both kids ran straight to the gate with big, friendly waves.",
+              "dialogue": [
+                {
+                  "character": "Asha",
+                  "text": "Bea! Wait up! We were trying to send you something!"
+                },
+                {
+                  "character": "Bea",
+                  "text": "Oh! Hi, Asha... hi, Niko. I didn't mean to interrupt your club."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "An Open Invitation",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "At the garden gate, Niko grins sheepishly holding up the muddy yellow paper while Asha points warmly back toward the oak treehouse and smilingly welcomes Bea.",
+              "narration": "Niko held up the mud-spotted note with a friendly laugh and explained their clumsy paper airplane mishap. Then Asha told Bea warmly what the Oak Leaf Clubhouse was really for—sharing snacks, reading books, and sketching maps.",
+              "dialogue": [
+                {
+                  "character": "Niko",
+                  "text": "Our invite crash-landed in a puddle! We actually climbed down to ask if you want to join our clubhouse!"
+                },
+                {
+                  "character": "Asha",
+                  "text": "We read adventure stories and draw giant maps—and we would love a third member!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Bea's shy face brightens instantly as she opens her thick illustrated hardcover book to show colorful hand-drawn island bays and treasure compasses.",
+              "narration": "Bea's shy worry melted into a radiant smile! Opening her thick hardcover book, she showed Niko and Asha pages filled with colorful islands, dolphin coves, and winding forest trails she loved drawing.",
+              "dialogue": [
+                {
+                  "character": "Bea",
+                  "text": "Really?! Look—I brought my favorite book of island maps! Could we draw a big treehouse island together?"
+                },
+                {
+                  "character": "Niko",
+                  "text": "Whoa, look at those dragon-bay drawings! We definitely need your map skills!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Back at the oak trunk, Asha climbs partway up to hold the wooden trapdoor steady while Niko shows Bea how to put her heavy book safely in the rope pulley basket.",
+              "narration": "Walking back to the oak tree together, Niko showed Bea their rope pulley basket so she could hoist her heavy book up without juggling it on the ladder. Asha held the trapdoor wide open and cheered Bea up step by step.",
+              "dialogue": [
+                {
+                  "character": "Niko",
+                  "text": "Tuck your map book in the pulley basket first so both hands stay free for climbing!"
+                },
+                {
+                  "character": "Bea",
+                  "text": "Ooh, a real pulley lift! Climbing up feels easy with both of you helping!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Room for Everyone",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Inside the cozy cushion-lined treehouse, Niko, Asha, and Bea huddle cheerfully around a huge poster sheet taped beside Bea's open map book, passing colored markers.",
+              "narration": "Inside the breezy treehouse, the three classmates spread a huge poster sheet over the cushions around Bea's open book. Bea showed them how to sketch curving coastlines while Niko added tiny volcanoes and Asha drew jumping dolphins.",
+              "dialogue": [
+                {
+                  "character": "Bea",
+                  "text": "If Asha draws the dolphin bay here and Niko adds volcano trails, our whole wall becomes an adventure map!"
+                },
+                {
+                  "character": "Asha",
+                  "text": "This is already ten times cooler than anything we drew yesterday!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Niko picks up a clean paintbrush and cheerfully paints bright yellow sunbeams right over the words 'Members Only' on the clubhouse sign, updating it to 'Friends Welcome!'",
+              "narration": "Glancing over at the cardboard sign leaning against the railing, Niko grinned. He dipped his brush into sunny yellow paint and painted right over 'Members Only'—turning it into a big welcoming banner for everyone.",
+              "dialogue": [
+                {
+                  "character": "Niko",
+                  "text": "'Oak Leaf Clubhouse—Friends Welcome!' That fits our club way better!"
+                },
+                {
+                  "character": "Bea",
+                  "text": "Now nobody new will feel shy looking up from the fence!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "All three friends wave and laugh together from the treehouse window beneath their sunny 'Friends Welcome' sign as golden afternoon light shines through green oak leaves.",
+              "narration": "Golden sunlight danced through the oak leaves as the three friends shared pretzels and stories. Climbing down to offer a warm, personal welcome had made belonging easy—and brought a wonderful new friend inside. Moral: A welcoming friend makes belonging easier.",
+              "dialogue": [
+                {
+                  "character": "Bea",
+                  "text": "Thank you for climbing down to find me today—it made joining feel so easy!"
+                },
+                {
+                  "character": "Asha",
+                  "text": "Welcome to the club, Chief Mapmaker Bea!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "FRI-03",
+      "title": "The Missing Marble",
+      "age_group": "3-5",
+      "genre": "Friendship",
+      "description": "During an exciting schoolyard marble match, Theo's favorite blue swirl marble rolls far down a grassy slope while Mina is taking her turn. Instead of rushing ahead to win the round, Mina pauses the game to help search—showing that true friendship matters far more than winning a turn.",
+      "characters": [
+        {
+          "name": "Theo",
+          "role": "Main protagonist",
+          "description": "A thoughtful six-year-old boy who treasures a shiny blue swirl marble given to him by his older brother."
+        },
+        {
+          "name": "Mina",
+          "role": "Supporting character",
+          "description": "Theo's loyal best friend who plays fairly and cares deeply about how her friend feels."
+        },
+        {
+          "name": "Sammy",
+          "role": "Supporting character",
+          "description": "A cheerful kindergarten boy playing near the clover patch who spots the shiny lost marble."
+        }
+      ],
+      "moral": "Friendship matters more than winning a turn.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "The Chalk Ring",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "On the sunny school blacktop at recess, Theo and Mina kneel happily beside a bright white chalk circle holding colorful glass marbles twinkling in morning sunlight.",
+              "narration": "Recess sunshine sparkled like tiny rainbows inside the glass marbles lined up inside Theo and Mina's chalk ring. Both friends were tied at four points each—just one lucky shot away from winning the round!",
+              "dialogue": [
+                {
+                  "character": "Theo",
+                  "text": "All tied up at four to four, Mina! Let's see what your green shooter can do!"
+                },
+                {
+                  "character": "Mina",
+                  "text": "Watch out, Theo! Here comes my fastest marble flick of the day!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Mina flicks her bright green shooter cleanly; it clips Theo's prized blue-swirl marble hard, sending the blue orb bouncing past the chalk ring and rolling swiftly down a grassy hill.",
+              "narration": "Clink! Mina's green shooter clipped Theo's prized blue swirl marble—the special lucky marble his older brother had given him before summer camp! It hopped over the chalk edge and bounced rapidly down the grassy slope.",
+              "dialogue": [
+                {
+                  "character": "Theo",
+                  "text": "Whoa! My blue swirl marble rolled off the blacktop down the steep hill!"
+                },
+                {
+                  "character": "Mina",
+                  "text": "Uh-oh! It bounced straight toward the tall dandelion grass!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Mina immediately drops her green shooter safely into her pocket and stands up away from the chalk ring instead of taking the easy bonus turn left inside the circle.",
+              "narration": "By playground rules, knocking a marble out earned Mina a free bonus shot—one easy tap would win her the whole match! Without hesitating a second, Mina pocketed her shooter and ran straight toward the slope with Theo.",
+              "dialogue": [
+                {
+                  "character": "Theo",
+                  "text": "Wait, Mina—you had a bonus turn to win the whole game right there!"
+                },
+                {
+                  "character": "Mina",
+                  "text": "Who cares about points right now?! Helping find your special marble is way more important!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Searching the Slope",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Theo and Mina crawl slowly side by side along the sunny grassy slope below the blacktop, parting tall dandelion leaves and clover stems with careful fingers.",
+              "narration": "The two friends combed carefully through the grassy hillside together, parting soft clover leaves and checking behind every tree root. Theo blinked hard, really hoping his brother's keepsake hadn't vanished forever.",
+              "dialogue": [
+                {
+                  "character": "Theo",
+                  "text": "My big brother gave me that blue swirl right before he left for camp. What if I lost it forever?"
+                },
+                {
+                  "character": "Mina",
+                  "text": "Take heart, Theo! Two pairs of sharp eyes cover twice as much grass—we won't stop looking!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Mina holds out three smooth round gray pebbles she found tucked against a curbstone while Theo shakes his head softly with a disappointed sigh.",
+              "narration": "Near the lower curb, Mina spotted three round little shapes shining in the dirt—yet brushing the dust off showed they were only ordinary gray pebbles! Across the yard, the five-minute recess whistle blew softly.",
+              "dialogue": [
+                {
+                  "character": "Mina",
+                  "text": "False alarm—just three smooth pebbles pretending to be marbles."
+                },
+                {
+                  "character": "Theo",
+                  "text": "Only five minutes of recess left... maybe it rolled all the way into the storm drain."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Mina places a comforting hand on Theo's shoulder and points down toward a flat clover patch where younger kindergarten children are playing near the bottom of the slope.",
+              "narration": "Theo's shoulders sagged as he looked back up the empty hill. Mina gave his shoulder a warm, encouraging squeeze and pointed out how the grassy slope curved smoothly toward the kindergarten clover patch below.",
+              "dialogue": [
+                {
+                  "character": "Mina",
+                  "text": "Look how the hill tilts straight toward those clover flowers! Let's check with the little kids playing down there!"
+                },
+                {
+                  "character": "Theo",
+                  "text": "Good eyes, Mina—maybe it stopped right in the flat clover!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "A Small Helper",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "A smiling kindergarten boy named Sammy trots up from the flat clover patch holding Theo's sparkling blue swirl marble safely inside his cupped hands.",
+              "narration": "Before they even reached the clover, a friendly kindergartener named Sammy jogged up toward them! Opening both small hands carefully, Sammy revealed a sparkling glass marble swirling with bright ocean blue!",
+              "dialogue": [
+                {
+                  "character": "Sammy",
+                  "text": "Excuse me! Did one of you drop this pretty blue planet ball? It rolled right past my sneakers!"
+                },
+                {
+                  "character": "Theo",
+                  "text": "MY BLUE SWIRL! Sammy, thank you so much—you found it!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Theo wipes a speck of clover dust off the gleaming blue glass marble with his sleeve while Mina beams even brighter than Theo beside cheerful little Sammy.",
+              "narration": "Theo grinned from ear to ear as he tucked the safe marble against his shirt. Seeing Mina clap and cheer even louder than he did made Theo realize how lucky he was to have such a caring friend.",
+              "dialogue": [
+                {
+                  "character": "Mina",
+                  "text": "Hooray!! Thank you for keeping it safe, Sammy—Theo's big brother gave him that marble!"
+                },
+                {
+                  "character": "Sammy",
+                  "text": "Whoa, it looks like real ocean waves frozen inside glass!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Back at the chalk circle, Theo and Mina invite Sammy to sit beside them and set two unzipped canvas backpacks along the downhill chalk edge like soft cushioned bumpers.",
+              "narration": "Walking back up to the chalk ring together, Theo and Mina came up with a clever new safety rule so marbles wouldn't escape down the steep hill again—lining their padded backpacks along the low edge as bumpers!",
+              "dialogue": [
+                {
+                  "character": "Theo",
+                  "text": "Backpack bumpers along the downhill rim—now no runaway marbles can roll down the grass!"
+                },
+                {
+                  "character": "Mina",
+                  "text": "And Sammy, since you rescued our blue swirl, do you want to try a practice roll with us?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Better Than Winning",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Sammy giggles happily as his bright yellow marble taps softly against the backpack bumper and bounces cleanly back inside the chalk ring while Theo and Mina cheer.",
+              "narration": "Sammy grinned wide as he rolled a sunny yellow marble straight toward the backpack wall. Boing! It bounced softly off the canvas cushion and stayed neatly inside the ring while all three kids cheered.",
+              "dialogue": [
+                {
+                  "character": "Sammy",
+                  "text": "Boing! The backpack caught it! Marbles are super fun!"
+                },
+                {
+                  "character": "Mina",
+                  "text": "Awesome shot, Sammy! You are a natural!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "As the recess bell rings across the sunny playground, Theo drops his prized blue swirl marble safely back into his soft cloth pouch and looks warmly at Mina.",
+              "narration": "When the recess bell chimed across the yard, Theo tucked his gleaming blue marble safely into its soft cloth pouch. Neither friend had finished the tiebreaker score, yet Theo smiled warmly at Mina.",
+              "dialogue": [
+                {
+                  "character": "Theo",
+                  "text": "Thanks for giving up your winning turn to help me search, Mina. You didn't even get to finish the match!"
+                },
+                {
+                  "character": "Mina",
+                  "text": "Are you kidding? Finding your marble AND making a new friend beat winning a point any day!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Theo and Mina walk back toward the school doors shoulder to shoulder laughing while Sammy skips ahead waving back at his two new recess friends.",
+              "narration": "Walking back to class together in warm sunlight, both friends knew a wonderful secret: any game could be replayed tomorrow, because sticking by a friend always mattered far more than winning a turn. Moral: Friendship matters more than winning a turn.",
+              "dialogue": [
+                {
+                  "character": "Theo",
+                  "text": "Rematch tomorrow after lunch—with backpack bumpers ready!"
+                },
+                {
+                  "character": "Mina",
+                  "text": "You are on, marble partner!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

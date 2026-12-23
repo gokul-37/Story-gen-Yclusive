@@ -1,0 +1,647 @@
+{
+  "age_group": "11-15",
+  "genre": "Mystery & Thriller",
+  "stories": [
+    {
+      "story_id": "MYS-01",
+      "title": "The Clocktower's Second Chime",
+      "age_group": "11-15",
+      "genre": "Mystery & Thriller",
+      "description": "Volunteering to prepare a historic town clocktower museum for reopening, twelve-year-olds Nell and Omar hear an eerie phantom chime ring every evening long after the bell gear is padlocked. Braving spooky stairwell shadows, calm evidence logs reveal a surprising physical clue behind the mystery.",
+      "characters": [
+        {
+          "name": "Nell",
+          "role": "Main protagonist",
+          "description": "An analytical twelve-year-old museum volunteer who collects timestamps and insists on testing facts before believing ghost rumors."
+        },
+        {
+          "name": "Omar",
+          "role": "Supporting character",
+          "description": "Nell's observant friend who tracks clock mechanisms and stands steady even when shadows stretch across old stone stairs."
+        },
+        {
+          "name": "Curator Vance",
+          "role": "Supporting character",
+          "description": "The museum's historical curator who appreciates careful scientific evidence over neighborhood superstition."
+        }
+      ],
+      "moral": "A mystery deserves evidence before fear decides the answer.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "The Phantom Strike",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Inside a brick town clocktower museum lined with gleaming brass pendulums and dusty oak display cases, volunteers Nell and Omar polish brass plaques as golden dusk light slants through tall windows.",
+              "narration": "Gold late-afternoon light slanted through arched brick windows inside the Old Mill Clocktower Museum. Historic gears rested quietly behind glass while twelve-year-old volunteers Nell and Omar polished brass plaques for Saturday's grand reopening—until an unexpected metallic ring froze both kids mid-wipe.",
+              "dialogue": [
+                {
+                  "character": "Nell",
+                  "text": "Every pendulum plaque is gleaming, Omar. Curator Vance padlocked the main bronze tower bell at noon, right?"
+                },
+                {
+                  "character": "Omar",
+                  "text": "Positive—I watched the iron padlock click shut myself! Wait... did you just hear footsteps—no, listen above us!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "From high inside the darkened belfry attic, one sharp hollow BONG vibrates down through the stone stairwell at 6:17 PM while the museum clock hands stand completely still.",
+              "narration": "BONG! A lone, resonant bronze chime echoed eerily down the stone stairwell at 6:17 PM—even though the great striker hammer remained padlocked! Outside in the square, neighborhood shopkeepers whispered nervously about a phantom bellringer haunting the locked tower.",
+              "dialogue": [
+                {
+                  "character": "Omar",
+                  "text": "Whoa—it isn't even six o'clock! How can a padlocked tower bell ring a single phantom chime?!"
+                },
+                {
+                  "character": "Nell",
+                  "text": "Before anyone blames ghosts, let's collect real data! Check Curator Vance's desk notes—when did it chime earlier this week?"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "At the curator's desk, Nell lines up sticky-note chime timestamps right beside an afternoon wall-thermometer log while Omar peeks eagerly over her shoulder.",
+              "narration": "Scanning Curator Vance's maintenance notes revealed a fascinating pattern! The mysterious second chime never struck at a fixed clock hour—nor on cool, rainy afternoons! Every single phantom strike occurred around 6:15 PM exclusively on hot, sunny days!",
+              "dialogue": [
+                {
+                  "character": "Nell",
+                  "text": "Look at these timestamps, Omar! Ghosts don't check weather forecasts—it ONLY chimes when the attic bakes past eighty-five degrees!"
+                },
+                {
+                  "character": "Omar",
+                  "text": "Heat?! Let's ask Curator Vance to stand downstairs tomorrow at six-ten while we watch from the stairwell!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Shadows on the Landing",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "At dusk the next warm evening, Nell and Omar wait calmly halfway up the dim spiral wooden tower steps holding flashlights and clipboards while Curator Vance stands downstairs near the breaker box.",
+              "narration": "With Curator Vance waiting safely downstairs by the main door, Nell and Omar waited quietly halfway up the winding wooden steps at 6:10 PM—flashlights ready to observe the attic beams cleanly without stepping near locked gears.",
+              "dialogue": [
+                {
+                  "character": "Omar",
+                  "text": "Six-twelve PM... hallway thermometer reads eighty-nine degrees under the copper roof. Quiet now."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Suddenly, a huge jagged winged shadow swoops darkly across the narrow stone stairwell wall as an upper wooden shutter creaks—startling both teens back against the rail with racing hearts.",
+              "narration": "Suddenly, a towering dark shadow swept silently across the stone landing directly above them! Old timber creaked sharply in the dim light, and Omar gripped the handrail tightly as fear whispered that someone—or something—really was creeping inside the locked tower!",
+              "dialogue": [
+                {
+                  "character": "Omar",
+                  "text": "Gasp!! Did you see that giant shadow swoop straight across the stone wall?!"
+                },
+                {
+                  "character": "Nell",
+                  "text": "Hold steady—don't bolt blind down the steps! Aim your flashlight straight up at the stairwell louver!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Nell's steady flashlight beam catches a sleepy pale barn owl flapping calmly out through a broken wooden attic louver as its giant wing shadow shrinks harmlessly away.",
+              "narration": "Nell aimed her steady beam straight toward the upper landing. Rather than a cloaked phantom, a startled pale barn owl blinked once from an oak rafter and glided silently out through a broken roof shutter—its outstretched wings had cast the huge shadow!",
+              "dialogue": [
+                {
+                  "character": "Nell",
+                  "text": "A barn owl! Look how massive tiny wings look stretched across angled stone!"
+                },
+                {
+                  "character": "Omar",
+                  "text": "Phew... heart rate returning to normal! Keep watching the bell support beam—two minutes to six-sixteen!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Heat and Brass",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "At 6:16 PM sharp, Omar's bright flashlight beam captures a warped iron support bracket beside the silent bronze bell flexing slowly sideways with a sharp metallic PING-BONG against the bell rim.",
+              "narration": "At 6:16 PM sharp, Omar's flashlight beam caught the true culprit in mid-motion! Baked all afternoon beneath the copper attic roof, a loose warped iron support bracket expanded by two millimeters—snapping a loose bolt tip lightly against the bronze bell rim: PING-BONG!",
+              "dialogue": [
+                {
+                  "character": "Omar",
+                  "text": "LOOK! That loose iron support bracket expanded in the attic heat and tapped the bronze rim all by itself!"
+                },
+                {
+                  "character": "Nell",
+                  "text": "Thermal expansion! That explains 100% why it only rang on sunny afternoons and never on rainy evenings!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Standing safely clear of the heavy hanging bell mount, Nell quickly sketches the shifted iron bracket and notes the broken wooden roof louver in her clipboard log.",
+              "narration": "Staying safely clear of the heavy bell frame, Nell sketched the exact warped iron bolt and logged the broken attic louver that had let both excess afternoon heat and the barn owl inside before jogging downstairs to report.",
+              "dialogue": [
+                {
+                  "character": "Nell",
+                  "text": "Evidence logged cleanly! Let's show Curator Vance both the loose thermal bracket AND the broken roof louver!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "In the warm ground-floor office, Curator Vance compares Nell's temperature timestamps beside Omar's bracket diagram and bursts into a wide, relieved laugh.",
+              "narration": "Downstairs in the curator's office, Curator Vance matched Nell's temperature chart against Omar's detailed bracket sketch and let out a hearty laugh of pure relief! Tightening one iron bolt and screening the louver would clear Saturday's reopening completely.",
+              "dialogue": [
+                {
+                  "character": "Curator Vance",
+                  "text": "Thermal expansion in iron and an owl shadow! Wait until the skeptical town council reads your science log!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Right on Time",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Saturday morning before guests arrive, a repair technician tightens the warped attic bracket clear of the bell and fits fine protective wire mesh neatly over the louver while Nell and Omar watch.",
+              "narration": "Before reopening doors opened Saturday morning, a metalworker anchored the warped iron bracket cleanly clear of the bell rim and fitted fine wire mesh over the broken louver—keeping the barn owl safely outdoors in the oak park.",
+              "dialogue": [
+                {
+                  "character": "Omar",
+                  "text": "Bracket locked tight, vent screened, and zero sneaky bolts touching brass!"
+                },
+                {
+                  "character": "Nell",
+                  "text": "Let's see what happens at 6:16 PM tonight!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Curator Vance unveils a cheerful small plaque in the museum lobby titled 'Thermal Expansion & The Owl Mystery — Solved by Volunteers Nell & Omar' as smiling visitors gather around.",
+              "narration": "At the ribbon cutting, Curator Vance added a playful small card beside the main pendulum exhibit explaining how real physics solved the 'Clocktower Phantom,' drawing grins from families exploring the restored museum.",
+              "dialogue": [
+                {
+                  "character": "Nell",
+                  "text": "Turns out checking thermometers beats chasing ghost rumors every single time!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "At 6:00 PM sharp, the historic brick clocktower rings six crisp accurate chimes across the sunny town square while Nell and Omar smile proudly below—and stays peaceful at 6:16.",
+              "narration": "At six o'clock sharp, the restored tower bell rang six proud, true chimes across the sunny square—and stayed peacefully silent past quarter after! Demanding evidence before letting fear write the answer had cracked the whole mystery wide open. Moral: A mystery deserves evidence before fear decides the answer.",
+              "dialogue": [
+                {
+                  "character": "Omar",
+                  "text": "Six chimes on the dot—not one ghost chime after!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "MYS-02",
+      "title": "Footprints at Low Tide",
+      "age_group": "11-15",
+      "genre": "Mystery & Thriller",
+      "description": "Surveying a windswept coastal nature reserve after a storm with a park ranger, twelve-year-olds Ari and Beck find eerie dragged tracks heading straight toward a protected sea-turtle nesting dune. When rising tide erases half the trail, sharp photo evidence and trail-camera logs expose an unexpected nighttime intruder.",
+      "characters": [
+        {
+          "name": "Ari",
+          "role": "Main protagonist",
+          "description": "An observant twelve-year-old coastal volunteer who spots subtle clues along storm beaches without disturbing wildlife."
+        },
+        {
+          "name": "Beck",
+          "role": "Supporting character",
+          "description": "Ari's detail-oriented friend who documents fragile evidence with scale rulers before incoming surf erases it."
+        },
+        {
+          "name": "Ranger Tessa",
+          "role": "Supporting character",
+          "description": "A dedicated coastal reserve ranger who protects endangered sea-turtle dunes and verifies camera logs."
+        }
+      ],
+      "moral": "Protecting a place starts with observation and responsible reporting.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Tracks Toward the Dunes",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "At misty gray dawn along a storm-strewn coastal nature reserve, Ari and Beck assist Ranger Tessa in inspecting wooden protective boundary stakes bordering sensitive dune grass.",
+              "narration": "Cool salt spray drifted over Gull Point Coastal Reserve at dawn as junior volunteers Ari and Beck helped Ranger Tessa inspect storm debris. Bright rope fences shielded endangered sea-turtle and shorebird nesting mounds along the upper sand bluff.",
+              "dialogue": [
+                {
+                  "character": "Ranger Tessa",
+                  "text": "Check the east fence posts for washed-out ropes, you two, and radio me on channel two if anything crossed the boundary."
+                },
+                {
+                  "character": "Ari",
+                  "text": "Copy that, Ranger Tessa! Wait—Beck, look down at the damp sand right beside fence post four!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Deep uneven oval impressions paired with a strange sweeping wavy groove stretch cleanly up the wet beach straight toward a bright yellow 'PROTECTED NESTING ZONE' sign.",
+              "narration": "Climbing straight out of dark surf toward the roped sea-turtle dunes stretched a bizarre nocturnal trail—deep, oddly spaced oval prints alongside a rhythmic wavy groove dragged heavily across the wet sand!",
+              "dialogue": [
+                {
+                  "character": "Beck",
+                  "text": "Whoa... what on earth made those?! Too wide for boots, too weird for raccoon tracks—and heading straight at Nest Zone Four!"
+                },
+                {
+                  "character": "Ari",
+                  "text": "Don't step inside the boundary rope! Photograph the spacing with your field ruler right now while I radio Ranger Tessa!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Staying respectfully outside the wooden boundary rope, Beck kneels to capture sharp close-up photos beside a wooden scale ruler while Ari calls Ranger Tessa calmly on the park radio.",
+              "narration": "Staying carefully outside the protected perimeter, Beck laid a wooden scale ruler beside two intact impressions and photographed both the width and drag groove. Simultaneously, Ari radioed Ranger Tessa to report exact coordinates and request solar trail-camera logs.",
+              "dialogue": [
+                {
+                  "character": "Ari",
+                  "text": "Ranger Tessa, odd tracks and drag grooves leading to East Fence Four—we are staying outside the fence and requesting camera logs!"
+                },
+                {
+                  "character": "Ranger Tessa",
+                  "text": "Smart, disciplined reporting, Ari. Stay outside the dunes—bringing the camera card reader right down!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Vanished in the Surf",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Twenty minutes later, foamy incoming tide waves surge smoothly across the lower beach, completely erasing the lower seaward half of the mysterious prints before Ranger Tessa arrives.",
+              "narration": "As they waited beside the bluff, incoming morning tide crept higher faster than expected! Rolling white foam washed across the lower beach slope, wiping out the entire seaward half of the trail—leaving odd tracks appearing abruptly out of blank wet sand!",
+              "dialogue": [
+                {
+                  "character": "Beck",
+                  "text": "No way!! Half the trail just disappeared in surf! Without photos it looks like something floated onto the beach!"
+                },
+                {
+                  "character": "Ari",
+                  "text": "Good thing you got sharp scale photos BEFORE the waves climbed up!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Ranger Tessa jogs up carrying a rugged field tablet, zooming closely into Beck's high-resolution ruler photo outside the dune rope while Ari points at crisscross textures.",
+              "narration": "Ranger Tessa arrived and praised Beck's quick ruler documentation immediately! Zooming sharply into the clear close-up photo, all three noticed something astonishing—zero toes, zero boot tread, only faint heavy crisscross canvas weave pressed into sand!",
+              "dialogue": [
+                {
+                  "character": "Ranger Tessa",
+                  "text": "Zoom right in on Beck's photo—that isn't an animal pad or sneaker heel! That texture is heavy woven canvas!"
+                },
+                {
+                  "character": "Ari",
+                  "text": "Canvas weave?! Could someone have dragged heavy gear bags into the nesting zone in the dark?!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Ranger Tessa unlocks the nearby solar wildlife camera mounted on a tall cedar post and inserts its memory card into her rugged tablet as Ari and Beck lean close in suspense.",
+              "narration": "Hoping no poacher had touched the turtle nests overnight, Ranger Tessa unlocked the cedar-post motion camera overlooking East Fence Four, slipped its card into her tablet, and scrubbed backward through the pale green night-vision recordings.",
+              "dialogue": [
+                {
+                  "character": "Beck",
+                  "text": "Three-fifteen AM... motion trigger! Hit play!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Caught on Night Vision",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "On the glowing tablet screen, grainy green night-vision video reveals a heavy weighted orange lifeguard rescue tarp whipping through storm gusts, rolling end-over-end across wet sand like giant awkward footsteps.",
+              "narration": "All three gasped—and then burst into relieved laughter! At 3:15 AM, a heavy weighted rescue tarp blown loose from the harbor lifeguard rack had tumbled corner-over-corner up the beach in fierce gale gusts, stamping eerie oval grommet dents while its anchor rope carved that wavy groove!",
+              "dialogue": [
+                {
+                  "character": "Ari",
+                  "text": "It is a weighted lifeguard boat tarp! Every brass corner grommet stamped an oval dent while the trailing line carved that snake groove!"
+                },
+                {
+                  "character": "Ranger Tessa",
+                  "text": "Zero trespassers and zero tampered nests! Look where the wind wedged it on the final frame!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "On the final night-vision frames, the tangled bright orange tarp snags tightly against low sea-oat tufts just outside the outer wooden dune fence without crossing into any nest mound.",
+              "narration": "The camera clip proved the heavy tarp had caught securely against outer sea-oat grass right on the safe side of the fence without touching a single nest! Left tangled there, however, afternoon gusts could snap the fragile warning ropes.",
+              "dialogue": [
+                {
+                  "character": "Ranger Tessa",
+                  "text": "Great eye! Let's recover it cleanly from outside the fence before afternoon sea breezes whip back up."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Stepping carefully along the safe outer path, Ranger Tessa frees the heavy orange tarp from the fence stake while Ari and Beck help shake off sand and fold the rescue gear neatly.",
+              "narration": "Working neatly from outside the boundary rope, Ranger Tessa unhooked the storm-tossed tarp without disturbing one grain of nesting sand. Ari and Beck shook damp salt sand clear and rolled the rescue lines securely.",
+              "dialogue": [
+                {
+                  "character": "Beck",
+                  "text": "Harbor lifeguards are definitely going to be relieved getting their missing gear back!"
+                },
+                {
+                  "character": "Ari",
+                  "text": "And look—every single sea-turtle nest marker along the bluff stayed completely untouched!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Guardians of the Bluff",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "At the harbor lifeguard pavilion, Ari and Beck hand the neatly folded orange tarp back to a grateful lifeguard while Ranger Tessa logs the completed morning bluff inspection.",
+              "narration": "Returning the folded tarp to the harbor booth earned grateful cheers from the lifeguard squad, who immediately double-tied their storm rack! Meanwhile, Ranger Tessa logged Ari and Beck's crisp ruler photos into the reserve archive.",
+              "dialogue": [
+                {
+                  "character": "Ranger Tessa",
+                  "text": "Too many folks stomp straight across protected dunes chasing guesses—you stayed outside the line, documented evidence, and reported smartly!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Walking back along the elevated wooden boardwalk overlooking pristine sand dunes marked with intact orange nest flags, Ari and Beck look happily over the quiet reserve.",
+              "narration": "Strolling along the sunny wooden boardwalk overlooking intact sea-turtle nest flags waving in the sea breeze, Ari and Beck smiled. Protecting fragile places didn't require wild heroism—just steady attention and respect for boundaries.",
+              "dialogue": [
+                {
+                  "character": "Beck",
+                  "text": "Wild how a runaway boat tarp masqueraded as a midnight mystery until the camera spoke!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Ari tucks the printed tarp-track photo into his coastal volunteer logbook while seagulls wheel smoothly above sparkling blue low-tide surf.",
+              "narration": "Clipping Beck's scale photo inside their coastal volunteer logbook, Ari looked out across sparkling blue tide pools. Protecting wild habitats always started with careful observation and responsible reporting. Moral: Protecting a place starts with observation and responsible reporting.",
+              "dialogue": [
+                {
+                  "character": "Ari",
+                  "text": "Next storm survey, keep that scale ruler handy—tides never wait for slow clues!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "MYS-03",
+      "title": "The Greenhouse Key",
+      "age_group": "11-15",
+      "genre": "Mystery & Thriller",
+      "description": "Staying late after school to mist rare heirloom tomato seedlings before the science fair, twelve-year-olds Mira and Dev find the greenhouse key vanished—while creepy metallic rattling echoes inside the dark glass room. Choosing calm safety over risky solo searching, they retrace clues with the caretaker.",
+      "characters": [
+        {
+          "name": "Mira",
+          "role": "Main protagonist",
+          "description": "A clear-headed twelve-year-old who chooses personal safety and calm fact-checking when something feels off after hours."
+        },
+        {
+          "name": "Dev",
+          "role": "Supporting character",
+          "description": "Mira's inventive science-fair partner who learns not to take risky shortcuts in empty buildings."
+        },
+        {
+          "name": "Mr. Flores",
+          "role": "Supporting character",
+          "description": "The school's friendly evening caretaker who oversees the science corridor and greenhouse locks."
+        }
+      ],
+      "moral": "When something feels unsafe, seek a trusted adult and check facts calmly.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "After Closing Time",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "In a quiet dusk-lit middle-school courtyard outside a fogged glass greenhouse, Mira and Dev carry full plastic watering cans while staring puzzled at an empty brass hook on the key board.",
+              "narration": "Purple twilight settled quietly over Oakridge Middle School as Mira and Dev stayed late with teacher permission to mist their heirloom tomato seedlings before Friday's science fair. Reaching the courtyard greenhouse door, however, Mira stopped abruptly beside an empty brass key peg.",
+              "dialogue": [
+                {
+                  "character": "Mira",
+                  "text": "Wait... the greenhouse brass key is gone from the pegboard! Didn't Mr. Flores hang it back after fourth period?"
+                },
+                {
+                  "character": "Dev",
+                  "text": "Look at the clipboard—someone signed '4:15 PM' on the log, yet nobody signed the key back in!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Peering anxiously through misted glass panes, Mira and Dev spot their rare science-fair seedling tray sitting on the far inner bench while the brass padlock holds the door sealed.",
+              "narration": "Through fogged windowpanes, their fragile experimental seedling tray sat drying beneath warm lights inside! Without that brass key, they couldn't water the sprouts—and worse, nobody knew who had walked away with the lock key after hours.",
+              "dialogue": [
+                {
+                  "character": "Dev",
+                  "text": "If those sprouts dry out overnight before judging, two months of soil testing vanish! Who took the key?!"
+                },
+                {
+                  "character": "Mira",
+                  "text": "Let's stay inside the lit science corridor and retrace Mr. Flores's afternoon route calmly—maybe he set it down by the supply sink."
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Inside the brightly lit tiled science corridor, Mira examines the neat cursive handwriting on the sign-out board while Dev checks damp canvas gardening aprons hanging beside the hose rack.",
+              "narration": "Staying safely inside the bright main hallway, Mira noticed the 4:15 cursive entry matched Mr. Flores's neat handwriting—meaning no stranger had signed it out! Beside the hose rack hung damp watering aprons from afternoon garden club.",
+              "dialogue": [
+                {
+                  "character": "Mira",
+                  "text": "Good fact: that 4:15 check-in is Mr. Flores's own handwriting, not an outsider's."
+                },
+                {
+                  "character": "Dev",
+                  "text": "Shh—freeze! Did something just rattle sharply inside the dark greenhouse behind us?!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Rattles in the Glass",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Through the shadowy courtyard glass, metallic CLATTER-RATTLE echoes crisply from the high ceiling corner while broad tropical leaves sway visibly in dim blue twilight.",
+              "narration": "CLATTER-RATTLE! Standing by the courtyard exit door, both kids froze as sharp metallic tapping sounded straight out of the darkened greenhouse—and broad plant leaves rustled ominously along the back bench!",
+              "dialogue": [
+                {
+                  "character": "Dev",
+                  "text": "Whoa—something IS moving around inside the locked greenhouse! Look, that side skylight latch looks unhooked... should I squeeze through and check?"
+                },
+                {
+                  "character": "Mira",
+                  "text": "NO WAY, Dev! Think! If someone or something is actually inside a locked dark school room after hours, climbing in alone is unsafe!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Mira pulls Dev firmly back inside the bright main corridor lights and keeps clear sightlines toward the front office stairs rather than creeping around the dark courtyard wall.",
+              "narration": "For a brief second, saving his tomato sprouts tempted Dev to sneak around the dark side windows alone. Yet Mira held firm: wandering into darkened rooms when something felt unsafe was how bad accidents happened. They stepped straight into bright hallway lights.",
+              "dialogue": [
+                {
+                  "character": "Mira",
+                  "text": "Rule one whenever something feels off: stay in bright lights, don't trap yourself alone, and call Mr. Flores right now!"
+                },
+                {
+                  "character": "Dev",
+                  "text": "You are totally right. Saving sprouts isn't worth taking a risky stunt. Let's use the hall intercom!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Under bright hallway lamps beside the science wing wall intercom, Mira presses the caretaker call button calmly and reports every clear detail as Mr. Flores answers immediately.",
+              "narration": "From the brightly lit hallway intercom, Mira spoke calmly and clearly without panicking—giving Mr. Flores exact facts: missing greenhouse key, rustling noise inside, and where both kids were waiting safely by the science stairs.",
+              "dialogue": [
+                {
+                  "character": "Mira",
+                  "text": "Mr. Flores, this is Mira and Dev by the science stairs. The greenhouse key is missing from the board, and we heard rattling inside."
+                },
+                {
+                  "character": "Mr. Flores",
+                  "text": "Smart job staying right there in the lit hall, kids! Heading over from the gym with my flashlight right now."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Facts in Full Light",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Caretaker Mr. Flores jogs calmly down the bright hallway carrying a heavy flashlight and master key ring, chuckling warmly as he checks inside his canvas watering apron pocket.",
+              "narration": "Two minutes later, Mr. Flores arrived briskly down the corridor. Patting his heavy canvas watering apron first, he grinned widely and pulled out the missing brass greenhouse key tangled inside a folded hand towel!",
+              "dialogue": [
+                {
+                  "character": "Mr. Flores",
+                  "text": "Aha—culprit number one found! I dropped the greenhouse key into my apron pocket while coiling hoses at four-fifteen!"
+                },
+                {
+                  "character": "Dev",
+                  "text": "Phew! Okay, mystery solved on the key... yet what on earth was rattling around in the dark?!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Keeping Mira and Dev safely behind him at the open doorway as bright overhead grow lights snap on, Mr. Flores aims his flashlight up at a tin roof exhaust vent flapping loudly in evening wind.",
+              "narration": "Keeping both students safely behind him at the open doorway, Mr. Flores unlocked the padlock and switched on the blazing overhead grow lamps. Instantly, the eerie intruder appeared: an automatic tin roof louver flapping noisily each time evening wind pushed against a stuck dry twig!",
+              "dialogue": [
+                {
+                  "character": "Mr. Flores",
+                  "text": "Look up by the rafters! That metal exhaust flap jammed on a dry maple twig at closing, rattling the hanging fern leaves underneath!"
+                },
+                {
+                  "character": "Mira",
+                  "text": "A jammed vent louver and an apron key! Everything felt creepy in dark shadows, yet facts made complete sense in bright light!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Standing safely on a step stool, Mr. Flores plucks the dry twig cleanly from the tin exhaust louver while Mira and Dev happily water their thirsty heirloom tomato sprouts.",
+              "narration": "Mr. Flores cleared the stubborn twig cleanly from the roof louver, silencing the metallic clatter immediately! Breathing huge sighs of relief, Mira and Dev misted their rare heirloom tomato seedlings right in time before the soil dried out.",
+              "dialogue": [
+                {
+                  "character": "Dev",
+                  "text": "Seedlings soaked and thriving! Thank you for checking it safely with us, Mr. Flores!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Calm Choices",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Mr. Flores clips a bright neon-yellow coiled wrist lanyard securely onto the brass greenhouse key and hangs it neatly back onto its courtyard pegboard.",
+              "narration": "Before locking up for the evening, Mr. Flores clipped a bright neon-yellow wrist lanyard onto the brass key so it could never vanish invisibly into a pocket again.",
+              "dialogue": [
+                {
+                  "character": "Mr. Flores",
+                  "text": "Even though it was only a jammed vent tonight, you handled it like pros—never climb alone into a dark locked room!"
+                },
+                {
+                  "character": "Dev",
+                  "text": "Definitely glad Mira talked me out of squeezing through that skylight!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "At Friday's bustling science fair inside the bright school gym, Mira and Dev beam beside lush green tomato seedlings displaying crisp moisture charts.",
+              "narration": "At Friday's school science fair, their healthy heirloom tomato seedlings stood tall and vibrant beside neat daily moisture graphs—earning enthusiastic praise from judges for thorough record-keeping.",
+              "dialogue": [
+                {
+                  "character": "Mira",
+                  "text": "Healthy sprouts, clean data—and zero risky stunts!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Walking cheerfully out of school into sunny afternoon light, Mira and Dev smile across at the gleaming glass greenhouse peacefully reflecting blue sky.",
+              "narration": "Glancing back at the sunlit glass greenhouse on their way home, Dev grinned at Mira. Whenever a situation felt eerie or unsafe, seeking a trusted adult and checking facts calmly was always the smartest decision. Moral: When something feels unsafe, seek a trusted adult and check facts calmly.",
+              "dialogue": [
+                {
+                  "character": "Dev",
+                  "text": "Next time something rattles after hours, straight to lit halls and straight to an adult!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

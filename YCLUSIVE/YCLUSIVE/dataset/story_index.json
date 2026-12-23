@@ -1,0 +1,434 @@
+[
+  {
+    "story_id": "PET-01",
+    "title": "Puddle's Umbrella",
+    "age_group": "3-5",
+    "genre": "Animal & Pets",
+    "file_path": "dataset/age_3_5/animal_pets.json",
+    "moral": "Patience helps a pet feel safe."
+  },
+  {
+    "story_id": "PET-02",
+    "title": "A Home for Button",
+    "age_group": "3-5",
+    "genre": "Animal & Pets",
+    "file_path": "dataset/age_3_5/animal_pets.json",
+    "moral": "Gentle care means learning what a small animal needs."
+  },
+  {
+    "story_id": "PET-03",
+    "title": "The Cat Who Chose the Box",
+    "age_group": "3-5",
+    "genre": "Animal & Pets",
+    "file_path": "dataset/age_3_5/animal_pets.json",
+    "moral": "Respecting an animal's comfort is a kind way to care."
+  },
+  {
+    "story_id": "HAB-01",
+    "title": "Milo's Morning Map",
+    "age_group": "3-5",
+    "genre": "Good Habits",
+    "file_path": "dataset/age_3_5/good_habits.json",
+    "moral": "A small routine can make a busy morning calm."
+  },
+  {
+    "story_id": "HAB-02",
+    "title": "The Bubble Bridge",
+    "age_group": "3-5",
+    "genre": "Good Habits",
+    "file_path": "dataset/age_3_5/good_habits.json",
+    "moral": "Clean hands help keep playtime healthy."
+  },
+  {
+    "story_id": "HAB-03",
+    "title": "The Quiet Toothbrush Band",
+    "age_group": "3-5",
+    "genre": "Good Habits",
+    "file_path": "dataset/age_3_5/good_habits.json",
+    "moral": "Taking care of yourself can be part of a happy routine."
+  },
+  {
+    "story_id": "KIN-01",
+    "title": "The Red Crayon Share",
+    "age_group": "3-5",
+    "genre": "Kindness",
+    "file_path": "dataset/age_3_5/kindness.json",
+    "moral": "Sharing and taking turns make room for everyone's ideas."
+  },
+  {
+    "story_id": "KIN-02",
+    "title": "A Seat for Sol",
+    "age_group": "3-5",
+    "genre": "Kindness",
+    "file_path": "dataset/age_3_5/kindness.json",
+    "moral": "Noticing someone else's need can begin a friendship."
+  },
+  {
+    "story_id": "KIN-03",
+    "title": "The Tower Together",
+    "age_group": "3-5",
+    "genre": "Kindness",
+    "file_path": "dataset/age_3_5/kindness.json",
+    "moral": "Including others can make a good idea even better."
+  },
+  {
+    "story_id": "FAI-01",
+    "title": "The Lantern at the Window",
+    "age_group": "3-5",
+    "genre": "Faith",
+    "file_path": "dataset/age_3_5/faith.json",
+    "moral": "Faith can give hope and courage when plans change."
+  },
+  {
+    "story_id": "FAI-02",
+    "title": "A Seed and a Promise",
+    "age_group": "3-5",
+    "genre": "Faith",
+    "file_path": "dataset/age_3_5/faith.json",
+    "moral": "Some good things need trust, care, and time."
+  },
+  {
+    "story_id": "FAI-03",
+    "title": "The Bridge of Quiet Prayers",
+    "age_group": "3-5",
+    "genre": "Faith",
+    "file_path": "dataset/age_3_5/faith.json",
+    "moral": "Faith can steady us as we take a brave next step."
+  },
+  {
+    "story_id": "FRI-01",
+    "title": "The Kite with Two Tails",
+    "age_group": "3-5",
+    "genre": "Friendship",
+    "file_path": "dataset/age_3_5/friendship.json",
+    "moral": "Friends can solve disagreements by listening and trying ideas together."
+  },
+  {
+    "story_id": "FRI-02",
+    "title": "The Clubhouse Welcome",
+    "age_group": "3-5",
+    "genre": "Friendship",
+    "file_path": "dataset/age_3_5/friendship.json",
+    "moral": "A welcoming friend makes belonging easier."
+  },
+  {
+    "story_id": "FRI-03",
+    "title": "The Missing Marble",
+    "age_group": "3-5",
+    "genre": "Friendship",
+    "file_path": "dataset/age_3_5/friendship.json",
+    "moral": "Friendship matters more than winning a turn."
+  },
+  {
+    "story_id": "HON-01",
+    "title": "The Painty Paw Print",
+    "age_group": "3-5",
+    "genre": "Honesty",
+    "file_path": "dataset/age_3_5/honesty.json",
+    "moral": "Telling the truth lets people fix a mistake together."
+  },
+  {
+    "story_id": "HON-02",
+    "title": "One Cookie Left",
+    "age_group": "3-5",
+    "genre": "Honesty",
+    "file_path": "dataset/age_3_5/honesty.json",
+    "moral": "Honesty and a sincere apology can rebuild trust."
+  },
+  {
+    "story_id": "HON-03",
+    "title": "The Library Book in the Rain",
+    "age_group": "3-5",
+    "genre": "Honesty",
+    "file_path": "dataset/age_3_5/honesty.json",
+    "moral": "Being truthful helps others respond fairly and kindly."
+  },
+  {
+    "story_id": "ANA-01",
+    "title": "The Otter's Moonlit Shortcut",
+    "age_group": "6-10",
+    "genre": "Animal Adventures",
+    "file_path": "dataset/age_6_10/animal_adventures.json",
+    "moral": "Good adventures rely on different strengths and careful choices."
+  },
+  {
+    "story_id": "ANA-02",
+    "title": "Tala and the Mountain Bees",
+    "age_group": "6-10",
+    "genre": "Animal Adventures",
+    "file_path": "dataset/age_6_10/animal_adventures.json",
+    "moral": "Protecting wildlife begins with noticing and respecting its needs."
+  },
+  {
+    "story_id": "ANA-03",
+    "title": "The Foxes of Lantern Marsh",
+    "age_group": "6-10",
+    "genre": "Animal Adventures",
+    "file_path": "dataset/age_6_10/animal_adventures.json",
+    "moral": "Courage works best when it stays alert and cares for others."
+  },
+  {
+    "story_id": "FAN-01",
+    "title": "The Library Door in the Oak",
+    "age_group": "6-10",
+    "genre": "Fantasy",
+    "file_path": "dataset/age_6_10/fantasy.json",
+    "moral": "Stories grow brighter when people share them."
+  },
+  {
+    "story_id": "FAN-02",
+    "title": "The Clockwork Dragon's Nap",
+    "age_group": "6-10",
+    "genre": "Fantasy",
+    "file_path": "dataset/age_6_10/fantasy.json",
+    "moral": "Patience and listening can solve problems that force cannot."
+  },
+  {
+    "story_id": "FAN-03",
+    "title": "The River That Forgot Its Name",
+    "age_group": "6-10",
+    "genre": "Fantasy",
+    "file_path": "dataset/age_6_10/fantasy.json",
+    "moral": "A community's memories can help restore what one voice cannot."
+  },
+  {
+    "story_id": "SUP-01",
+    "title": "Captain Compass and the Crosswalk",
+    "age_group": "6-10",
+    "genre": "Superhero",
+    "file_path": "dataset/age_6_10/superhero.json",
+    "moral": "A hero uses judgment, teamwork, and care for everyone's safety."
+  },
+  {
+    "story_id": "SUP-02",
+    "title": "The Echo Shield",
+    "age_group": "6-10",
+    "genre": "Superhero",
+    "file_path": "dataset/age_6_10/superhero.json",
+    "moral": "Power is most useful when it is controlled and shared."
+  },
+  {
+    "story_id": "SUP-03",
+    "title": "The Night of a Thousand Kites",
+    "age_group": "6-10",
+    "genre": "Superhero",
+    "file_path": "dataset/age_6_10/superhero.json",
+    "moral": "Helping safely can mean slowing down and asking for support."
+  },
+  {
+    "story_id": "HIS-01",
+    "title": "The Scribe's Hidden Route",
+    "age_group": "6-10",
+    "genre": "Historical Adventure",
+    "file_path": "dataset/age_6_10/historical_adventure.json",
+    "moral": "Good records combine careful observation with local experience."
+  },
+  {
+    "story_id": "HIS-02",
+    "title": "The Bellmaker's Apprentice",
+    "age_group": "6-10",
+    "genre": "Historical Adventure",
+    "file_path": "dataset/age_6_10/historical_adventure.json",
+    "moral": "Ingenuity can help a community while a lasting repair is made."
+  },
+  {
+    "story_id": "HIS-03",
+    "title": "The Courtyard Cipher",
+    "age_group": "6-10",
+    "genre": "Historical Adventure",
+    "file_path": "dataset/age_6_10/historical_adventure.json",
+    "moral": "Patient scholarship and verification preserve knowledge."
+  },
+  {
+    "story_id": "INS-01",
+    "title": "The Last Lap at Dawn",
+    "age_group": "6-10",
+    "genre": "Inspirational",
+    "file_path": "dataset/age_6_10/inspirational.json",
+    "moral": "Progress is measured by the effort and growth you can sustain."
+  },
+  {
+    "story_id": "INS-02",
+    "title": "A Thousand Small Notes",
+    "age_group": "6-10",
+    "genre": "Inspirational",
+    "file_path": "dataset/age_6_10/inspirational.json",
+    "moral": "Steady practice builds skill, and mistakes do not erase progress."
+  },
+  {
+    "story_id": "INS-03",
+    "title": "The Bridge Builders' Club",
+    "age_group": "6-10",
+    "genre": "Inspirational",
+    "file_path": "dataset/age_6_10/inspirational.json",
+    "moral": "Curiosity, revision, and teamwork turn setbacks into learning."
+  },
+  {
+    "story_id": "SCI-01",
+    "title": "Signal from the Green Moon",
+    "age_group": "6-10",
+    "genre": "Science Fiction",
+    "file_path": "dataset/age_6_10/science_fiction.json",
+    "moral": "Evidence and careful revision are stronger than a thrilling guess."
+  },
+  {
+    "story_id": "SCI-02",
+    "title": "The Library of Lost Satellites",
+    "age_group": "6-10",
+    "genre": "Science Fiction",
+    "file_path": "dataset/age_6_10/science_fiction.json",
+    "moral": "Check your information and cooperate when the stakes are high."
+  },
+  {
+    "story_id": "SCI-03",
+    "title": "A Garden on Europa",
+    "age_group": "6-10",
+    "genre": "Science Fiction",
+    "file_path": "dataset/age_6_10/science_fiction.json",
+    "moral": "Resilient experiments learn from failure and protect what matters."
+  },
+  {
+    "story_id": "F13-01",
+    "title": "The Playlist Between Us",
+    "age_group": "11-15",
+    "genre": "Friendship",
+    "file_path": "dataset/age_11_15/friendship.json",
+    "moral": "Curiosity about a friend's reasons can repair a careless moment."
+  },
+  {
+    "story_id": "F13-02",
+    "title": "The Empty Seat at Lunch",
+    "age_group": "11-15",
+    "genre": "Friendship",
+    "file_path": "dataset/age_11_15/friendship.json",
+    "moral": "Respectful friendship makes room for changing interests and boundaries."
+  },
+  {
+    "story_id": "F13-03",
+    "title": "The Paper Crane Pact",
+    "age_group": "11-15",
+    "genre": "Friendship",
+    "file_path": "dataset/age_11_15/friendship.json",
+    "moral": "A friendship can hold disagreement when both people act with respect."
+  },
+  {
+    "story_id": "MYS-01",
+    "title": "The Clocktower's Second Chime",
+    "age_group": "11-15",
+    "genre": "Mystery & Thriller",
+    "file_path": "dataset/age_11_15/mystery_thriller.json",
+    "moral": "A mystery deserves evidence before fear decides the answer."
+  },
+  {
+    "story_id": "MYS-02",
+    "title": "Footprints at Low Tide",
+    "age_group": "11-15",
+    "genre": "Mystery & Thriller",
+    "file_path": "dataset/age_11_15/mystery_thriller.json",
+    "moral": "Protecting a place starts with observation and responsible reporting."
+  },
+  {
+    "story_id": "MYS-03",
+    "title": "The Greenhouse Key",
+    "age_group": "11-15",
+    "genre": "Mystery & Thriller",
+    "file_path": "dataset/age_11_15/mystery_thriller.json",
+    "moral": "When something feels unsafe, seek a trusted adult and check facts calmly."
+  },
+  {
+    "story_id": "SPO-01",
+    "title": "The Quiet Point",
+    "age_group": "11-15",
+    "genre": "Sports",
+    "file_path": "dataset/age_11_15/sports.json",
+    "moral": "Communication is a team skill that improves through honest review."
+  },
+  {
+    "story_id": "SPO-02",
+    "title": "The River Road Relay",
+    "age_group": "11-15",
+    "genre": "Sports",
+    "file_path": "dataset/age_11_15/sports.json",
+    "moral": "Team success depends on preparation, trust, and responsibility."
+  },
+  {
+    "story_id": "SPO-03",
+    "title": "The Rebound Plan",
+    "age_group": "11-15",
+    "genre": "Sports",
+    "file_path": "dataset/age_11_15/sports.json",
+    "moral": "Smart practice and safety help a team adapt to a challenge."
+  },
+  {
+    "story_id": "MYT-01",
+    "title": "Athena's Unfinished Owl",
+    "age_group": "11-15",
+    "genre": "Ancient Myths",
+    "file_path": "dataset/age_11_15/ancient_myths.json",
+    "moral": "Wisdom can face uncertainty with skill, honesty, and courage."
+  },
+  {
+    "story_id": "MYT-02",
+    "title": "The Thread Beneath the Labyrinth",
+    "age_group": "11-15",
+    "genre": "Ancient Myths",
+    "file_path": "dataset/age_11_15/ancient_myths.json",
+    "moral": "Courage is strongest when paired with a plan and a way home."
+  },
+  {
+    "story_id": "MYT-03",
+    "title": "Persephone's Winter Garden",
+    "age_group": "11-15",
+    "genre": "Ancient Myths",
+    "file_path": "dataset/age_11_15/ancient_myths.json",
+    "moral": "Care includes knowing when to protect and when to allow rest."
+  },
+  {
+    "story_id": "EPI-01",
+    "title": "The Last Beacon of Vey",
+    "age_group": "11-15",
+    "genre": "Epic Adventures",
+    "file_path": "dataset/age_11_15/epic_adventures.json",
+    "moral": "An epic promise matters most when it serves the people it was made for."
+  },
+  {
+    "story_id": "EPI-02",
+    "title": "The Cartographers of the Drowned Road",
+    "age_group": "11-15",
+    "genre": "Epic Adventures",
+    "file_path": "dataset/age_11_15/epic_adventures.json",
+    "moral": "Shared knowledge and clear signals make difficult crossings possible."
+  },
+  {
+    "story_id": "EPI-03",
+    "title": "The Ember Crown's Choice",
+    "age_group": "11-15",
+    "genre": "Epic Adventures",
+    "file_path": "dataset/age_11_15/epic_adventures.json",
+    "moral": "Power deserves accountability to everyone affected by its use."
+  },
+  {
+    "story_id": "LEG-01",
+    "title": "The Shield of Boudica's Grove",
+    "age_group": "11-15",
+    "genre": "Legendary Heroes",
+    "file_path": "dataset/age_11_15/legendary_heroes.json",
+    "moral": "Bravery includes verifying danger and protecting people from panic."
+  },
+  {
+    "story_id": "LEG-02",
+    "title": "The Bow of Atalanta",
+    "age_group": "11-15",
+    "genre": "Legendary Heroes",
+    "file_path": "dataset/age_11_15/legendary_heroes.json",
+    "moral": "True achievement respects fairness as well as talent."
+  },
+  {
+    "story_id": "LEG-03",
+    "title": "The Oar of Sinbad's Crew",
+    "age_group": "11-15",
+    "genre": "Legendary Heroes",
+    "file_path": "dataset/age_11_15/legendary_heroes.json",
+    "moral": "Leadership listens to expertise and adapts when evidence changes."
+  }
+]

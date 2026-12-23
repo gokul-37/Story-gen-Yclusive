@@ -1,0 +1,671 @@
+{
+  "age_group": "6-10",
+  "genre": "Superhero",
+  "stories": [
+    {
+      "story_id": "SUP-01",
+      "title": "Captain Compass and the Crosswalk",
+      "age_group": "6-10",
+      "genre": "Superhero",
+      "description": "Wearing her homemade tin-foil compass badge, Mara sets out on her first neighborhood patrol as Captain Compass with her friend Timo. When a broken crosswalk signal strands families at a busy intersection—and Mara's dramatic cape snag slows her down—she learns true heroes rely on calm judgment and teamwork.",
+      "characters": [
+        {
+          "name": "Mara",
+          "role": "Main protagonist",
+          "description": "An imaginative eight-year-old wearing a cardboard compass badge and blue cape who learns what real community heroism looks like."
+        },
+        {
+          "name": "Timo",
+          "role": "Supporting character",
+          "description": "Mara's observant best friend and sidekick on a kick scooter who watches out for practical details."
+        },
+        {
+          "name": "Officer Clara",
+          "role": "Supporting character",
+          "description": "The calm neighborhood crossing guard in a bright neon vest who directs traffic safely near Brightside School."
+        }
+      ],
+      "moral": "A hero uses judgment, teamwork, and care for everyone's safety.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Patrol in Brightside",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Along sunlit Brightside Avenue, Mara strikes a confident pose wearing bright blue rain boots, a fluttering towel cape, and a foil-wrapped compass badge pinned neatly to her jacket while Timo leans grinning on his kick scooter.",
+              "narration": "Afternoon sunshine glinted off Mara's handmade tin-foil compass badge as she adjusted her blue cape beside the bakery corner. Today marked her very first official Brightside patrol as Captain Compass, with trusty Sidekick Timo scouting smoothly beside her on his scooter.",
+              "dialogue": [
+                {
+                  "character": "Mara",
+                  "text": "Stay sharp, Sidekick Timo! Captain Compass is scanning every block for citizens in need!"
+                },
+                {
+                  "character": "Timo",
+                  "text": "Copy that, Captain! Although so far the only emergency on Oak Street is a squirrel stealing two acorns."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Half a block ahead at busy Elm Avenue, the electronic pedestrian walk-signal box hangs completely dark while impatient cars roll unevenly past hesitant parents holding strollers and school backpacks at the curb.",
+              "narration": "Moments later, rounding Elm Avenue, both kids spotted real trouble! The busy corner crosswalk signal had gone completely dead. Confused drivers rolled awkwardly past the white lines while parents with heavy strollers and after-school walkers hesitated nervously on the curb.",
+              "dialogue": [
+                {
+                  "character": "Timo",
+                  "text": "Whoa, look at Elm Avenue! The walk signal went pitch blank, and cars aren't stopping together!"
+                },
+                {
+                  "character": "Mara",
+                  "text": "Families can't tell when it is safe to step off! This needs Captain Compass right away!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Mara pulls a spiral pocket notebook from her utility belt to jot down the broken light details while pointing briskly toward Maple Corner one block away, where Crossing Guard Officer Clara wears her reflective vest.",
+              "narration": "Mara started to sprint straight toward the curb—then stopped herself wisely. Jumping into live car lanes without gear would put everyone in danger! Quickly sketching which corner light failed, she sent Timo zooming down the block to summon Officer Clara.",
+              "dialogue": [
+                {
+                  "character": "Mara",
+                  "text": "Running into traffic wouldn't be brave—it would be reckless! Timo, scoot down to Officer Clara at Maple Corner!"
+                },
+                {
+                  "character": "Timo",
+                  "text": "On my way, Captain! Keep everyone safe back on the sidewalk!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Cape Snag",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Trying to hop dramatically onto a corner stone planter so waiting walkers can see her, Mara swings past a wrought-iron fence—and her blue towel cape snags tight onto a curved gate latch, yanking her backward.",
+              "narration": "Eager to announce help like a comic-book hero, Mara leaped toward a tall stone planter beside the curb so everyone could hear her clearly. Rip-tug! Her fluttering blue cape caught hard on a metal fence latch, spinning her straight back onto the grass!",
+              "dialogue": [
+                {
+                  "character": "Mara",
+                  "text": "Ack! My superhero cape got caught on the garden fence! Definitely NOT my smoothest landing!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Unsnapping her cape quickly with flushed cheeks, Mara sees a young bicyclist coasting up to the dark crosswalk just as a wide delivery van slows abruptly around the corner.",
+              "narration": "Mara unclipped the snagged towel cape at once, her cheeks burning with embarrassment. Meanwhile, three more kids and a helmeted cyclist rolled up toward the broken corner, squinting at the dark signal pole just as a tall delivery van approached.",
+              "dialogue": [
+                {
+                  "character": "Mara",
+                  "text": "Forget fancy stunts—people need clear, calm help! Excuse me, please wait back behind the lamp post—the signal is broken!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Down the sunny sidewalk jogs Officer Clara in her bright neon reflective vest carrying a big red STOP paddle sign, with Timo scooting swiftly right at her heels.",
+              "narration": "Seconds later, Officer Clara arrived at a swift, calm jog wearing her glowing neon vest and holding her octagonal STOP sign high, with Timo trailing proudly right behind her! Seeing a trained crossing guard brought instant relief to the crowded corner.",
+              "dialogue": [
+                {
+                  "character": "Timo",
+                  "text": "Officer Clara is here, Mara! I told her the exact intersection and which button died!"
+                },
+                {
+                  "character": "Officer Clara",
+                  "text": "Smart, clear reporting, you two! Let's keep everyone safe back from the curb while I call maintenance and handle traffic!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Teamwork at the Curb",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Officer Clara steps boldly onto the white crosswalk stripes raising her bright red STOP sign high so drivers brake smoothly, while Mara and Timo wave waiting walkers toward the working crosswalk signal one short block north.",
+              "narration": "Officer Clara radioed city electrical repair immediately, then stepped cleanly into the street with her tall STOP paddle raised so cars braked safely. Turning to Mara and Timo, she gave them an important helper job back safely on the sidewalk.",
+              "dialogue": [
+                {
+                  "character": "Officer Clara",
+                  "text": "Captain Compass, can you and Timo guide arriving walkers up to the working green light at Maple Corner?"
+                },
+                {
+                  "character": "Mara",
+                  "text": "Yes, ma'am! Everyone follow me one short block north—safe working crosswalk right ahead!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Timo sets two bright orange practice cones from his scooter bag along the sidewalk apron to mark a clear waiting boundary while Mara carries a neighbor's heavy grocery bag smoothly past the corner.",
+              "narration": "Working calmly side by side, Timo lined bright orange soccer cones from his gym sack along the curb edge so hurried kids stayed back from rolling tires, while Mara walked calmly beside an older neighbor carrying two heavy bread sacks.",
+              "dialogue": [
+                {
+                  "character": "Timo",
+                  "text": "Orange cones mean safe waiting zone! Nobody steps off until Officer Clara waves!"
+                },
+                {
+                  "character": "Mara",
+                  "text": "Funny how calm guiding helps way more people than dramatic jumps ever did!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "A city utility bucket van with flashing amber roof beacons pulls safely alongside the corner as two technicians in hardhats open the gray metal signal controller box with screwdrivers.",
+              "narration": "Within ten minutes, a city utility truck rolled up with flashing amber beacons. Technicians opened the gray signal box at the base of the pole and traced a tripped breaker switch—all while families crossed smoothly without a single close call.",
+              "dialogue": [
+                {
+                  "character": "Officer Clara",
+                  "text": "Because you noticed the exact dead pole and called help early, the crew arrived before peak school rush!"
+                },
+                {
+                  "character": "Mara",
+                  "text": "Score one for Captain Compass's trusty notebook!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "A True Compass",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Click! The bright white glowing pedestrian 'WALK' figure lights cleanly back up across Elm Avenue as Officer Clara gives Mara and Timo a warm thumbs-up from the curb.",
+              "narration": "Click! The bright white pedestrian walk icon flashed steadily back to life across Elm Avenue! Waiting families cheered softly, and Officer Clara stepped back onto the sidewalk grinning broadly at her two junior helpers.",
+              "dialogue": [
+                {
+                  "character": "Timo",
+                  "text": "Signal restored! Look how smooth every lane flows now!"
+                },
+                {
+                  "character": "Officer Clara",
+                  "text": "You didn't try to take dangerous risks alone—you kept calm, tracked the facts, and teamed up for everyone's safety."
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Officer Clara sticks gleaming gold-and-silver reflective safety star stickers right onto Mara's tin-foil compass badge and Timo's blue scooter helmet.",
+              "narration": "Before returning to her afternoon post, Officer Clara presented both friends with shiny reflective safety stars. Mara folded her snagged cape neatly inside her pocket—realizing true superheroes didn't need capes to protect their street.",
+              "dialogue": [
+                {
+                  "character": "Mara",
+                  "text": "Whoa, real reflective patrol stars! Thank you, Officer Clara!"
+                },
+                {
+                  "character": "Timo",
+                  "text": "Way cooler than getting stuck on a garden fence!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Mara and Timo walk home happily down sunlit Brightside Avenue beside the gleaming restored crosswalk as golden late-afternoon shadows stretch across the pavement.",
+              "narration": "Walking home beneath warm late-afternoon leaves, Mara tapped her glowing compass badge proudly. Being a real hero wasn't about flying solo or chasing applause—it meant using sharp judgment, teamwork, and genuine care for everyone's safety. Moral: A hero uses judgment, teamwork, and care for everyone's safety.",
+              "dialogue": [
+                {
+                  "character": "Mara",
+                  "text": "Good judgment and teamwork always point true north, Sidekick Timo!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "SUP-02",
+      "title": "The Echo Shield",
+      "age_group": "6-10",
+      "genre": "Superhero",
+      "description": "Young hillside inventor Jun builds a copper gauntlet that turns echoes into a glowing protective sound barrier, guided by his pocket helper Echo. When a sudden rockslide blocks a popular mountain hiking trail—and Jun's booming warning drowns out Ranger Maya's voice—he learns power works best when controlled and shared.",
+      "characters": [
+        {
+          "name": "Jun",
+          "role": "Main protagonist",
+          "description": "An inventive eight-year-old hero wearing a copper-coiled sound gauntlet who learns disciplined control over big gadgets."
+        },
+        {
+          "name": "Echo",
+          "role": "Supporting character",
+          "description": "Jun's chirpy holographic AI companion built into his wrist gauntlet that monitors vibrations and acoustic waves."
+        },
+        {
+          "name": "Ranger Maya",
+          "role": "Supporting character",
+          "description": "A calm, experienced park ranger on Ridgecrest Trail who knows safe alternate mountain routes."
+        }
+      ],
+      "moral": "Power is most useful when it is controlled and shared.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Sound Waves on the Ridge",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "On a sunny rocky overlook above a pine-dotted hillside town, Jun claps his hands together while his copper-coiled wrist gauntlet projects shimmering blue circular sound-wave shields in midair.",
+              "narration": "Above the steep rocky valley of Ridgecrest, eight-year-old inventor Jun tested his newest breakthrough: a copper wrist gauntlet that captured crisp mountain echoes and spun them into glowing blue protective sound shields around his forearm.",
+              "dialogue": [
+                {
+                  "character": "Jun",
+                  "text": "Look at that crystal-clear resonance arc, Echo! Zero wobble and strong bounce!"
+                },
+                {
+                  "character": "Echo",
+                  "text": "Bleep-chirp! Acoustic shield holding steady at forty percent output, Inventor Jun!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Up along the winding upper canyon switchback, loose gray boulders and rattling shale roar down across the wooden hiking trail sign, blocking the steep path in swirling dust.",
+              "narration": "Suddenly, a deep rumble shook the pine overlook! Loose shale and jagged gray boulders tumbled rapidly down the upper canyon cliff—burying the main switchback trail right before afternoon hikers started descending from Lookout Peak!",
+              "dialogue": [
+                {
+                  "character": "Echo",
+                  "text": "Alert! Heavy seismic rumble on Upper Switchback! Trail blocked by fallen boulders!"
+                },
+                {
+                  "character": "Jun",
+                  "text": "Oh no! Hikers are still coming down from the summit—they won't see the drop around that blind bend!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Jun sprints partway up the safe grassy lower meadow, kneeling solidly on granite while Echo projects bright yellow sonar rings up the cliff to scan for remaining loose gravel.",
+              "narration": "Staying clear of falling stones, Jun ran onto a solid grassy spur below the slide. Echo bounced gentle yellow sonar pings against the upper slope, mapping unstable ledges so Jun could project a warning pulse up the canyon.",
+              "dialogue": [
+                {
+                  "character": "Jun",
+                  "text": "Lower granite meadow is solid! Echo, map the loose edges—then let's broadcast a warning up the canyon!"
+                },
+                {
+                  "character": "Echo",
+                  "text": "Scanning complete! Two unstable rock shelves detected—acoustic megaphone ready!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Too Loud to Hear",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Jun cranks the brass dial on his gauntlet all the way to max power; massive neon-blue sound rings blast out and thunder wildly off every steep rock wall across the narrow canyon.",
+              "narration": "Wanting every hiker miles up the peak to hear immediately, Jun spun the gauntlet dial straight to maximum power! Booming blue sound waves thundered upward—bouncing back and forth off steep stone cliffs like roaring echoes in a drum!",
+              "dialogue": [
+                {
+                  "character": "Jun",
+                  "text": "STOP! ROCKSLIDE AHEAD! STAY BACK FROM THE TRAIL!"
+                },
+                {
+                  "character": "Echo",
+                  "text": "Warning—warning—bounce distortion rising—canyon echo loop at maximum!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Higher along the cedar ridge, Park Ranger Maya waves both arms frantically while hikers cover their ears, struggling in vain to hear her directions over Jun's echoing boom.",
+              "narration": "Up on the upper ledge, Park Ranger Maya was already guiding five hikers cleanly toward a safe side detour! Yet Jun's booming repeated echoes bounced so loudly down the cliffs that nobody could hear a single word Ranger Maya shouted!",
+              "dialogue": [
+                {
+                  "character": "Ranger Maya",
+                  "text": "Follow Cedar Spur—wait, I can't even hear my own whistle over that roaring echo!"
+                },
+                {
+                  "character": "Jun",
+                  "text": "Gasp! My giant megaphone shield is drowning out the real park ranger!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Jun quickly twists his copper gauntlet dial smoothly downward until Echo flashes a gentle calm green light, letting natural breeze and Ranger Maya's crisp whistle carry cleanly down.",
+              "narration": "Realizing full blast was blocking real rescue work, Jun spun the power dial straight down! As the roaring canyon echoes faded away instantly, Ranger Maya's sharp metal whistle echoed clearly across the quiet pine trees.",
+              "dialogue": [
+                {
+                  "character": "Jun",
+                  "text": "Power down, Echo! Loudness doesn't help anyone if it stops people from hearing instructions!"
+                },
+                {
+                  "character": "Echo",
+                  "text": "Bleep! Output lowered to calm relay mode! Locking onto Ranger Maya's whistle!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Tuning the Signal",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Jun climbs carefully up the solid cedar spur trail to meet Ranger Maya in a safe shaded pine clearing safely above the blocked rockslide curve.",
+              "narration": "Jogging calmly along the safe side path, Jun joined Ranger Maya in a shaded pine clearing. Instead of blasting wild solo commands, Jun asked humbly how his focused echo-beam could support her real rescue plan.",
+              "dialogue": [
+                {
+                  "character": "Jun",
+                  "text": "Ranger Maya, I am so sorry my shield echoes got out of control! Can I aim a soft, focused beam to relay your voice clearly?"
+                },
+                {
+                  "character": "Ranger Maya",
+                  "text": "Yes! Aim a narrow directional relay straight toward the summit ridge so trailing hikers hear our safe detour without bouncing off cliffs!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Jun squeezes the copper petals on his gauntlet into a tight focused cone while Ranger Maya speaks calmly into the tiny wrist pickup, projecting crisp sound cleanly uphill.",
+              "narration": "Jun folded his copper emitters into a tight, focused beam aimed clear of echoing granite walls. Speaking calmly into the tiny pickup, Ranger Maya's gentle directions carried crystal-clear up the pine ridge without a single noisy bounce!",
+              "dialogue": [
+                {
+                  "character": "Ranger Maya",
+                  "text": "Hikers above Pine Bend, turn left onto the blue-flagged Cedar Spur Trail. Walk calmly—safe path ahead."
+                },
+                {
+                  "character": "Echo",
+                  "text": "Zero cliff bounce! Clear message delivered straight to the summit bend!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Five relieved hikers with walking poles file steadily down the shaded Cedar Spur while Jun projects a gentle waist-high glowing blue shield beside a steep gravel bank to catch rolling pebbles.",
+              "narration": "Minutes later, five grateful hikers rounded the bend smoothly onto Cedar Spur! Passing one loose gravel curve, Jun held a gentle, waist-high glowing sound shield calmly beside the trail—deflecting stray pebbles safely while everyone stepped past.",
+              "dialogue": [
+                {
+                  "character": "Jun",
+                  "text": "Holding a calm, steady pebble shield along this curve—take your time, folks!"
+                },
+                {
+                  "character": "Ranger Maya",
+                  "text": "Watch those pine roots on the left, everyone—almost down to the meadow!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Controlled Strength",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Every single hiker steps safely onto the sunny grassy trailhead meadow below as Ranger Maya checks names off her wooden clipboard and gives Jun a proud smile.",
+              "narration": "Every single hiker reached the grassy trailhead meadow without a scratch! Checking the final name off her clipboard, Ranger Maya gave Jun's shoulder a warm, grateful pat while hikers cheered his quiet shield help.",
+              "dialogue": [
+                {
+                  "character": "Ranger Maya",
+                  "text": "Everyone is down safe! Turning down the volume and working together turned your invention into a true lifesaver, Jun."
+                },
+                {
+                  "character": "Jun",
+                  "text": "I learned big power isn't smart unless you know how to control and aim it!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "While Ranger Maya ties bright yellow caution ribbon cleanly across the blocked lower switchback entrance, Echo displays tidy geological vibration maps for park trail crews.",
+              "narration": "While Ranger Maya strung bright caution ribbon across the blocked switchback for trail crews, Jun shared Echo's cliff-vibration scans with her park tablet so geologists could clear the rockfall safely tomorrow.",
+              "dialogue": [
+                {
+                  "character": "Echo",
+                  "text": "Cliff stability log shared with Park Headquarters! Ready for safe cleanup!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Sitting on a sunny wooden trailhead bench as evening warms the valley peaks, Jun carefully adds a notched brass volume-limiter click-stop onto his copper gauntlet.",
+              "narration": "Resting on the trailhead bench at sunset, Jun added a notched precision dial to his gauntlet so he would never overshoot volume again. Real power always proved strongest when controlled wisely and shared for everyone's good. Moral: Power is most useful when it is controlled and shared.",
+              "dialogue": [
+                {
+                  "character": "Jun",
+                  "text": "Precision control notch locked in, Echo! Next mission, we listen first and amplify second!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "story_id": "SUP-03",
+      "title": "The Night of a Thousand Kites",
+      "age_group": "6-10",
+      "genre": "Superhero",
+      "description": "During a glowing rooftop lantern-kite festival, sky-patroller Suri and her spherical hover-bot Volt try to untangle knotted kite strings whipped by an evening gust. When Volt's blinding spotlight startles the crowd, Suri slows down and enlists trained adult helpers to bring every kite safely home.",
+      "characters": [
+        {
+          "name": "Suri",
+          "role": "Main protagonist",
+          "description": "An agile eight-year-old rooftop hero wearing night goggles who learns calm coordination under pressure."
+        },
+        {
+          "name": "Volt",
+          "role": "Supporting character",
+          "description": "Suri's enthusiastic floating spherical hover-robot equipped with spotlights and gentle festival chimes."
+        },
+        {
+          "name": "Uncle Tariq",
+          "role": "Supporting character",
+          "description": "The level-headed rooftop festival safety coordinator wearing an orange reflective vest."
+        }
+      ],
+      "moral": "Helping safely can mean slowing down and asking for support.",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_title": "Rooftop Festival Glow",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Above twinkling evening city rooftops strung with warm amber bulbs, Suri adjusts her brass sky-goggles beside glowing round hover-bot Volt while paper dragon and owl kites float brightly overhead.",
+              "narration": "Twilight painted the city of rooftops deep indigo as the Night of a Thousand Kites glowed to life! Patrolling along the wide stone parapet, Suri and her floating hover-bot Volt watched families fly luminous paper kites above warm terrace lanterns.",
+              "dialogue": [
+                {
+                  "character": "Suri",
+                  "text": "Look at those glowing dragon and owl kites drifting past the moon, Volt! Peaceful patrol tonight!"
+                },
+                {
+                  "character": "Volt",
+                  "text": "Beep-whir! Sensors read happy laughter, warm spice tea, and gentle four-knot rooftop breezes!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "A sharp crosswind sweeps suddenly between brick rooftop chimneys, twisting six glowing kite strings together into a bright tangled web hanging dangerously low over the crowded festival walkway.",
+              "narration": "Whoosh! A sudden crosswind whipped sharply between the brick chimneys, spinning half a dozen glowing kites into a giant tangled web of taut strings dipping straight down over the crowded rooftop walkway!",
+              "dialogue": [
+                {
+                  "character": "Suri",
+                  "text": "Watch out below! Six glowing kite lines just twisted into a giant net right over the walkway!"
+                },
+                {
+                  "character": "Volt",
+                  "text": "Alert! Wind pull is yanking three kite spools sideways toward the stone flagpole!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Stepping onto a sturdy brick planter to sight upward cleanly through her goggles, Suri traces the crossed glowing lines while Volt flashes a soft amber chime signal toward Uncle Tariq's safety booth.",
+              "narration": "Rather than leaping blindly into tangled string, Suri climbed onto a wide brick planter to map which yellow star-kite line crossed first—while asking Volt to flash a calm amber signal toward Uncle Tariq's safety crew.",
+              "dialogue": [
+                {
+                  "character": "Suri",
+                  "text": "Hold steady, Volt! Signal Uncle Tariq's festival crew calmly while I track which spool snagged the knot!"
+                },
+                {
+                  "character": "Volt",
+                  "text": "Roger, Suri! Flashing gentle amber beacon toward Safety Booth One!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 2,
+          "page_title": "Blinded by the Beam",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Trying eagerly to help untangle faster, Volt flicks on his maximum rescue spotlight by mistake—flooding the crowded rooftop terrace in blinding white glare as guests shield their eyes.",
+              "narration": "Eager to speed up the rescue before anyone waited, Volt accidentally bumped his maximum emergency searchlight instead of his soft amber lantern! A dazzling white beam blasted across the dim terrace, blinding everyone near the walkway.",
+              "dialogue": [
+                {
+                  "character": "Volt",
+                  "text": "Whoops! Wrong switch—ultra-bright searchlight activated!"
+                },
+                {
+                  "character": "Suri",
+                  "text": "Volt, shut that glare off! Nobody can see where they are stepping!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Startled by the blinding flash, a young boy holding an owl-kite wooden reel stumbles backward against a bench, jerking the tangled kite web even tighter against the metal flagpole.",
+              "narration": "Blinded by the sudden flash, a boy clutching an owl-kite spool stepped back quickly and bumped a wooden bench—yanking his string hard and pulling the entire glowing tangle tighter around the rooftop flagpole!",
+              "dialogue": [
+                {
+                  "character": "Suri",
+                  "text": "Everyone stop moving right where you are! Don't yank the spools—pulling hard locks the knot tighter!"
+                },
+                {
+                  "character": "Volt",
+                  "text": "Oh no... I wanted to help fast, and I startled everybody!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Suri reaches up swiftly to tap Volt's housing switch down to soft warm golden lantern glow while waving Uncle Tariq and two orange-vested helpers directly over.",
+              "narration": "Suri tapped Volt's glare down to a soft, comforting golden glow immediately. Taking a calm breath, she realized two young patrollers couldn't safely clear the walkway and untangle six pressurized lines alone—they needed steady adult support.",
+              "dialogue": [
+                {
+                  "character": "Suri",
+                  "text": "That is okay, Volt. Slowing down keeps people safe—let's ask Uncle Tariq's crew to clear the crowd first!"
+                },
+                {
+                  "character": "Uncle Tariq",
+                  "text": "We saw your amber signal, Suri! Coming right through with two helpers!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 3,
+          "page_title": "Step by Step Down",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Uncle Tariq and two orange-vested volunteers politely guide festival families aside toward the clear outer snack tables while Volt hovers gently humming a cheerful warm chime.",
+              "narration": "Uncle Tariq arrived right away with two trained festival helpers. While Volt hovered low playing a soft, calming melody to settle everyone's nerves, the adult volunteers gently ushered families clear of the walkway beneath the tangled lines.",
+              "dialogue": [
+                {
+                  "character": "Uncle Tariq",
+                  "text": "Smart call slowing down and calling us in, Suri! Folks, let's step smoothly over toward the cocoa tables for two minutes."
+                },
+                {
+                  "character": "Suri",
+                  "text": "With the path clear, nobody can trip over dropping spools or bamboo rods!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "With the walkway safely empty, Suri shines Volt's gentle warm beam softly onto the flagpole knot while Uncle Tariq's helpers slowly walk slack kite spools forward one by one.",
+              "narration": "Once the walkway stood empty, Suri aimed Volt's gentle golden glow cleanly onto the flagpole knot and pointed to the pinched yellow star-kite line. Instead of tugging hard, the trained helpers walked each slack wooden spool slowly forward.",
+              "dialogue": [
+                {
+                  "character": "Suri",
+                  "text": "That glowing yellow line is locking the cross! Walk that spool two steps left to give it slack!"
+                },
+                {
+                  "character": "Uncle Tariq",
+                  "text": "Easing it smooth right now—look, the knot is loosening cleanly!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "One by one, all six glowing paper dragon, owl, and star kites drift smoothly downward without a single tear into the waiting hands of Uncle Tariq's crew and happy young owners.",
+              "narration": "Within three patient minutes, every twisted string slipped neatly free without snapping a single bamboo spar! Gentle adult hands guided all six glowing paper kites smoothly back down to their relieved young flyers.",
+              "dialogue": [
+                {
+                  "character": "Volt",
+                  "text": "Beep-hooray! Six out of six glowing kites rescued with zero rips!"
+                },
+                {
+                  "character": "Suri",
+                  "text": "Zero rushes, zero pulled knots—slow and steady saved every kite!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_number": 4,
+          "page_title": "Safe Skies Above",
+          "panels": [
+            {
+              "panel_number": 1,
+              "scene_description": "Uncle Tariq's safety helpers space bright glowing kite launch markers evenly along the open windward parapet so strings never cross over walking paths again.",
+              "narration": "Before launching again, Uncle Tariq's crew spaced glowing launch markers evenly along the windward wall so kite lines couldn't cross over busy walkways! Soon glowing paper shapes floated gracefully back into the indigo sky.",
+              "dialogue": [
+                {
+                  "character": "Uncle Tariq",
+                  "text": "Spaced launch zones keep flyers clear and walkways safe—great teamwork tonight, Suri!"
+                }
+              ]
+            },
+            {
+              "panel_number": 2,
+              "scene_description": "Volt floats happily at eye level in warm golden lantern mode, projecting tiny sparkling star patterns onto the terrace flagstones while smiling kids launch kites calmly.",
+              "narration": "Volt locked his spotlight switch safely shut and drifted happily in gentle golden lantern mode, casting tiny twinkling starbeams across the flagstones while kids cheered their repaired kites soaring cleanly upward.",
+              "dialogue": [
+                {
+                  "character": "Volt",
+                  "text": "High-beam locked off! Only friendly golden glow for the rest of the festival!"
+                },
+                {
+                  "character": "Suri",
+                  "text": "Slowing down and asking for real backup turned out to be our best superpower tonight!"
+                }
+              ]
+            },
+            {
+              "panel_number": 3,
+              "scene_description": "Suri sits comfortably on the parapet steps sipping warm spiced cocoa beside hovering Volt as hundreds of bright paper kites shimmer calmly across the night sky.",
+              "narration": "Sipping warm cocoa beside hovering Volt, Suri watched a thousand paper lanterns dance peacefully across the stars. Helping safely never meant rushing recklessly alone—sometimes the smartest hero slowed down and asked for support. Moral: Helping safely can mean slowing down and asking for support.",
+              "dialogue": [
+                {
+                  "character": "Suri",
+                  "text": "Best sky patrol ever, Volt—calm eyes, steady wings, and great teammates!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

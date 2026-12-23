@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yclusive — Text-Only 4-Scene Story Studio</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+</head>
+<body data-initial-story="{{ initial_story_id|default('', true) }}">
+  <header class="site-header">
+    <div class="container header-inner">
+      <button type="button" class="brand" id="brandHomeBtn" aria-label="Return to Yclusive Studio">
+        <span class="brand-badge">Y</span>
+        <span class="brand-text">
+          <strong>Yclusive</strong>
+          <small>Text-Only Story Studio &amp; Library</small>
+        </span>
+      </button>
+
+      <div class="header-right">
+        <span class="mode-pill">Text-Only · No Images Generated</span>
+        <div class="header-stats" id="headerStats" aria-live="polite">
+          <span class="stat-pill">54 Stories</span>
+          <span class="stat-pill">4 Scenes Each</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- HOME / LIBRARY VIEW -->
+    <section id="studioView" class="studio-view" aria-label="Story Library">
+      <!-- Choose Age Group (matches requested card selector) -->
+      <section class="studio-card age-selector-card" aria-labelledby="ageGroupTitle">
+        <div class="step-header">
+          <div class="step-title-row">
+            <span class="step-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="#ffd54f">
+                <circle cx="12" cy="7" r="3"/>
+                <path d="M5 18c0-2.5 3.1-4.2 7-4.2s7 1.7 7 4.2v1H5v-1z"/>
+                <path d="M7.5 11.5h9l1 2h-11l1-2z" opacity="0.9"/>
+              </svg>
+            </span>
+            <h1 id="ageGroupTitle">Choose Age Group</h1>
+          </div>
+          <span class="step-hint">Select one option</span>
+        </div>
+
+        <div class="age-card-grid" id="ageCardGrid" role="radiogroup" aria-label="Choose Age Group"></div>
+      </section>
+
+      <!-- 54-STORY PREDEFINED LIBRARY -->
+      <section id="librarySection" class="library-section" aria-label="Predefined Story Library">
+        <div class="section-bar">
+          <div>
+            <span class="section-eyebrow">Predefined Dataset Library</span>
+            <h2>Browse Original Stories</h2>
+          </div>
+          <span id="resultsCount" class="results-pill">Loading stories...</span>
+        </div>
+
+        <div class="library-controls studio-card">
+          <div class="search-wrap">
+            <label for="searchInput" class="sr-only">Search stories</label>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Search by title, ID (e.g. HAB-01), genre, or moral..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="genre-select-wrap">
+            <label for="genreSelect">Genre:</label>
+            <select id="genreSelect" aria-label="Filter by genre">
+              <option value="all">All Genres</option>
+            </select>
+          </div>
+
+          <button type="button" class="btn btn-soft btn-sm hidden" id="clearFiltersBtn">Reset Filters</button>
+          <button type="button" class="btn btn-purple btn-sm" id="surpriseLibraryBtn">Surprise Story</button>
+        </div>
+
+        <div id="storyGrid" class="story-grid" aria-live="polite"></div>
+      </section>
+    </section>
+
+    <!-- STORY READER VIEW (for any of the 54 dataset stories) -->
+    <section id="readerView" class="reader-view hidden" aria-label="Story Reader">
+      <div class="reader-topbar">
+        <button type="button" class="btn btn-soft" id="backToLibraryBtn">
+          &larr; Back to Studio &amp; Library
+        </button>
+
+        <div class="reader-mode-controls">
+          <button type="button" class="btn btn-purple" id="toggleReaderModeBtn">
+            Switch to 3-Panel Comic View
+          </button>
+        </div>
+      </div>
+
+      <article id="storyHeaderCard" class="story-meta-card"></article>
+
+      <!-- 4-Scene Storybook Layout (default) -->
+      <div id="storyScenesContainer" class="scenes-stack"></div>
+
+      <!-- Full 3-Panel Comic Layout (optional toggle) -->
+      <div id="comicModeWrapper" class="hidden">
+        <nav class="page-nav-bar studio-card" id="pageNavBar" aria-label="Comic page navigation">
+          <button type="button" class="btn btn-soft btn-sm" id="prevPageBtn">&larr; Prev Page</button>
+          <div class="page-tabs" id="pageTabs" role="tablist" aria-label="Comic pages"></div>
+          <button type="button" class="btn btn-soft btn-sm" id="nextPageBtn">Next Page &rarr;</button>
+          <button type="button" class="btn btn-soft btn-sm" id="toggleAllPagesBtn">Show All 4 Pages</button>
+        </nav>
+        <div id="comicPagesContainer" class="comic-pages-container"></div>
+      </div>
+
+      <footer class="moral-banner reader-footer" id="readerFooter">
+        <div class="moral-spotlight" id="moralSpotlight"></div>
+        <div class="footer-nav-actions">
+          <button type="button" class="btn btn-soft" id="footerPrevStoryBtn">&larr; Previous Story</button>
+          <button type="button" class="btn btn-purple" id="footerNextStoryBtn">Next Story &rarr;</button>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
